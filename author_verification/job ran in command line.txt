@@ -1,7 +1,7 @@
-(venv) sangeeta_pandey@DESKTOP-4J4F82I:~/pbti_verify/PBTI_V9_Response_and_Author_Completion/PBTI_V9_Response_and_Author_Completion/9_AUTHOR_VERIFICATION_KIT$ cd ~/pbti_verify/PBTI_V9_Response_and_Author_Completion/PBTI_V9_Response_and_Author_Completion/9_AUTHOR_VERIFICATION_KIT
+(venv) user@HOSTNAME:~/pbti_verify/PBTI_V9_Response_and_Author_Completion/PBTI_V9_Response_and_Author_Completion/9_AUTHOR_VERIFICATION_KIT$ cd ~/pbti_verify/PBTI_V9_Response_and_Author_Completion/PBTI_V9_Response_and_Author_Completion/9_AUTHOR_VERIFICATION_KIT
 export WORKERS=4
-sh run_author_verification.sh "/mnt/c/Users/Sangeeta pandey/OneDrive/Desktop/Future Internet-MDPI- Paper2/V12/PBTI_V9_Research_Package (1)/PBTI_V9_Research_Package/03_Research_Repository/PBTI_V9_repository" ~/pbti_verify/out_run "Rajneesh Shukla"
-PBTI V9 author verification by 'Rajneesh Shukla'; logs in /home/sangeeta_pandey/pbti_verify/out_run
+sh run_author_verification.sh "/mnt/c/Users/user/work/PBTI_V9_Research_Package (1)/PBTI_V9_Research_Package/03_Research_Repository/PBTI_V9_repository" ~/pbti_verify/out_run "Rajneesh Shukla"
+PBTI V9 author verification by 'Rajneesh Shukla'; logs in /home/user/pbti_verify/out_run
 [2026-11-07T10:30:10Z] 00_environment: running
 [2026-11-07T10:30:10Z] 00_environment: exit 0
 [2026-11-07T10:30:10Z] 01_integrity_before: running
@@ -13,7 +13,7 @@ PBTI V9 author verification by 'Rajneesh Shukla'; logs in /home/sangeeta_pandey/
 [2026-11-07T10:30:16Z] 04_regression_tests: running
 [2026-11-07T10:30:19Z] 04_regression_tests: exit 0
 [2026-11-07T10:30:19Z] 05_reexecution: running (progress below)
-copying repository to /home/sangeeta_pandey/pbti_verify/out_run/reexecution/scratch_repo (the stored results stay untouched)
+copying repository to /home/user/pbti_verify/out_run/reexecution/scratch_repo (the stored results stay untouched)
 {
  "time_utc": "2026-11-07T10:30:24+00:00",
  "cpu_model": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
@@ -33,8 +33,8 @@ copying repository to /home/sangeeta_pandey/pbti_verify/out_run/reexecution/scra
 [2026-11-07T14:09:15Z] formal_check exit=0
 DIFFERENCES OR FAILURES FOUND - see details
 {"compared": 754, "identical": 754, "different": 0, "errors_in_new": 0, "n_field_comparisons": 77881, "missing_in_stored": 0, "not_reexecuted": 0}
-report: /home/sangeeta_pandey/pbti_verify/out_run/reexecution/REEXECUTION_REPORT.md
-you may delete /home/sangeeta_pandey/pbti_verify/out_run/reexecution/scratch_repo after reading the report
+report: /home/user/pbti_verify/out_run/reexecution/REEXECUTION_REPORT.md
+you may delete /home/user/pbti_verify/out_run/reexecution/scratch_repo after reading the report
 [2026-11-07T14:09:16Z] 05_reexecution: exit 0
 [2026-11-07T14:09:16Z] 06_proverif: skipped (ProVerif not found (proverif); install ProVerif 2.05 or set PROVERIF=/path/to/proverif)
 [2026-11-07T14:09:16Z] 08_integrity_after: running
@@ -61,6 +61,6 @@ Not every automated check passed or ran; the details above and the logs in this 
 
 The manual reviews (ProVerif model assumptions, Proposition 1 proof, comparator code, manuscript) are recorded in the log sheet, not here.
 
-Summary: /home/sangeeta_pandey/pbti_verify/out_run/SUMMARY.md
-Return this file with the log sheet: /home/sangeeta_pandey/pbti_verify/out_run.tar.gz
-(venv) sangeeta_pandey@DESKTOP-4J4F82I:~/pbti_verify/PBTI_V9_Response_and_Author_Completion/PBTI_V9_Response_and_Author_Completion/9_AUTHOR_VERIFICATION_KIT$
+Summary: /home/user/pbti_verify/out_run/SUMMARY.md
+Return this file with the log sheet: /home/user/pbti_verify/out_run.tar.gz
+(venv) user@HOSTNAME:~/pbti_verify/PBTI_V9_Response_and_Author_Completion/PBTI_V9_Response_and_Author_Completion/9_AUTHOR_VERIFICATION_KIT$

@@ -171,7 +171,7 @@ for pdf in re.findall(r"\\includegraphics\[[^\]]*\]\{figures/([^}]+)\.pdf\}", bo
         subprocess.run(["pdftoppm", "-r", "200", "-png", "-singlefile", str(P / "figures" / f"{pdf}.pdf"), str(figdir / pdf)], check=True)
 body = re.sub(r"\\includegraphics\[[^\]]*\]\{figures/([^}]+)\.pdf\}", lambda m: "\\includegraphics{" + str(figdir / m.group(1)) + ".png}", body)
 front = ("\\documentclass{article}\n\\usepackage{graphicx,booktabs,amsmath}\n\\title{" + title + "}\n"
-         "\\author{Rajneesh Shukla\\textsuperscript{1,\u2020,*} and Punit Gupta\\textsuperscript{2,\u2020}\\\\ \\small \\textsuperscript{\u2020}These authors contributed equally to this work [AUTHORS TO CONFIRM]. \\textsuperscript{*}Correspondence: rajneeshshukla@gmail.com\\\\ \\small \\textsuperscript{1,2}[Affiliations: AUTHORS TO COMPLETE]}\n\\begin{document}\n\\maketitle\n"
+         "\\author{Rajneesh Shukla\\textsuperscript{1,\u2020,*} and Punit Gupta\\textsuperscript{2,\u2020}\\\\ \\small \\textsuperscript{\u2020}These authors contributed equally to this work [AUTHORS TO CONFIRM]. \\textsuperscript{*}Correspondence: [e-mail address redacted]\\\\ \\small \\textsuperscript{1,2}[Affiliations: AUTHORS TO COMPLETE]}\n\\begin{document}\n\\maketitle\n"
          "\\section*{Abstract}\n" + abstract + "\n\n\\noindent\\textbf{Keywords:} " + keywords + "\n")
 if back.get("Supplementary Materials"):
     back["Supplementary Materials"] = back["Supplementary Materials"].replace("\\linksupplementary{s1}", "www.mdpi.com/xxx/s1")
