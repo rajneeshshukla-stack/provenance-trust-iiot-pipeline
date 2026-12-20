@@ -1,0 +1,50 @@
+{
+ "campaign": "pilot-rev",
+ "seeds": {
+  "start": 1,
+  "n": 1
+ },
+ "drain_ms": 180000,
+ "audit_seeds": 1,
+ "design": [
+  {
+   "scenarios": [
+    "V11_REV_benign",
+    "V11_REV_exploit",
+    "V11_REV_understated"
+   ],
+   "arms": [
+    "PBTI-R-60/10",
+    "B5-60/10"
+   ],
+   "variants": [
+    {
+     "variant": "none",
+     "cfg": {
+      "release_evidence": "none"
+     }
+    },
+    {
+     "variant": "discretionary",
+     "cfg": {
+      "release_evidence": "discretionary"
+     }
+    },
+    {
+     "variant": "witness-local",
+     "cfg": {
+      "release_evidence": "witness",
+      "witness_mode": "local"
+     }
+    },
+    {
+     "variant": "witness-uplink",
+     "cfg": {
+      "release_evidence": "witness",
+      "witness_mode": "uplink"
+     }
+    }
+   ]
+  }
+ ]
+}

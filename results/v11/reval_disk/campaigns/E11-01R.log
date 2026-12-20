@@ -1,0 +1,4 @@
+[E11-01R] 0 present, 60 to run
+[E11-01R] 50/60 errors=0 306s
+[E11-01R] 60/60 errors=0 342s
+written results/v11/reval_disk/campaigns/E11-01R.jsonl errors 0

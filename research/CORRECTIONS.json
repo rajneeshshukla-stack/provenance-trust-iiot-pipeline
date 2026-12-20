@@ -1,0 +1,15 @@
+{
+ "src/pbti/verifier.py": {
+  "registered_sha256": "9c2deed4ed42f392033401be01c809a167331dce33e5eff0e465befeb36724c4",
+  "corrected_sha256": "f1f87b5434c580e23f19aa5d32c9a21fbb483a6d53ea4cb1e407a56c26c87b97",
+  "evaluated_copy": "evaluated_implementation/verifier.py",
+  "date": "2026-12-17 (AUD-12); 2026-12-18 (AUD-14)",
+  "reason": "AUD-12: a key not yet valid at receipt is now rejected before revocation handling, so a release can no longer admit a statement received under such a key. No campaign run can present such a key; the registered results remain those of the registered file. AUD-14 (2026-12-18, Amendment 06): a review decision is accepted only while the reviewer's credential is valid at the decision time (nbf <= t <= exp, no grace); otherwise INVALID_REVIEWER_CREDENTIAL and the case stays open. No campaign run decides a review with a credential outside its window (every reviewer credential is valid from -60 s or earlier for at least ten years).",
+  "intermediate": [
+   {
+    "label": "after AUD-12 only (candidate commits up to a4142a8); the instrumented sample and the first verification chain ran on this file",
+    "sha256": "e9f6c51188712ced9da7ac3f3d844e4648ab90e32068f478e60716d1f05bf3fc"
+   }
+  ]
+ }
+}

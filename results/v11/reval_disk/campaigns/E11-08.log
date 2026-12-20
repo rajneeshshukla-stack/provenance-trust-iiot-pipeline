@@ -1,0 +1,4 @@
+[E11-08] 0 present, 72 to run
+[E11-08] 50/72 errors=0 148s
+[E11-08] 72/72 errors=0 200s
+written results/v11/reval_disk/campaigns/E11-08.jsonl errors 0

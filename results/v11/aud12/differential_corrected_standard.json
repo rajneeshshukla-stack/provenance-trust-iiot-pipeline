@@ -1,0 +1,410 @@
+{
+ "traces": 20000,
+ "seed0": 1,
+ "extended": false,
+ "traces_with_discrepancy": 717,
+ "traces_with_review_only_discrepancy": 0,
+ "discrepancy_signatures": {
+  "disposition REJECT(REVOKED) vs QUARANTINE(KEY_EXPIRED)": 717,
+  "reviews": 128
+ },
+ "errors": [],
+ "n_errors": 0,
+ "coverage": {
+  "QUARANTINE": 128147,
+  "REJECT": 121949,
+  "ACCEPT": 112057,
+  "why:COMMITTED": 112057,
+  "why:REVOKED": 72374,
+  "review:NO_CASE": 71180,
+  "why:STALE_TS": 51521,
+  "why:SEQ_JUMP": 30611,
+  "why:UNAUTHORIZED": 27806,
+  "review:REFUSED": 22746,
+  "why:REVOKED_BUFFERED": 21171,
+  "DUPLICATE": 16775,
+  "why:KEY_EXPIRED": 14606,
+  "CONFLICT": 13088,
+  "why:EQUIVOCATION": 12284,
+  "why:SUSPECTED_REPLAY": 9205,
+  "why:FUTURE_TS": 8581,
+  "why:RETRY": 7570,
+  "why:INTEGRITY_RELAY": 7331,
+  "why:INTEGRITY_OBS": 7249,
+  "why:BINDING_MISMATCH": 7189,
+  "review:RELEASED": 2738,
+  "why:STALE_SLOT": 1177,
+  "why:LINK_MISMATCH": 804,
+  "why:STALE_EPOCH": 480
+ },
+ "examples": {
+  "disposition REJECT(REVOKED) vs QUARANTINE(KEY_EXPIRED)": {
+   "seed": 140,
+   "key": "dispositions",
+   "minimal_trace": {
+    "params": {
+     "skew_max_ms": 1000,
+     "h_max_ms": 20000,
+     "retry_window_ms": 3000,
+     "rotation_grace_ms": 2000,
+     "max_seq_jump": 5,
+     "epoch_drain_ms": 30000,
+     "gap_close_ms": 6000,
+     "on_revoked_buffered": "quarantine"
+    },
+    "release_evidence": "discretionary",
+    "devices": {
+     "d1": {
+      "asset": "a1",
+      "signing": true
+     },
+     "d2": {
+      "asset": "a2",
+      "signing": true
+     }
+    },
+    "gateways": {
+     "g1": {
+      "relay": [
+       "d1",
+       "d2"
+      ]
+     }
+    },
+    "keys": {
+     "dk-d1": {
+      "kind": "device",
+      "owner": "d1",
+      "nbf": 0,
+      "exp": 1000000000
+     },
+     "dk-d2": {
+      "kind": "device",
+      "owner": "d2",
+      "nbf": 0,
+      "exp": 32419
+     },
+     "wk-g1": {
+      "kind": "workload",
+      "owner": "g1",
+      "nbf": 0,
+      "exp": 45017
+     }
+    },
+    "events": [
+     {
+      "t": 8100,
+      "type": "msg",
+      "id": "m6",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 1,
+      "prev_msg": null,
+      "value": 4,
+      "ts": 2090,
+      "origin_key": "dk-d2",
+      "gateway": "g1",
+      "relay_key": "wk-g1",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 9100,
+      "type": "revoke",
+      "key": "wk-g1",
+      "t_comp": 0
+     },
+     {
+      "t": 42401,
+      "type": "msg",
+      "id": "m16",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 1,
+      "seq": 7,
+      "prev_msg": "m6",
+      "value": 6,
+      "ts": 22200,
+      "origin_key": "dk-d2",
+      "gateway": "g1",
+      "relay_key": "wk-g1",
+      "mode": "live",
+      "tamper": null
+     }
+    ],
+    "end_t": 91901
+   },
+   "diff": {
+    "dispositions": {
+     "m16": [
+      "REJECT",
+      "QUARANTINE",
+      "REVOKED:workload",
+      "KEY_EXPIRED"
+     ]
+    }
+   }
+  },
+  "reviews": {
+   "seed": 158,
+   "key": "reviews",
+   "minimal_trace": {
+    "params": {
+     "skew_max_ms": 1000,
+     "h_max_ms": 20000,
+     "retry_window_ms": 3000,
+     "rotation_grace_ms": 2000,
+     "max_seq_jump": 5,
+     "epoch_drain_ms": 4000,
+     "gap_close_ms": 6000,
+     "on_revoked_buffered": "quarantine"
+    },
+    "release_evidence": "discretionary",
+    "devices": {
+     "d1": {
+      "asset": "a1",
+      "signing": false
+     },
+     "d2": {
+      "asset": "a2",
+      "signing": true
+     }
+    },
+    "gateways": {
+     "g1": {
+      "relay": [
+       "d1"
+      ]
+     },
+     "g2": {
+      "relay": [
+       "d2"
+      ]
+     }
+    },
+    "keys": {
+     "dk-d2": {
+      "kind": "device",
+      "owner": "d2",
+      "nbf": 0,
+      "exp": 50276
+     },
+     "wk-g1": {
+      "kind": "workload",
+      "owner": "g1",
+      "nbf": 0,
+      "exp": 1000000000
+     },
+     "wk-g2": {
+      "kind": "workload",
+      "owner": "g2",
+      "nbf": 0,
+      "exp": 1000000000
+     }
+    },
+    "events": [
+     {
+      "t": 4701,
+      "type": "msg",
+      "id": "m6",
+      "did": "d1",
+      "aid": "a1",
+      "ep": 1,
+      "seq": 0,
+      "prev_msg": null,
+      "value": 1,
+      "ts": 4691,
+      "origin_key": "wk-g1",
+      "gateway": "g1",
+      "relay_key": "wk-g1",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 6201,
+      "type": "revoke",
+      "key": "wk-g2",
+      "t_comp": null
+     },
+     {
+      "t": 6702,
+      "type": "msg",
+      "id": "m7",
+      "did": "d1",
+      "aid": "a1",
+      "ep": 1,
+      "seq": 1,
+      "prev_msg": "m6",
+      "value": 3,
+      "ts": 702,
+      "origin_key": "wk-g1",
+      "gateway": "g1",
+      "relay_key": "wk-g1",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 7702,
+      "type": "msg",
+      "id": "m8",
+      "did": "d1",
+      "aid": "a1",
+      "ep": 1,
+      "seq": 2,
+      "prev_msg": "m7",
+      "value": 2,
+      "ts": 0,
+      "origin_key": "wk-g1",
+      "gateway": "g1",
+      "relay_key": "wk-g1",
+      "mode": "buffered",
+      "tamper": null
+     },
+     {
+      "t": 29902,
+      "type": "msg",
+      "id": "m14",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 14,
+      "prev_msg": "m8",
+      "value": 0,
+      "ts": 30402,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 31003,
+      "type": "msg",
+      "id": "m18",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 15,
+      "prev_msg": "m14",
+      "value": 4,
+      "ts": 25003,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 31203,
+      "type": "msg",
+      "id": "m20",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 16,
+      "prev_msg": "m18",
+      "value": 4,
+      "ts": 31703,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 34303,
+      "type": "msg",
+      "id": "m23",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 17,
+      "prev_msg": "m20",
+      "value": 1,
+      "ts": 37303,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "buffered",
+      "tamper": null
+     },
+     {
+      "t": 50803,
+      "type": "msg",
+      "id": "m25",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 18,
+      "prev_msg": "m23",
+      "value": 4,
+      "ts": 50793,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "buffered",
+      "tamper": null
+     },
+     {
+      "t": 52803,
+      "type": "msg",
+      "id": "m28",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 19,
+      "prev_msg": "m25",
+      "value": 2,
+      "ts": 52793,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "buffered",
+      "tamper": null
+     },
+     {
+      "t": 55303,
+      "type": "msg",
+      "id": "m29",
+      "did": "d2",
+      "aid": "a2",
+      "ep": 0,
+      "seq": 20,
+      "prev_msg": "m28",
+      "value": 4,
+      "ts": 30303,
+      "origin_key": "dk-d2",
+      "gateway": "g2",
+      "relay_key": "wk-g2",
+      "mode": "live",
+      "tamper": null
+     },
+     {
+      "t": 80304,
+      "type": "review",
+      "message": "m29"
+     }
+    ],
+    "end_t": 120304
+   },
+   "diff": {
+    "dispositions": {
+     "m29": [
+      "REJECT",
+      "QUARANTINE",
+      "REVOKED:workload",
+      "KEY_EXPIRED"
+     ]
+    },
+    "reviews": {
+     "11": [
+      "NO_CASE",
+      "REFUSED",
+      "NO_CASE"
+     ]
+    }
+   }
+  }
+ }
+}

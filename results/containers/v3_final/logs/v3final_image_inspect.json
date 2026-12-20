@@ -1,0 +1,98 @@
+[
+    {
+        "Id": "sha256:1eb08a69642693fd07e5e82f4f9827d4b06ec75b48c491f05683b70fb13b8a37",
+        "RepoTags": [
+            "pbti:v3-final"
+        ],
+        "RepoDigests": [
+            "pbti@sha256:1eb08a69642693fd07e5e82f4f9827d4b06ec75b48c491f05683b70fb13b8a37"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-04T06:34:05.473243295-06:00",
+        "Config": {
+            "User": "10001:10001",
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.18",
+                "PYTHON_SHA256=abb0102e6d4ae027509bcb82327d9dd85515b44a3ba8ad538cfc5e9847029f68",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "PIP_NO_CACHE_DIR=1",
+                "PIP_DISABLE_PIP_VERSION_CHECK=1",
+                "PYTEST_ADDOPTS=-p no:cacheprovider"
+            ],
+            "Entrypoint": [
+                "/usr/bin/tini",
+                "-g",
+                "--"
+            ],
+            "Cmd": [
+                "make",
+                "test",
+                "campaign",
+                "perf",
+                "e2e",
+                "analysis"
+            ],
+            "WorkingDir": "/opt/pbti",
+            "Labels": {
+                "org.opencontainers.image.base.digest": "sha256:ae14d4ce8771606477a81446e7ef429edd6762305fc50c84507c1041fa8285d1",
+                "org.opencontainers.image.base.name": "docker.io/library/python:3.13.18-slim-trixie",
+                "org.opencontainers.image.description": "PBTI-IIoT reference implementation, baselines and evaluation testbed (hardened validation image)",
+                "org.opencontainers.image.licenses": "Apache-2.0",
+                "org.opencontainers.image.title": "pbti-iiot"
+            },
+            "StopSignal": "SIGTERM",
+            "ArgsEscaped": true,
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python3",
+                    "-c",
+                    "import shutil, sys; sys.path.insert(0, '/opt/pbti/src'); import pbti.verifier, pbti.policy, paho.mqtt.client, cryptography; sys.exit(0 if shutil.which('mosquitto') else 1)"
+                ],
+                "Interval": 60000000000,
+                "Timeout": 10000000000,
+                "StartPeriod": 20000000000,
+                "Retries": 3
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 798595241,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:a5d6d345f6afa08d7c31272055746d60a838b290bfcc82c0a23e8e984d61a933",
+                "sha256:b9baa14e993c683240d519adebb39657df4d2b973dc2f3fee23cd51367806e2b",
+                "sha256:1217eb836a36d0c4be6a310113a777ecb9d7e9c24197a407665c8884cc5369a4",
+                "sha256:3929d22d8aa43d69f436bbc47ef472db875440b850dbc4e80dd272a3adf673d2",
+                "sha256:6042dab0be8fe92f703755a562bd9f355c2cf53a757ffe8921df5becb406cf53",
+                "sha256:5ff7c470a0b85d30bbdbf9c6cae219ab295679f3b77f8178f6a72c9dc60fdc27",
+                "sha256:8e1148a2f9d6f53d9896dede11cc5bbd0a96f9c45ad9883a3c4ef92400a91fd2",
+                "sha256:9b8654b051b9d432439f97741ee9d5d9ff956d9fbaaf9bcbb64c7614e0a5e72a",
+                "sha256:61df4987515af149e6229f991d4093b468e6739ca93682d2d19355f58a96baed",
+                "sha256:d00a401f8763ade77df162000d30ef386dde29fd38d47e72c84cb24d15bc07c0",
+                "sha256:4fc22b64d9a21140df44a65801d1b02be0171b8aa5f2d1816fbc4ffbc5bcc905"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-11-04T12:34:06.243633931Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:1eb08a69642693fd07e5e82f4f9827d4b06ec75b48c491f05683b70fb13b8a37",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "wffz1q8f8m2lajfyov0h66uk3",
+                    "CreatedAt": "2026-11-04T06:34:06.846851934-06:00"
+                }
+            ]
+        }
+    }
+]

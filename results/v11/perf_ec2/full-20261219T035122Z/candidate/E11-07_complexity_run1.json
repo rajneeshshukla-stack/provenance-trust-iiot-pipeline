@@ -1,0 +1,234 @@
+{
+ "M1_admission": [
+  {
+   "committed_before": 0,
+   "receipts": 1000,
+   "median_us": 307.162,
+   "p90_us": 339.081
+  },
+  {
+   "committed_before": 3000,
+   "receipts": 4000,
+   "median_us": 318.994,
+   "p90_us": 336.099
+  },
+  {
+   "committed_before": 15000,
+   "receipts": 16000,
+   "median_us": 307.778,
+   "p90_us": 336.517
+  },
+  {
+   "committed_before": 63000,
+   "receipts": 64000,
+   "median_us": 312.7,
+   "p90_us": 335.819
+  }
+ ],
+ "M2_revocation": [
+  {
+   "n_per_credential": 100,
+   "credentials": 1,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 50,
+   "registry_state_changes": 50,
+   "derived_versions_emitted": 6,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 0.088008,
+   "emit_ms": 0.025209
+  },
+  {
+   "n_per_credential": 1000,
+   "credentials": 1,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 500,
+   "registry_state_changes": 500,
+   "derived_versions_emitted": 51,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 1.248865,
+   "emit_ms": 0.150707
+  },
+  {
+   "n_per_credential": 10000,
+   "credentials": 1,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 5000,
+   "registry_state_changes": 5000,
+   "derived_versions_emitted": 501,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 10.719442,
+   "emit_ms": 1.389396
+  },
+  {
+   "n_per_credential": 50000,
+   "credentials": 1,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 25000,
+   "registry_state_changes": 25000,
+   "derived_versions_emitted": 2501,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 70.339144,
+   "emit_ms": 7.603668
+  }
+ ],
+ "M3_window": [
+  {
+   "window_members": 10,
+   "recompute_ms": 0.02188,
+   "lineage_inputs": 8
+  },
+  {
+   "window_members": 100,
+   "recompute_ms": 0.179684,
+   "lineage_inputs": 98
+  },
+  {
+   "window_members": 1000,
+   "recompute_ms": 1.842713,
+   "lineage_inputs": 998
+  },
+  {
+   "window_members": 10000,
+   "recompute_ms": 19.240228,
+   "lineage_inputs": 9998
+  }
+ ],
+ "M4_gap": [
+  {
+   "missing_sequence_numbers": 10,
+   "declared_lost": 10,
+   "slot_state_changes": 1,
+   "slots": 3,
+   "did": "pa-c1-d01"
+  },
+  {
+   "missing_sequence_numbers": 100,
+   "declared_lost": 100,
+   "slot_state_changes": 1,
+   "slots": 3,
+   "did": "pa-c1-d01"
+  },
+  {
+   "missing_sequence_numbers": 1000,
+   "declared_lost": 1000,
+   "slot_state_changes": 1,
+   "slots": 3,
+   "did": "pa-c1-d01"
+  },
+  {
+   "missing_sequence_numbers": 10000,
+   "declared_lost": 10000,
+   "slot_state_changes": 1,
+   "slots": 3,
+   "did": "pa-c1-d01"
+  }
+ ],
+ "M5_review": [
+  {
+   "system": "PBTI-R",
+   "open_cases": 100,
+   "released": 100,
+   "median_us": 656.128,
+   "total_ms": 66.602337
+  },
+  {
+   "system": "B5",
+   "open_cases": 100,
+   "released": 100,
+   "median_us": 356.915,
+   "total_ms": 36.264796
+  },
+  {
+   "system": "PBTI-R",
+   "open_cases": 400,
+   "released": 400,
+   "median_us": 648.857,
+   "total_ms": 262.334731
+  },
+  {
+   "system": "B5",
+   "open_cases": 400,
+   "released": 400,
+   "median_us": 363.578,
+   "total_ms": 147.206597
+  },
+  {
+   "system": "PBTI-R",
+   "open_cases": 1600,
+   "released": 1600,
+   "median_us": 641.849,
+   "total_ms": 1038.624493
+  },
+  {
+   "system": "B5",
+   "open_cases": 1600,
+   "released": 1600,
+   "median_us": 406.541,
+   "total_ms": 651.058308
+  },
+  {
+   "system": "PBTI-R",
+   "open_cases": 6400,
+   "released": 6400,
+   "median_us": 640.048,
+   "total_ms": 4710.142543
+  },
+  {
+   "system": "B5",
+   "open_cases": 6400,
+   "released": 6400,
+   "median_us": 634.915,
+   "total_ms": 5000.004498
+  }
+ ],
+ "M6_credentials": [
+  {
+   "n_per_credential": 1000,
+   "credentials": 1,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 500,
+   "registry_state_changes": 500,
+   "derived_versions_emitted": 51,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 1.044529,
+   "emit_ms": 0.148864
+  },
+  {
+   "n_per_credential": 1000,
+   "credentials": 4,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 2000,
+   "registry_state_changes": 2000,
+   "derived_versions_emitted": 204,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 7.421814,
+   "emit_ms": 0.545351
+  },
+  {
+   "n_per_credential": 1000,
+   "credentials": 16,
+   "tainted_fraction": 0.5,
+   "window_ms": 10000,
+   "identities_tainted": 8000,
+   "registry_state_changes": 8000,
+   "derived_versions_emitted": 816,
+   "evidence_records_added": 0,
+   "apply_taints_ms": 33.072364,
+   "emit_ms": 2.286269
+  }
+ ],
+ "log_log_slopes": {
+  "admission_median_vs_registry": 0.0012849620405392828,
+  "apply_taints_vs_n": 1.058652238939141,
+  "emit_vs_n": 0.9198930640860509,
+  "recompute_vs_window": 0.9843436982340111,
+  "release_median_vs_cases_pbtir": -0.006152909314371217,
+  "release_median_vs_cases_b5": 0.13270423674091886
+ }
+}

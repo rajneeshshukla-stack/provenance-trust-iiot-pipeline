@@ -1,0 +1,280 @@
+{
+ "cases": [
+  {
+   "policy": "discretionary",
+   "scenario": "revoked-relay-release",
+   "crash": "after-review",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "02R4Y0n-GBsW",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "discretionary",
+   "scenario": "revoked-relay-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "02R4Y0n-GBsW",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "discretionary",
+   "scenario": "stale-release",
+   "crash": "after-review",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "discretionary",
+   "scenario": "stale-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "discretionary",
+   "scenario": "stale-reject",
+   "crash": "after-review",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "discretionary",
+   "scenario": "stale-reject",
+   "crash": "after-receipt",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "none",
+   "scenario": "revoked-relay-release",
+   "crash": "after-review",
+   "outcome": "RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "TNaHDbb0aBnM",
+   "wrong_configuration_control": "stopped: replay diverged at record 2"
+  },
+  {
+   "policy": "none",
+   "scenario": "revoked-relay-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "TNaHDbb0aBnM",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "none",
+   "scenario": "stale-release",
+   "crash": "after-review",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "none",
+   "scenario": "stale-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "none",
+   "scenario": "stale-reject",
+   "crash": "after-review",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "none",
+   "scenario": "stale-reject",
+   "crash": "after-receipt",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-proves",
+   "scenario": "revoked-relay-release",
+   "crash": "after-review",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "02R4Y0n-GBsW",
+   "wrong_configuration_control": "stopped: replay diverged at record 2"
+  },
+  {
+   "policy": "witness-proves",
+   "scenario": "revoked-relay-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "02R4Y0n-GBsW",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-proves",
+   "scenario": "stale-release",
+   "crash": "after-review",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-proves",
+   "scenario": "stale-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-proves",
+   "scenario": "stale-reject",
+   "crash": "after-review",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-proves",
+   "scenario": "stale-reject",
+   "crash": "after-receipt",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-silent",
+   "scenario": "revoked-relay-release",
+   "crash": "after-review",
+   "outcome": "RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "TNaHDbb0aBnM",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-silent",
+   "scenario": "revoked-relay-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "TNaHDbb0aBnM",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-silent",
+   "scenario": "stale-release",
+   "crash": "after-review",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-silent",
+   "scenario": "stale-release",
+   "crash": "after-receipt",
+   "outcome": "RELEASED",
+   "live_authoritative": 1,
+   "recovered_authoritative": 1,
+   "same_log_authority_and_root": true,
+   "root": "jWB_UD42SGCU",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-silent",
+   "scenario": "stale-reject",
+   "crash": "after-review",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  },
+  {
+   "policy": "witness-silent",
+   "scenario": "stale-reject",
+   "crash": "after-receipt",
+   "outcome": "REJECTED",
+   "live_authoritative": 0,
+   "recovered_authoritative": 0,
+   "same_log_authority_and_root": true,
+   "root": "vNVmnWIVEkTh",
+   "wrong_configuration_control": null
+  }
+ ],
+ "n_cases": 24,
+ "all_recovered_exactly": true,
+ "wrong_configuration_controls": [
+  "stopped: replay diverged at record 2",
+  "stopped: replay diverged at record 2"
+ ],
+ "evaluated_implementation_log": {
+  "result": "stopped",
+  "reason": "replay diverged at record 2",
+  "live_authoritative_under_the_evaluated_implementation": 1
+ },
+ "pass": true
+}

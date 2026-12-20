@@ -1,0 +1,13 @@
+{
+ "stored_rows": 2940,
+ "new_rows": 147,
+ "matched": 147,
+ "different": 0,
+ "differing_fields": {},
+ "missing_in_stored": [],
+ "stored_not_rerun": 0,
+ "new_errors": 0,
+ "rows_sharing_identifiers": 2940,
+ "provenance_fields_excluded": [],
+ "fields_only_in_new": []
+}

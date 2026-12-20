@@ -1,0 +1,25 @@
+{
+ "campaign": "E11-01-min",
+ "seeds": {
+  "start": 3001,
+  "n": 3
+ },
+ "drain_ms": 180000,
+ "audit_seeds": 1,
+ "design": [
+  {
+   "scenarios": [
+    "S05_stolen_key",
+    "S08_seq_reuse_bug",
+    "S12_beyond_horizon",
+    "S99_mixed"
+   ],
+   "arms": [
+    "PBTI",
+    "PBTI-R-60/10",
+    "B5-60/10",
+    "B5-RA-60/10"
+   ]
+  }
+ ]
+}

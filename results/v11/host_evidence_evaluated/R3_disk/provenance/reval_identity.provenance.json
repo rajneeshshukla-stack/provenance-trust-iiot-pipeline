@@ -1,0 +1,103 @@
+{
+ "experiment_id": "E11-09",
+ "name": "reval_identity",
+ "reviewer_ids": [
+  "R2-9-A"
+ ],
+ "command": [
+  "python3",
+  "experiments/v11/identity_controls.py",
+  "--out",
+  "results/v11/reval_disk/E11-09_identity_controls.json"
+ ],
+ "seed": null,
+ "cwd": "/mnt/c/Users/user/work/PBTI_V11",
+ "environment": {
+  "recorded": "2026-12-17T03:51:15-0600",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "os": "Ubuntu 26.04.1 LTS",
+  "wsl_version": "3.0.5.0",
+  "windows_version": "10.0.26300",
+  "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+  "logical_cpus": 8,
+  "mem_total_mb": 7833,
+  "mem_available_mb": 7293,
+  "swap_total_mb": 2048,
+  "swap_free_mb": 2048,
+  "python": "3.14.4",
+  "sqlite": "3.46.1",
+  "tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "sqlite_tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "tempdir_used": "/home/user/pbti_v11/perf_tmp",
+  "db_mount": {
+   "path": "/home/user/pbti_v11/perf_tmp",
+   "real_path": "/home/user/pbti_v11/perf_tmp",
+   "mount_point": "/",
+   "fstype": "ext4",
+   "source": "/dev/sdd",
+   "options": "rw,relatime;rw,discard,errors=remount-ro,data=ordered"
+  },
+  "disk_free_gb": 1012.0,
+  "git": {
+   "commit": "23a2e88a7cdad30468513cb1e1a4f795e733d952",
+   "dirty": true,
+   "dirty_files": [
+    "analysis/v11/make_perf_tables.py",
+    "analysis/v11/check_complexity.py"
+   ],
+   "diff_sha256": "d96ea1bfaec2e208545cfca7ab92adc80aaacb4acbe100dec9ff2f0702853fe5"
+  }
+ },
+ "watchdog": {
+  "need_mb": 1500,
+  "min_avail_mb": 1000,
+  "allow_ram_fs": false
+ },
+ "started": "2026-12-17T03:51:16-0600",
+ "status": "success",
+ "exit_code": 0,
+ "ended": "2026-12-17T03:51:17-0600",
+ "duration_s": 1.0,
+ "stopped_reason": null,
+ "guest_paging": {
+  "pswpin": 0,
+  "pswpout": 0,
+  "pgmajfault": 0,
+  "compact_stall": 0,
+  "allocstall": 0,
+  "psi_cpu_some_us": 3684,
+  "psi_memory_some_us": 0,
+  "psi_memory_full_us": 0,
+  "psi_io_some_us": 0,
+  "psi_io_full_us": 0,
+  "swapped_pages": 0,
+  "flagged": false
+ },
+ "peak_rss_tree_mb_sampled": 6,
+ "max_rss_single_process_mb": 34,
+ "cpu_user_s": 0.3,
+ "cpu_system_s": 0.1,
+ "min_mem_available_mb": 7293,
+ "max_swap_used_mb": 0,
+ "write_bytes_tree_mb_sampled": 0.0,
+ "disk_read_mb": 0.0,
+ "disk_written_mb": 0.0,
+ "cgroup": {
+  "memory_max": "5368709120",
+  "memory_peak": "28774400",
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "databases_observed": {},
+ "ram_backed_databases": [],
+ "monitor_csv": "reval_identity.monitor.csv",
+ "results": [
+  {
+   "path": "results/v11/reval_disk/E11-09_identity_controls.json",
+   "exists": true,
+   "bytes": 4815,
+   "lines": 363,
+   "sha256": "ea69473f8c46886bfc91ed5f363eb4304c29f3d570014084c12640faf1335ed6"
+  }
+ ]
+}

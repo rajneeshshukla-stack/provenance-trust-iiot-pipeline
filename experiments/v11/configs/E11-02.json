@@ -1,0 +1,30 @@
+{
+ "campaign": "E11-02",
+ "seeds": {
+  "start": 3001,
+  "n": 20
+ },
+ "drain_ms": 180000,
+ "audit_seeds": 1,
+ "design": [
+  {
+   "scenarios": [
+    "V11_W_hetero",
+    "V11_W_bursty",
+    "V11_W_outage",
+    "V11_W_multifork",
+    "V11_W_onefork"
+   ],
+   "arms": [
+    "PBTI",
+    "PBTI-R-60/10",
+    "B5-60/10",
+    "B5-ev",
+    "B5-RA-60/10",
+    "BP",
+    "B5-FC-60/10",
+    "B5-W60-60/10"
+   ]
+  }
+ ]
+}

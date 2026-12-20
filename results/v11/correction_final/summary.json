@@ -1,0 +1,108 @@
+{
+ "candidate": {
+  "commit": "d70af34fdc6f077dbb785d14456dd4eaf7c1b4b5",
+  "verifier_sha256": "f1f87b5434c580e23f19aa5d32c9a21fbb483a6d53ea4cb1e407a56c26c87b97",
+  "source_sha256": "f3187a353fc5b1c489814fbb40b591a9b160231f6eb7c968031757c1a8e6e096",
+  "durable_sha256": "67df377b226ce9b3d62c491505b4d07cf0fc46b2c4298241f1eee5edf880317c",
+  "changes_since_aud12_only_candidate": {
+   "src/pbti/v11/durable.py": {
+    "added": 36,
+    "removed": 8
+   },
+   "src/pbti/v11/trace_harness.py": {
+    "added": 2,
+    "removed": 1
+   },
+   "src/pbti/verifier.py": {
+    "added": 2,
+    "removed": 0
+   }
+  },
+  "oracle_sha256": "d8132c77755a5326acef5119fb01225d2f5cba387ab738574ec6f9e6824dc4cb"
+ },
+ "sample_review_groups": {
+  "groups": 25,
+  "runs": 1225,
+  "verifier_runs": 1811,
+  "admission_calls": 10934450,
+  "early_firings": 0,
+  "review_decisions": 390555,
+  "decisions_outside_credential_window": 0,
+  "credential_refusals": 0,
+  "groups_without_decisions": [],
+  "groups_not_rerun": [
+   "b5c_mixed_b5s",
+   "b5c_scen_b5s",
+   "v11_E11-01R",
+   "v11_E11-09",
+   "v11_E11-10",
+   "v3_ablations",
+   "v3_audit",
+   "v3_mixed_b4",
+   "v3_revocation",
+   "v3_scen_b4",
+   "v3_scenarios",
+   "v4_A3sc"
+  ],
+  "source_sha256": "f3187a353fc5b1c489814fbb40b591a9b160231f6eb7c968031757c1a8e6e096"
+ },
+ "tests": {
+  "passed": 251,
+  "skipped": 1
+ },
+ "crash": {
+  "cases": 48
+ },
+ "recovery_cases": {
+  "cases": 24,
+  "recovered_exactly": 24,
+  "wrong_configuration_stopped": 2,
+  "evaluated_log_stopped": true
+ },
+ "exhaustive": {
+  "traces": 2304,
+  "violations": 0,
+  "beyond_specification": 0
+ },
+ "differential": {
+  "traces": 40000,
+  "traces_with_discrepancy": 0,
+  "reviewer_window_traces": 5778,
+  "decisions_refused_for_the_credential_window": 2139
+ },
+ "mutation": {
+  "mutants": 38,
+  "killed_standard": 26,
+  "killed_extended": 35,
+  "survivors_standard": [
+   "retry-window-boundary",
+   "grace-boundary",
+   "not-yet-valid-off",
+   "taint-boundary",
+   "aud12-reintroduced",
+   "key-subject-unchecked",
+   "relay-subject-unchecked",
+   "reviewer-window-unchecked",
+   "reviewer-start-ignored",
+   "reviewer-end-ignored",
+   "reviewer-start-boundary",
+   "reviewer-end-boundary"
+  ],
+  "survivors_extended": [
+   "grace-boundary",
+   "retry-window-boundary",
+   "taint-boundary"
+  ],
+  "reviewer_mutants_killed_by_comparison": [
+   "reviewer-end-boundary",
+   "reviewer-end-ignored",
+   "reviewer-start-boundary",
+   "reviewer-start-ignored",
+   "reviewer-window-unchecked"
+  ]
+ },
+ "refmodel_b5": {
+  "comparisons": 14280,
+  "rows_differing": 0
+ }
+}

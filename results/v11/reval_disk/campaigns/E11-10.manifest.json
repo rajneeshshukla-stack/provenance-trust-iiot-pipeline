@@ -1,0 +1,40 @@
+{
+ "campaign": "E11-10",
+ "started": "2026-12-17T04:15:56-0600",
+ "command": "experiments/v11/run_v11.py experiments/v11/configs/E11-10.json --out results/v11/reval_disk/campaigns/E11-10.jsonl --workers 6 --seeds-n 1 --fastcanon",
+ "config_file": "experiments/v11/configs/E11-10.json",
+ "config_sha256": "9df4e9addba3653ab4d99d6f38150fea144c815768b460eec879ac5ecae826f9",
+ "config": {
+  "campaign": "E11-10",
+  "seeds": {
+   "start": 3001,
+   "n": 10
+  },
+  "drain_ms": 180000,
+  "design": [
+   {
+    "scenarios": [
+     "S05_stolen_key",
+     "S06_replay",
+     "S11_disconnect_recover",
+     "S99_mixed"
+    ],
+    "arms": [
+     "PBTI",
+     "MV-part4",
+     "MV-rr4",
+     "MV-rand4"
+    ]
+   }
+  ]
+ },
+ "n_specs": 16,
+ "source_sha256": "247092334c105046552c1d049509718850d997b3964be90c3638f755e79f7958",
+ "git_commit": "23a2e88a7cdad30468513cb1e1a4f795e733d952",
+ "git_dirty_src": false,
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "cryptography": "50.0.1",
+ "fastcanon": true,
+ "workers": 6
+}

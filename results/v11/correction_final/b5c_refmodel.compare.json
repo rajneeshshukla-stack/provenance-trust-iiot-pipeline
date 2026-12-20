@@ -1,0 +1,10 @@
+{
+ "stored_rows": 14280,
+ "new_rows": 14280,
+ "missing": 0,
+ "extra": 0,
+ "different": 0,
+ "excluded_fields": [
+  "t_corrected_s"
+ ]
+}

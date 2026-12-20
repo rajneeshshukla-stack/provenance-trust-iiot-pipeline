@@ -1,0 +1,17 @@
+{
+ "stored_rows": 20,
+ "new_rows": 1,
+ "matched": 1,
+ "different": 0,
+ "differing_fields": {},
+ "missing_in_stored": [],
+ "stored_not_rerun": 0,
+ "new_errors": 0,
+ "rows_sharing_identifiers": 0,
+ "provenance_fields_excluded": [],
+ "fields_only_in_new": [
+  "legit_rx_conflict",
+  "legit_rx_quarantined",
+  "legit_rx_rejected"
+ ]
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below (citation details to be completed on publication)."
+title: "PBTI-IIoT: Provenance-Bound Trust-Aware Ingestion for Industrial IoT edge-to-cloud data pipelines (reference implementation and testbed)"
+version: "1.1.0"
+repository-code: "https://github.com/rajneeshshukla-stack/provenance-trust-iiot-pipeline"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - family-names: Shukla
+    given-names: Rajneesh
+    affiliation: "Independent Researcher, Houston, TX, USA"
+    email: rajneeshshukla@ieee.org
+    orcid: "https://orcid.org/0009-0008-3618-192X"
+  - family-names: Gupta
+    given-names: Punit
+    affiliation: "Independent Researcher, Mountain View, CA, USA"
+    email: punitgupta@ieee.org
+    orcid: "https://orcid.org/0009-0005-8312-7844"
+preferred-citation:
+  type: article
+  title: "Conflict Containment and Release Policies for Industrial IoT Edge-to-Cloud Data Pipelines: Measured Security-Availability Trade-offs"
+  authors:
+    - family-names: Shukla
+      given-names: Rajneesh
+      orcid: "https://orcid.org/0009-0008-3618-192X"
+    - family-names: Gupta
+      given-names: Punit
+      orcid: "https://orcid.org/0009-0005-8312-7844"
+  journal: "IEEE Access"
+  status: submitted
+  year: 2026

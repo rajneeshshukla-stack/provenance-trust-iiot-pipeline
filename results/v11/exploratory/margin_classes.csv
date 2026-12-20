@@ -1,0 +1,2276 @@
+campaign,multiplier,outcome,cell,arm,ref,mean_d,margin,class
+E11-01,0.25,O1,S05_stolen_key,B5-60/10,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-ev,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S05_stolen_key,BP,PBTI,72.93333333333334,0.25,worse beyond margin
+E11-01,0.25,O1,S05_stolen_key,B5s,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,BP,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-ev,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,BP,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S12_beyond_horizon,B5s,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-60/10,PBTI,-0.03333333333333333,0.25,equivalent within margin
+E11-01,0.25,O1,S99_mixed,B5-ev,PBTI,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-60/10,PBTI-R-60/10,-0.03333333333333333,0.25,equivalent within margin
+E11-01,0.25,O1,S99_mixed,B5-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-RA-ev,B5-ev,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.03333333333333333,0.25,equivalent within margin
+E11-01,0.25,O1,S99_mixed,B5-RA-ev,PBTI-R-ev,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,B5-W60-60/10,B5-60/10,0.03333333333333333,0.25,equivalent within margin
+E11-01,0.25,O1,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.25,identical
+E11-01,0.25,O1,S99_mixed,BP,PBTI,66.3,0.25,worse beyond margin
+E11-01,0.25,O1,S99_mixed,B5s,B5-60/10,-0.2,0.25,inconclusive
+E11-01,0.25,O2,S05_stolen_key,B5-60/10,PBTI,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-ev,PBTI,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-RA-ev,B5-ev,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S05_stolen_key,BP,PBTI,-48.06666666666667,18.0,better beyond margin
+E11-01,0.25,O2,S05_stolen_key,B5s,B5-60/10,713.0666666666667,18.0,worse beyond margin
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-ev,PBTI,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S08_seq_reuse_bug,BP,PBTI,-12.0,18.0,equivalent within margin (significant difference)
+E11-01,0.25,O2,S08_seq_reuse_bug,B5s,B5-60/10,390.0,18.0,worse beyond margin
+E11-01,0.25,O2,S12_beyond_horizon,B5-60/10,PBTI,-193.83333333333334,18.0,better beyond margin
+E11-01,0.25,O2,S12_beyond_horizon,B5-ev,PBTI,-193.83333333333334,18.0,better beyond margin
+E11-01,0.25,O2,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,BP,PBTI,0.0,18.0,identical
+E11-01,0.25,O2,S12_beyond_horizon,B5s,B5-60/10,193.83333333333334,18.0,worse beyond margin
+E11-01,0.25,O2,S99_mixed,B5-60/10,PBTI,-55.0,17.9875,better beyond margin
+E11-01,0.25,O2,S99_mixed,B5-ev,PBTI,-59.8,17.9875,better beyond margin
+E11-01,0.25,O2,S99_mixed,B5-60/10,PBTI-R-60/10,1.5666666666666667,17.9875,equivalent within margin (significant difference)
+E11-01,0.25,O2,S99_mixed,B5-ev,PBTI-R-ev,1.1666666666666667,17.9875,equivalent within margin (significant difference)
+E11-01,0.25,O2,S99_mixed,B5-RA-60/10,B5-60/10,22.833333333333332,17.9875,"different, within margin"
+E11-01,0.25,O2,S99_mixed,B5-RT0-60/10,B5-60/10,5.766666666666667,17.9875,equivalent within margin
+E11-01,0.25,O2,S99_mixed,B5-RA-ev,B5-ev,0.0,17.9875,identical
+E11-01,0.25,O2,S99_mixed,B5-RA-60/10,PBTI-R-60/10,24.4,17.9875,"different, within margin"
+E11-01,0.25,O2,S99_mixed,B5-RA-ev,PBTI-R-ev,1.1666666666666667,17.9875,equivalent within margin (significant difference)
+E11-01,0.25,O2,S99_mixed,B5-FC-60/10,B5-60/10,-0.23333333333333334,17.9875,equivalent within margin
+E11-01,0.25,O2,S99_mixed,B5-W60-60/10,B5-60/10,-0.23333333333333334,17.9875,equivalent within margin
+E11-01,0.25,O2,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.3333333333333333,17.9875,equivalent within margin
+E11-01,0.25,O2,S99_mixed,BP,PBTI,-59.96666666666667,17.9875,better beyond margin
+E11-01,0.25,O2,S99_mixed,B5s,B5-60/10,875.5,17.9875,worse beyond margin
+E11-01,0.25,NLX,S05_stolen_key,B5-60/10,PBTI,-23.87590000000079,15.0,better beyond margin
+E11-01,0.25,NLX,S05_stolen_key,B5-ev,PBTI,-2.596799999999833,15.0,equivalent within margin (significant difference)
+E11-01,0.25,NLX,S05_stolen_key,B5-60/10,PBTI-R-60/10,-23.87590000000079,15.0,better beyond margin
+E11-01,0.25,NLX,S05_stolen_key,B5-ev,PBTI-R-ev,-2.596799999999833,15.0,equivalent within margin (significant difference)
+E11-01,0.25,NLX,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S05_stolen_key,B5-RA-ev,B5-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-23.87590000000079,15.0,better beyond margin
+E11-01,0.25,NLX,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-2.596799999999833,15.0,equivalent within margin (significant difference)
+E11-01,0.25,NLX,S05_stolen_key,B5-FC-60/10,B5-60/10,2.159566666666069,15.0,equivalent within margin (significant difference)
+E11-01,0.25,NLX,S05_stolen_key,B5-W60-60/10,B5-60/10,2.4700666666666318,15.0,equivalent within margin (significant difference)
+E11-01,0.25,NLX,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,2.159566666666069,15.0,equivalent within margin (significant difference)
+E11-01,0.25,NLX,S05_stolen_key,BP,PBTI,24180.962033333333,15.0,worse beyond margin
+E11-01,0.25,NLX,S05_stolen_key,B5s,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-ev,PBTI,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,BP,PBTI,0.0,15.0,identical
+E11-01,0.25,NLX,S08_seq_reuse_bug,B5s,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-60/10,PBTI,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-ev,PBTI,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,BP,PBTI,0.0,15.0,identical
+E11-01,0.25,NLX,S12_beyond_horizon,B5s,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S99_mixed,B5-60/10,PBTI,-1810.0604,15.0,better beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-ev,PBTI,-27.61913333333335,15.0,better beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-60/10,PBTI-R-60/10,-1810.0604,15.0,better beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-ev,PBTI-R-ev,-27.61913333333335,15.0,better beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,15.0,identical
+E11-01,0.25,NLX,S99_mixed,B5-RA-ev,B5-ev,0.0,15.0,identical
+E11-01,0.25,NLX,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-1810.0604,15.0,better beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-RA-ev,PBTI-R-ev,-27.61913333333335,15.0,better beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-FC-60/10,B5-60/10,12.377000000000011,15.0,"different, within margin"
+E11-01,0.25,NLX,S99_mixed,B5-W60-60/10,B5-60/10,47.68736666666668,15.0,worse beyond margin
+E11-01,0.25,NLX,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,12.377000000000011,15.0,"different, within margin"
+E11-01,0.25,NLX,S99_mixed,BP,PBTI,22820.860833333332,15.0,worse beyond margin
+E11-01,0.25,NLX,S99_mixed,B5s,B5-60/10,-100.66666666666667,15.0,better beyond margin
+E11-01,0.25,W,S05_stolen_key,B5-60/10,PBTI,6.434641074074075,0.15,worse beyond margin
+E11-01,0.25,W,S05_stolen_key,B5-ev,PBTI,0.008613805555555664,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S05_stolen_key,B5-60/10,PBTI-R-60/10,6.434641074074075,0.15,worse beyond margin
+E11-01,0.25,W,S05_stolen_key,B5-ev,PBTI-R-ev,0.008613805555555664,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.15,identical
+E11-01,0.25,W,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,6.434641074074075,0.15,worse beyond margin
+E11-01,0.25,W,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.008613805555555664,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S05_stolen_key,B5-FC-60/10,B5-60/10,-0.9123010462962966,0.15,better beyond margin
+E11-01,0.25,W,S05_stolen_key,B5-W60-60/10,B5-60/10,-0.947711101851852,0.15,better beyond margin
+E11-01,0.25,W,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,-0.9123010462962966,0.15,better beyond margin
+E11-01,0.25,W,S05_stolen_key,BP,PBTI,-2.2188145,0.15,better beyond margin
+E11-01,0.25,W,S05_stolen_key,B5s,B5-60/10,24.16435185185185,0.15,worse beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5-60/10,PBTI,3.519010763888889,0.15,worse beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5-ev,PBTI,0.0005549027777777697,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,3.519010763888889,0.15,worse beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0005549027777777697,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.15,identical
+E11-01,0.25,W,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,3.519010763888889,0.15,worse beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0005549027777777697,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,-1.0696657407407408,0.15,better beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,-1.3699905416666667,0.15,better beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,-1.0696657407407408,0.15,better beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,BP,PBTI,-0.5349267638888889,0.15,better beyond margin
+E11-01,0.25,W,S08_seq_reuse_bug,B5s,B5-60/10,11.659907407407411,0.15,worse beyond margin
+E11-01,0.25,W,S12_beyond_horizon,B5-60/10,PBTI,-5.384259259259259,0.15,better beyond margin
+E11-01,0.25,W,S12_beyond_horizon,B5-ev,PBTI,-7.2468326851851845,0.15,better beyond margin
+E11-01,0.25,W,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.15,identical
+E11-01,0.25,W,S12_beyond_horizon,BP,PBTI,2.3684757858670006e-16,0.15,equivalent within margin
+E11-01,0.25,W,S12_beyond_horizon,B5s,B5-60/10,5.384259259259259,0.15,worse beyond margin
+E11-01,0.25,W,S99_mixed,B5-60/10,PBTI,5.794423154968729,0.15,worse beyond margin
+E11-01,0.25,W,S99_mixed,B5-ev,PBTI,-2.392101904100069,0.15,better beyond margin
+E11-01,0.25,W,S99_mixed,B5-60/10,PBTI-R-60/10,7.523633254574936,0.15,worse beyond margin
+E11-01,0.25,W,S99_mixed,B5-ev,PBTI-R-ev,0.060959828584664894,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S99_mixed,B5-RA-60/10,B5-60/10,0.7475561732684732,0.15,worse beyond margin
+E11-01,0.25,W,S99_mixed,B5-RT0-60/10,B5-60/10,0.21315728515172588,0.15,inconclusive
+E11-01,0.25,W,S99_mixed,B5-RA-ev,B5-ev,0.0,0.15,identical
+E11-01,0.25,W,S99_mixed,B5-RA-60/10,PBTI-R-60/10,8.27118942784341,0.15,worse beyond margin
+E11-01,0.25,W,S99_mixed,B5-RA-ev,PBTI-R-ev,0.060959828584664894,0.15,equivalent within margin (significant difference)
+E11-01,0.25,W,S99_mixed,B5-FC-60/10,B5-60/10,-1.3950458188556873,0.15,better beyond margin
+E11-01,0.25,W,S99_mixed,B5-W60-60/10,B5-60/10,-1.4797197451934214,0.15,better beyond margin
+E11-01,0.25,W,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,-1.3813789205466762,0.15,better beyond margin
+E11-01,0.25,W,S99_mixed,BP,PBTI,-2.7275465508454952,0.15,better beyond margin
+E11-01,0.25,W,S99_mixed,B5s,B5-60/10,28.402927157748437,0.15,worse beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5-60/10,PBTI,-0.1021759259259259,0.0025,worse beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5-ev,PBTI,-0.0002685185185185235,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S05_stolen_key,B5-60/10,PBTI-R-60/10,-0.1021759259259259,0.0025,worse beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5-ev,PBTI-R-ev,-0.0002685185185185235,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-0.1021759259259259,0.0025,worse beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-0.0002685185185185235,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S05_stolen_key,B5-FC-60/10,B5-60/10,0.014273148148148137,0.0025,better beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5-W60-60/10,B5-60/10,0.014990740740740742,0.0025,better beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.014273148148148137,0.0025,better beyond margin
+E11-01,0.25,AV5,S05_stolen_key,BP,PBTI,0.0033981481481481354,0.0025,better beyond margin
+E11-01,0.25,AV5,S05_stolen_key,B5s,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-60/10,PBTI,-0.05472222222222225,0.0025,worse beyond margin
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,-0.05472222222222225,0.0025,worse beyond margin
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,-0.05472222222222225,0.0025,worse beyond margin
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.01697222222222221,0.0025,better beyond margin
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.021648148148148128,0.0025,better beyond margin
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.01697222222222221,0.0025,better beyond margin
+E11-01,0.25,AV5,S08_seq_reuse_bug,BP,PBTI,0.0005555555555555314,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-ev,PBTI,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,BP,PBTI,0.0,0.0025,identical
+E11-01,0.25,AV5,S12_beyond_horizon,B5s,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S99_mixed,B5-60/10,PBTI,-0.1141672457725272,0.0025,worse beyond margin
+E11-01,0.25,AV5,S99_mixed,B5-ev,PBTI,-0.0005559416261292489,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S99_mixed,B5-60/10,PBTI-R-60/10,-0.1141672457725272,0.0025,worse beyond margin
+E11-01,0.25,AV5,S99_mixed,B5-ev,PBTI-R-ev,-0.0005559416261292489,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.0025,identical
+E11-01,0.25,AV5,S99_mixed,B5-RA-ev,B5-ev,0.0,0.0025,identical
+E11-01,0.25,AV5,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.1141672457725272,0.0025,worse beyond margin
+E11-01,0.25,AV5,S99_mixed,B5-RA-ev,PBTI-R-ev,-0.0005559416261292489,0.0025,equivalent within margin (significant difference)
+E11-01,0.25,AV5,S99_mixed,B5-FC-60/10,B5-60/10,0.02353486217280519,0.0025,better beyond margin
+E11-01,0.25,AV5,S99_mixed,B5-W60-60/10,B5-60/10,0.02420199212416028,0.0025,better beyond margin
+E11-01,0.25,AV5,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.02353486217280519,0.0025,better beyond margin
+E11-01,0.25,AV5,S99_mixed,BP,PBTI,0.004086170952050039,0.0025,better beyond margin
+E11-01,0.25,AV5,S99_mixed,B5s,B5-60/10,0.0,0.0025,identical
+E11-01,0.5,O1,S05_stolen_key,B5-60/10,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-ev,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S05_stolen_key,BP,PBTI,72.93333333333334,0.5,worse beyond margin
+E11-01,0.5,O1,S05_stolen_key,B5s,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,BP,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-ev,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,BP,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S12_beyond_horizon,B5s,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-60/10,PBTI,-0.03333333333333333,0.5,equivalent within margin
+E11-01,0.5,O1,S99_mixed,B5-ev,PBTI,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-60/10,PBTI-R-60/10,-0.03333333333333333,0.5,equivalent within margin
+E11-01,0.5,O1,S99_mixed,B5-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-RA-ev,B5-ev,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.03333333333333333,0.5,equivalent within margin
+E11-01,0.5,O1,S99_mixed,B5-RA-ev,PBTI-R-ev,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,B5-W60-60/10,B5-60/10,0.03333333333333333,0.5,equivalent within margin
+E11-01,0.5,O1,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.5,identical
+E11-01,0.5,O1,S99_mixed,BP,PBTI,66.3,0.5,worse beyond margin
+E11-01,0.5,O1,S99_mixed,B5s,B5-60/10,-0.2,0.5,equivalent within margin
+E11-01,0.5,O2,S05_stolen_key,B5-60/10,PBTI,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-ev,PBTI,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-RA-ev,B5-ev,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S05_stolen_key,BP,PBTI,-48.06666666666667,36.0,better beyond margin
+E11-01,0.5,O2,S05_stolen_key,B5s,B5-60/10,713.0666666666667,36.0,worse beyond margin
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-ev,PBTI,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S08_seq_reuse_bug,BP,PBTI,-12.0,36.0,equivalent within margin (significant difference)
+E11-01,0.5,O2,S08_seq_reuse_bug,B5s,B5-60/10,390.0,36.0,worse beyond margin
+E11-01,0.5,O2,S12_beyond_horizon,B5-60/10,PBTI,-193.83333333333334,36.0,better beyond margin
+E11-01,0.5,O2,S12_beyond_horizon,B5-ev,PBTI,-193.83333333333334,36.0,better beyond margin
+E11-01,0.5,O2,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,BP,PBTI,0.0,36.0,identical
+E11-01,0.5,O2,S12_beyond_horizon,B5s,B5-60/10,193.83333333333334,36.0,worse beyond margin
+E11-01,0.5,O2,S99_mixed,B5-60/10,PBTI,-55.0,35.975,better beyond margin
+E11-01,0.5,O2,S99_mixed,B5-ev,PBTI,-59.8,35.975,better beyond margin
+E11-01,0.5,O2,S99_mixed,B5-60/10,PBTI-R-60/10,1.5666666666666667,35.975,equivalent within margin (significant difference)
+E11-01,0.5,O2,S99_mixed,B5-ev,PBTI-R-ev,1.1666666666666667,35.975,equivalent within margin (significant difference)
+E11-01,0.5,O2,S99_mixed,B5-RA-60/10,B5-60/10,22.833333333333332,35.975,equivalent within margin (significant difference)
+E11-01,0.5,O2,S99_mixed,B5-RT0-60/10,B5-60/10,5.766666666666667,35.975,equivalent within margin
+E11-01,0.5,O2,S99_mixed,B5-RA-ev,B5-ev,0.0,35.975,identical
+E11-01,0.5,O2,S99_mixed,B5-RA-60/10,PBTI-R-60/10,24.4,35.975,equivalent within margin (significant difference)
+E11-01,0.5,O2,S99_mixed,B5-RA-ev,PBTI-R-ev,1.1666666666666667,35.975,equivalent within margin (significant difference)
+E11-01,0.5,O2,S99_mixed,B5-FC-60/10,B5-60/10,-0.23333333333333334,35.975,equivalent within margin
+E11-01,0.5,O2,S99_mixed,B5-W60-60/10,B5-60/10,-0.23333333333333334,35.975,equivalent within margin
+E11-01,0.5,O2,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.3333333333333333,35.975,equivalent within margin
+E11-01,0.5,O2,S99_mixed,BP,PBTI,-59.96666666666667,35.975,better beyond margin
+E11-01,0.5,O2,S99_mixed,B5s,B5-60/10,875.5,35.975,worse beyond margin
+E11-01,0.5,NLX,S05_stolen_key,B5-60/10,PBTI,-23.87590000000079,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-ev,PBTI,-2.596799999999833,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-60/10,PBTI-R-60/10,-23.87590000000079,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-ev,PBTI-R-ev,-2.596799999999833,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S05_stolen_key,B5-RA-ev,B5-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-23.87590000000079,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-2.596799999999833,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-FC-60/10,B5-60/10,2.159566666666069,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-W60-60/10,B5-60/10,2.4700666666666318,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,2.159566666666069,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S05_stolen_key,BP,PBTI,24180.962033333333,30.0,worse beyond margin
+E11-01,0.5,NLX,S05_stolen_key,B5s,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-ev,PBTI,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,BP,PBTI,0.0,30.0,identical
+E11-01,0.5,NLX,S08_seq_reuse_bug,B5s,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-60/10,PBTI,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-ev,PBTI,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,BP,PBTI,0.0,30.0,identical
+E11-01,0.5,NLX,S12_beyond_horizon,B5s,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S99_mixed,B5-60/10,PBTI,-1810.0604,30.0,better beyond margin
+E11-01,0.5,NLX,S99_mixed,B5-ev,PBTI,-27.61913333333335,30.0,"different, within margin"
+E11-01,0.5,NLX,S99_mixed,B5-60/10,PBTI-R-60/10,-1810.0604,30.0,better beyond margin
+E11-01,0.5,NLX,S99_mixed,B5-ev,PBTI-R-ev,-27.61913333333335,30.0,"different, within margin"
+E11-01,0.5,NLX,S99_mixed,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,30.0,identical
+E11-01,0.5,NLX,S99_mixed,B5-RA-ev,B5-ev,0.0,30.0,identical
+E11-01,0.5,NLX,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-1810.0604,30.0,better beyond margin
+E11-01,0.5,NLX,S99_mixed,B5-RA-ev,PBTI-R-ev,-27.61913333333335,30.0,"different, within margin"
+E11-01,0.5,NLX,S99_mixed,B5-FC-60/10,B5-60/10,12.377000000000011,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S99_mixed,B5-W60-60/10,B5-60/10,47.68736666666668,30.0,"different, within margin"
+E11-01,0.5,NLX,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,12.377000000000011,30.0,equivalent within margin (significant difference)
+E11-01,0.5,NLX,S99_mixed,BP,PBTI,22820.860833333332,30.0,worse beyond margin
+E11-01,0.5,NLX,S99_mixed,B5s,B5-60/10,-100.66666666666667,30.0,better beyond margin
+E11-01,0.5,W,S05_stolen_key,B5-60/10,PBTI,6.434641074074075,0.3,worse beyond margin
+E11-01,0.5,W,S05_stolen_key,B5-ev,PBTI,0.008613805555555664,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S05_stolen_key,B5-60/10,PBTI-R-60/10,6.434641074074075,0.3,worse beyond margin
+E11-01,0.5,W,S05_stolen_key,B5-ev,PBTI-R-ev,0.008613805555555664,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.3,identical
+E11-01,0.5,W,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,6.434641074074075,0.3,worse beyond margin
+E11-01,0.5,W,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.008613805555555664,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S05_stolen_key,B5-FC-60/10,B5-60/10,-0.9123010462962966,0.3,better beyond margin
+E11-01,0.5,W,S05_stolen_key,B5-W60-60/10,B5-60/10,-0.947711101851852,0.3,better beyond margin
+E11-01,0.5,W,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,-0.9123010462962966,0.3,better beyond margin
+E11-01,0.5,W,S05_stolen_key,BP,PBTI,-2.2188145,0.3,better beyond margin
+E11-01,0.5,W,S05_stolen_key,B5s,B5-60/10,24.16435185185185,0.3,worse beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5-60/10,PBTI,3.519010763888889,0.3,worse beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5-ev,PBTI,0.0005549027777777697,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,3.519010763888889,0.3,worse beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0005549027777777697,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.3,identical
+E11-01,0.5,W,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,3.519010763888889,0.3,worse beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0005549027777777697,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,-1.0696657407407408,0.3,better beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,-1.3699905416666667,0.3,better beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,-1.0696657407407408,0.3,better beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,BP,PBTI,-0.5349267638888889,0.3,better beyond margin
+E11-01,0.5,W,S08_seq_reuse_bug,B5s,B5-60/10,11.659907407407411,0.3,worse beyond margin
+E11-01,0.5,W,S12_beyond_horizon,B5-60/10,PBTI,-5.384259259259259,0.3,better beyond margin
+E11-01,0.5,W,S12_beyond_horizon,B5-ev,PBTI,-7.2468326851851845,0.3,better beyond margin
+E11-01,0.5,W,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.3,identical
+E11-01,0.5,W,S12_beyond_horizon,BP,PBTI,2.3684757858670006e-16,0.3,equivalent within margin
+E11-01,0.5,W,S12_beyond_horizon,B5s,B5-60/10,5.384259259259259,0.3,worse beyond margin
+E11-01,0.5,W,S99_mixed,B5-60/10,PBTI,5.794423154968729,0.3,worse beyond margin
+E11-01,0.5,W,S99_mixed,B5-ev,PBTI,-2.392101904100069,0.3,better beyond margin
+E11-01,0.5,W,S99_mixed,B5-60/10,PBTI-R-60/10,7.523633254574936,0.3,worse beyond margin
+E11-01,0.5,W,S99_mixed,B5-ev,PBTI-R-ev,0.060959828584664894,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S99_mixed,B5-RA-60/10,B5-60/10,0.7475561732684732,0.3,worse beyond margin
+E11-01,0.5,W,S99_mixed,B5-RT0-60/10,B5-60/10,0.21315728515172588,0.3,inconclusive
+E11-01,0.5,W,S99_mixed,B5-RA-ev,B5-ev,0.0,0.3,identical
+E11-01,0.5,W,S99_mixed,B5-RA-60/10,PBTI-R-60/10,8.27118942784341,0.3,worse beyond margin
+E11-01,0.5,W,S99_mixed,B5-RA-ev,PBTI-R-ev,0.060959828584664894,0.3,equivalent within margin (significant difference)
+E11-01,0.5,W,S99_mixed,B5-FC-60/10,B5-60/10,-1.3950458188556873,0.3,better beyond margin
+E11-01,0.5,W,S99_mixed,B5-W60-60/10,B5-60/10,-1.4797197451934214,0.3,better beyond margin
+E11-01,0.5,W,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,-1.3813789205466762,0.3,better beyond margin
+E11-01,0.5,W,S99_mixed,BP,PBTI,-2.7275465508454952,0.3,better beyond margin
+E11-01,0.5,W,S99_mixed,B5s,B5-60/10,28.402927157748437,0.3,worse beyond margin
+E11-01,0.5,AV5,S05_stolen_key,B5-60/10,PBTI,-0.1021759259259259,0.005,worse beyond margin
+E11-01,0.5,AV5,S05_stolen_key,B5-ev,PBTI,-0.0002685185185185235,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S05_stolen_key,B5-60/10,PBTI-R-60/10,-0.1021759259259259,0.005,worse beyond margin
+E11-01,0.5,AV5,S05_stolen_key,B5-ev,PBTI-R-ev,-0.0002685185185185235,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-0.1021759259259259,0.005,worse beyond margin
+E11-01,0.5,AV5,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-0.0002685185185185235,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S05_stolen_key,B5-FC-60/10,B5-60/10,0.014273148148148137,0.005,better beyond margin
+E11-01,0.5,AV5,S05_stolen_key,B5-W60-60/10,B5-60/10,0.014990740740740742,0.005,better beyond margin
+E11-01,0.5,AV5,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.014273148148148137,0.005,better beyond margin
+E11-01,0.5,AV5,S05_stolen_key,BP,PBTI,0.0033981481481481354,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S05_stolen_key,B5s,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-60/10,PBTI,-0.05472222222222225,0.005,worse beyond margin
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,-0.05472222222222225,0.005,worse beyond margin
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,-0.05472222222222225,0.005,worse beyond margin
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.01697222222222221,0.005,better beyond margin
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.021648148148148128,0.005,better beyond margin
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.01697222222222221,0.005,better beyond margin
+E11-01,0.5,AV5,S08_seq_reuse_bug,BP,PBTI,0.0005555555555555314,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-ev,PBTI,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,BP,PBTI,0.0,0.005,identical
+E11-01,0.5,AV5,S12_beyond_horizon,B5s,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S99_mixed,B5-60/10,PBTI,-0.1141672457725272,0.005,worse beyond margin
+E11-01,0.5,AV5,S99_mixed,B5-ev,PBTI,-0.0005559416261292489,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S99_mixed,B5-60/10,PBTI-R-60/10,-0.1141672457725272,0.005,worse beyond margin
+E11-01,0.5,AV5,S99_mixed,B5-ev,PBTI-R-ev,-0.0005559416261292489,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.005,identical
+E11-01,0.5,AV5,S99_mixed,B5-RA-ev,B5-ev,0.0,0.005,identical
+E11-01,0.5,AV5,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.1141672457725272,0.005,worse beyond margin
+E11-01,0.5,AV5,S99_mixed,B5-RA-ev,PBTI-R-ev,-0.0005559416261292489,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S99_mixed,B5-FC-60/10,B5-60/10,0.02353486217280519,0.005,better beyond margin
+E11-01,0.5,AV5,S99_mixed,B5-W60-60/10,B5-60/10,0.02420199212416028,0.005,better beyond margin
+E11-01,0.5,AV5,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.02353486217280519,0.005,better beyond margin
+E11-01,0.5,AV5,S99_mixed,BP,PBTI,0.004086170952050039,0.005,equivalent within margin (significant difference)
+E11-01,0.5,AV5,S99_mixed,B5s,B5-60/10,0.0,0.005,identical
+E11-01,1.0,O1,S05_stolen_key,B5-60/10,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-ev,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-RA-ev,B5-ev,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S05_stolen_key,BP,PBTI,72.93333333333334,1.0,worse beyond margin
+E11-01,1.0,O1,S05_stolen_key,B5s,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-ev,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,BP,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S08_seq_reuse_bug,B5s,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-60/10,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-ev,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,BP,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S12_beyond_horizon,B5s,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-60/10,PBTI,-0.03333333333333333,1.0,equivalent within margin
+E11-01,1.0,O1,S99_mixed,B5-ev,PBTI,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-60/10,PBTI-R-60/10,-0.03333333333333333,1.0,equivalent within margin
+E11-01,1.0,O1,S99_mixed,B5-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-RA-ev,B5-ev,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.03333333333333333,1.0,equivalent within margin
+E11-01,1.0,O1,S99_mixed,B5-RA-ev,PBTI-R-ev,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,B5-W60-60/10,B5-60/10,0.03333333333333333,1.0,equivalent within margin
+E11-01,1.0,O1,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.0,1.0,identical
+E11-01,1.0,O1,S99_mixed,BP,PBTI,66.3,1.0,worse beyond margin
+E11-01,1.0,O1,S99_mixed,B5s,B5-60/10,-0.2,1.0,equivalent within margin
+E11-01,1.0,O2,S05_stolen_key,B5-60/10,PBTI,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-ev,PBTI,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-RA-ev,B5-ev,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S05_stolen_key,BP,PBTI,-48.06666666666667,72.0,equivalent within margin (significant difference)
+E11-01,1.0,O2,S05_stolen_key,B5s,B5-60/10,713.0666666666667,72.0,worse beyond margin
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-ev,PBTI,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S08_seq_reuse_bug,BP,PBTI,-12.0,72.0,equivalent within margin (significant difference)
+E11-01,1.0,O2,S08_seq_reuse_bug,B5s,B5-60/10,390.0,72.0,worse beyond margin
+E11-01,1.0,O2,S12_beyond_horizon,B5-60/10,PBTI,-193.83333333333334,72.0,better beyond margin
+E11-01,1.0,O2,S12_beyond_horizon,B5-ev,PBTI,-193.83333333333334,72.0,better beyond margin
+E11-01,1.0,O2,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,BP,PBTI,0.0,72.0,identical
+E11-01,1.0,O2,S12_beyond_horizon,B5s,B5-60/10,193.83333333333334,72.0,worse beyond margin
+E11-01,1.0,O2,S99_mixed,B5-60/10,PBTI,-55.0,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-ev,PBTI,-59.8,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-60/10,PBTI-R-60/10,1.5666666666666667,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-ev,PBTI-R-ev,1.1666666666666667,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-RA-60/10,B5-60/10,22.833333333333332,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-RT0-60/10,B5-60/10,5.766666666666667,71.95,equivalent within margin
+E11-01,1.0,O2,S99_mixed,B5-RA-ev,B5-ev,0.0,71.95,identical
+E11-01,1.0,O2,S99_mixed,B5-RA-60/10,PBTI-R-60/10,24.4,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-RA-ev,PBTI-R-ev,1.1666666666666667,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5-FC-60/10,B5-60/10,-0.23333333333333334,71.95,equivalent within margin
+E11-01,1.0,O2,S99_mixed,B5-W60-60/10,B5-60/10,-0.23333333333333334,71.95,equivalent within margin
+E11-01,1.0,O2,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.3333333333333333,71.95,equivalent within margin
+E11-01,1.0,O2,S99_mixed,BP,PBTI,-59.96666666666667,71.95,equivalent within margin (significant difference)
+E11-01,1.0,O2,S99_mixed,B5s,B5-60/10,875.5,71.95,worse beyond margin
+E11-01,1.0,NLX,S05_stolen_key,B5-60/10,PBTI,-23.87590000000079,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-ev,PBTI,-2.596799999999833,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-60/10,PBTI-R-60/10,-23.87590000000079,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-ev,PBTI-R-ev,-2.596799999999833,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S05_stolen_key,B5-RA-ev,B5-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-23.87590000000079,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-2.596799999999833,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-FC-60/10,B5-60/10,2.159566666666069,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-W60-60/10,B5-60/10,2.4700666666666318,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,2.159566666666069,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S05_stolen_key,BP,PBTI,24180.962033333333,60.0,worse beyond margin
+E11-01,1.0,NLX,S05_stolen_key,B5s,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-ev,PBTI,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,BP,PBTI,0.0,60.0,identical
+E11-01,1.0,NLX,S08_seq_reuse_bug,B5s,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-60/10,PBTI,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-ev,PBTI,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,BP,PBTI,0.0,60.0,identical
+E11-01,1.0,NLX,S12_beyond_horizon,B5s,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S99_mixed,B5-60/10,PBTI,-1810.0604,60.0,better beyond margin
+E11-01,1.0,NLX,S99_mixed,B5-ev,PBTI,-27.61913333333335,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S99_mixed,B5-60/10,PBTI-R-60/10,-1810.0604,60.0,better beyond margin
+E11-01,1.0,NLX,S99_mixed,B5-ev,PBTI-R-ev,-27.61913333333335,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S99_mixed,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,60.0,identical
+E11-01,1.0,NLX,S99_mixed,B5-RA-ev,B5-ev,0.0,60.0,identical
+E11-01,1.0,NLX,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-1810.0604,60.0,better beyond margin
+E11-01,1.0,NLX,S99_mixed,B5-RA-ev,PBTI-R-ev,-27.61913333333335,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S99_mixed,B5-FC-60/10,B5-60/10,12.377000000000011,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S99_mixed,B5-W60-60/10,B5-60/10,47.68736666666668,60.0,"different, within margin"
+E11-01,1.0,NLX,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,12.377000000000011,60.0,equivalent within margin (significant difference)
+E11-01,1.0,NLX,S99_mixed,BP,PBTI,22820.860833333332,60.0,worse beyond margin
+E11-01,1.0,NLX,S99_mixed,B5s,B5-60/10,-100.66666666666667,60.0,"different, within margin"
+E11-01,1.0,W,S05_stolen_key,B5-60/10,PBTI,6.434641074074075,0.6,worse beyond margin
+E11-01,1.0,W,S05_stolen_key,B5-ev,PBTI,0.008613805555555664,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S05_stolen_key,B5-60/10,PBTI-R-60/10,6.434641074074075,0.6,worse beyond margin
+E11-01,1.0,W,S05_stolen_key,B5-ev,PBTI-R-ev,0.008613805555555664,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.6,identical
+E11-01,1.0,W,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,6.434641074074075,0.6,worse beyond margin
+E11-01,1.0,W,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.008613805555555664,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S05_stolen_key,B5-FC-60/10,B5-60/10,-0.9123010462962966,0.6,better beyond margin
+E11-01,1.0,W,S05_stolen_key,B5-W60-60/10,B5-60/10,-0.947711101851852,0.6,better beyond margin
+E11-01,1.0,W,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,-0.9123010462962966,0.6,better beyond margin
+E11-01,1.0,W,S05_stolen_key,BP,PBTI,-2.2188145,0.6,better beyond margin
+E11-01,1.0,W,S05_stolen_key,B5s,B5-60/10,24.16435185185185,0.6,worse beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,B5-60/10,PBTI,3.519010763888889,0.6,worse beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,B5-ev,PBTI,0.0005549027777777697,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,3.519010763888889,0.6,worse beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0005549027777777697,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.6,identical
+E11-01,1.0,W,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,3.519010763888889,0.6,worse beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0005549027777777697,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,-1.0696657407407408,0.6,better beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,-1.3699905416666667,0.6,better beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,-1.0696657407407408,0.6,better beyond margin
+E11-01,1.0,W,S08_seq_reuse_bug,BP,PBTI,-0.5349267638888889,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S08_seq_reuse_bug,B5s,B5-60/10,11.659907407407411,0.6,worse beyond margin
+E11-01,1.0,W,S12_beyond_horizon,B5-60/10,PBTI,-5.384259259259259,0.6,better beyond margin
+E11-01,1.0,W,S12_beyond_horizon,B5-ev,PBTI,-7.2468326851851845,0.6,better beyond margin
+E11-01,1.0,W,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.6,identical
+E11-01,1.0,W,S12_beyond_horizon,BP,PBTI,2.3684757858670006e-16,0.6,equivalent within margin
+E11-01,1.0,W,S12_beyond_horizon,B5s,B5-60/10,5.384259259259259,0.6,worse beyond margin
+E11-01,1.0,W,S99_mixed,B5-60/10,PBTI,5.794423154968729,0.6,worse beyond margin
+E11-01,1.0,W,S99_mixed,B5-ev,PBTI,-2.392101904100069,0.6,better beyond margin
+E11-01,1.0,W,S99_mixed,B5-60/10,PBTI-R-60/10,7.523633254574936,0.6,worse beyond margin
+E11-01,1.0,W,S99_mixed,B5-ev,PBTI-R-ev,0.060959828584664894,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S99_mixed,B5-RA-60/10,B5-60/10,0.7475561732684732,0.6,"different, within margin"
+E11-01,1.0,W,S99_mixed,B5-RT0-60/10,B5-60/10,0.21315728515172588,0.6,equivalent within margin
+E11-01,1.0,W,S99_mixed,B5-RA-ev,B5-ev,0.0,0.6,identical
+E11-01,1.0,W,S99_mixed,B5-RA-60/10,PBTI-R-60/10,8.27118942784341,0.6,worse beyond margin
+E11-01,1.0,W,S99_mixed,B5-RA-ev,PBTI-R-ev,0.060959828584664894,0.6,equivalent within margin (significant difference)
+E11-01,1.0,W,S99_mixed,B5-FC-60/10,B5-60/10,-1.3950458188556873,0.6,better beyond margin
+E11-01,1.0,W,S99_mixed,B5-W60-60/10,B5-60/10,-1.4797197451934214,0.6,better beyond margin
+E11-01,1.0,W,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,-1.3813789205466762,0.6,better beyond margin
+E11-01,1.0,W,S99_mixed,BP,PBTI,-2.7275465508454952,0.6,better beyond margin
+E11-01,1.0,W,S99_mixed,B5s,B5-60/10,28.402927157748437,0.6,worse beyond margin
+E11-01,1.0,AV5,S05_stolen_key,B5-60/10,PBTI,-0.1021759259259259,0.01,worse beyond margin
+E11-01,1.0,AV5,S05_stolen_key,B5-ev,PBTI,-0.0002685185185185235,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S05_stolen_key,B5-60/10,PBTI-R-60/10,-0.1021759259259259,0.01,worse beyond margin
+E11-01,1.0,AV5,S05_stolen_key,B5-ev,PBTI-R-ev,-0.0002685185185185235,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-0.1021759259259259,0.01,worse beyond margin
+E11-01,1.0,AV5,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-0.0002685185185185235,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S05_stolen_key,B5-FC-60/10,B5-60/10,0.014273148148148137,0.01,better beyond margin
+E11-01,1.0,AV5,S05_stolen_key,B5-W60-60/10,B5-60/10,0.014990740740740742,0.01,better beyond margin
+E11-01,1.0,AV5,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.014273148148148137,0.01,better beyond margin
+E11-01,1.0,AV5,S05_stolen_key,BP,PBTI,0.0033981481481481354,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S05_stolen_key,B5s,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-60/10,PBTI,-0.05472222222222225,0.01,worse beyond margin
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,-0.05472222222222225,0.01,worse beyond margin
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,-0.05472222222222225,0.01,worse beyond margin
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.01697222222222221,0.01,better beyond margin
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.021648148148148128,0.01,better beyond margin
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.01697222222222221,0.01,better beyond margin
+E11-01,1.0,AV5,S08_seq_reuse_bug,BP,PBTI,0.0005555555555555314,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-ev,PBTI,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,BP,PBTI,0.0,0.01,identical
+E11-01,1.0,AV5,S12_beyond_horizon,B5s,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S99_mixed,B5-60/10,PBTI,-0.1141672457725272,0.01,worse beyond margin
+E11-01,1.0,AV5,S99_mixed,B5-ev,PBTI,-0.0005559416261292489,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S99_mixed,B5-60/10,PBTI-R-60/10,-0.1141672457725272,0.01,worse beyond margin
+E11-01,1.0,AV5,S99_mixed,B5-ev,PBTI-R-ev,-0.0005559416261292489,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.01,identical
+E11-01,1.0,AV5,S99_mixed,B5-RA-ev,B5-ev,0.0,0.01,identical
+E11-01,1.0,AV5,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.1141672457725272,0.01,worse beyond margin
+E11-01,1.0,AV5,S99_mixed,B5-RA-ev,PBTI-R-ev,-0.0005559416261292489,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S99_mixed,B5-FC-60/10,B5-60/10,0.02353486217280519,0.01,better beyond margin
+E11-01,1.0,AV5,S99_mixed,B5-W60-60/10,B5-60/10,0.02420199212416028,0.01,better beyond margin
+E11-01,1.0,AV5,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.02353486217280519,0.01,better beyond margin
+E11-01,1.0,AV5,S99_mixed,BP,PBTI,0.004086170952050039,0.01,equivalent within margin (significant difference)
+E11-01,1.0,AV5,S99_mixed,B5s,B5-60/10,0.0,0.01,identical
+E11-01,2.0,O1,S05_stolen_key,B5-60/10,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-ev,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-RA-ev,B5-ev,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S05_stolen_key,BP,PBTI,72.93333333333334,2.0,worse beyond margin
+E11-01,2.0,O1,S05_stolen_key,B5s,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-ev,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,BP,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S08_seq_reuse_bug,B5s,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-60/10,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-ev,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,BP,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S12_beyond_horizon,B5s,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-60/10,PBTI,-0.03333333333333333,2.0,equivalent within margin
+E11-01,2.0,O1,S99_mixed,B5-ev,PBTI,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-60/10,PBTI-R-60/10,-0.03333333333333333,2.0,equivalent within margin
+E11-01,2.0,O1,S99_mixed,B5-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-RA-ev,B5-ev,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.03333333333333333,2.0,equivalent within margin
+E11-01,2.0,O1,S99_mixed,B5-RA-ev,PBTI-R-ev,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,B5-W60-60/10,B5-60/10,0.03333333333333333,2.0,equivalent within margin
+E11-01,2.0,O1,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.0,2.0,identical
+E11-01,2.0,O1,S99_mixed,BP,PBTI,66.3,2.0,worse beyond margin
+E11-01,2.0,O1,S99_mixed,B5s,B5-60/10,-0.2,2.0,equivalent within margin
+E11-01,2.0,O2,S05_stolen_key,B5-60/10,PBTI,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-ev,PBTI,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-RA-ev,B5-ev,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S05_stolen_key,BP,PBTI,-48.06666666666667,144.0,equivalent within margin (significant difference)
+E11-01,2.0,O2,S05_stolen_key,B5s,B5-60/10,713.0666666666667,144.0,worse beyond margin
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-ev,PBTI,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S08_seq_reuse_bug,BP,PBTI,-12.0,144.0,equivalent within margin (significant difference)
+E11-01,2.0,O2,S08_seq_reuse_bug,B5s,B5-60/10,390.0,144.0,worse beyond margin
+E11-01,2.0,O2,S12_beyond_horizon,B5-60/10,PBTI,-193.83333333333334,144.0,better beyond margin
+E11-01,2.0,O2,S12_beyond_horizon,B5-ev,PBTI,-193.83333333333334,144.0,better beyond margin
+E11-01,2.0,O2,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,BP,PBTI,0.0,144.0,identical
+E11-01,2.0,O2,S12_beyond_horizon,B5s,B5-60/10,193.83333333333334,144.0,worse beyond margin
+E11-01,2.0,O2,S99_mixed,B5-60/10,PBTI,-55.0,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-ev,PBTI,-59.8,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-60/10,PBTI-R-60/10,1.5666666666666667,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-ev,PBTI-R-ev,1.1666666666666667,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-RA-60/10,B5-60/10,22.833333333333332,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-RT0-60/10,B5-60/10,5.766666666666667,143.9,equivalent within margin
+E11-01,2.0,O2,S99_mixed,B5-RA-ev,B5-ev,0.0,143.9,identical
+E11-01,2.0,O2,S99_mixed,B5-RA-60/10,PBTI-R-60/10,24.4,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-RA-ev,PBTI-R-ev,1.1666666666666667,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5-FC-60/10,B5-60/10,-0.23333333333333334,143.9,equivalent within margin
+E11-01,2.0,O2,S99_mixed,B5-W60-60/10,B5-60/10,-0.23333333333333334,143.9,equivalent within margin
+E11-01,2.0,O2,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.3333333333333333,143.9,equivalent within margin
+E11-01,2.0,O2,S99_mixed,BP,PBTI,-59.96666666666667,143.9,equivalent within margin (significant difference)
+E11-01,2.0,O2,S99_mixed,B5s,B5-60/10,875.5,143.9,worse beyond margin
+E11-01,2.0,NLX,S05_stolen_key,B5-60/10,PBTI,-23.87590000000079,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-ev,PBTI,-2.596799999999833,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-60/10,PBTI-R-60/10,-23.87590000000079,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-ev,PBTI-R-ev,-2.596799999999833,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S05_stolen_key,B5-RA-ev,B5-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-23.87590000000079,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-2.596799999999833,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-FC-60/10,B5-60/10,2.159566666666069,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-W60-60/10,B5-60/10,2.4700666666666318,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,2.159566666666069,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S05_stolen_key,BP,PBTI,24180.962033333333,120.0,worse beyond margin
+E11-01,2.0,NLX,S05_stolen_key,B5s,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-ev,PBTI,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,BP,PBTI,0.0,120.0,identical
+E11-01,2.0,NLX,S08_seq_reuse_bug,B5s,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-60/10,PBTI,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-ev,PBTI,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,BP,PBTI,0.0,120.0,identical
+E11-01,2.0,NLX,S12_beyond_horizon,B5s,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S99_mixed,B5-60/10,PBTI,-1810.0604,120.0,better beyond margin
+E11-01,2.0,NLX,S99_mixed,B5-ev,PBTI,-27.61913333333335,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S99_mixed,B5-60/10,PBTI-R-60/10,-1810.0604,120.0,better beyond margin
+E11-01,2.0,NLX,S99_mixed,B5-ev,PBTI-R-ev,-27.61913333333335,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S99_mixed,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,120.0,identical
+E11-01,2.0,NLX,S99_mixed,B5-RA-ev,B5-ev,0.0,120.0,identical
+E11-01,2.0,NLX,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-1810.0604,120.0,better beyond margin
+E11-01,2.0,NLX,S99_mixed,B5-RA-ev,PBTI-R-ev,-27.61913333333335,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S99_mixed,B5-FC-60/10,B5-60/10,12.377000000000011,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S99_mixed,B5-W60-60/10,B5-60/10,47.68736666666668,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,12.377000000000011,120.0,equivalent within margin (significant difference)
+E11-01,2.0,NLX,S99_mixed,BP,PBTI,22820.860833333332,120.0,worse beyond margin
+E11-01,2.0,NLX,S99_mixed,B5s,B5-60/10,-100.66666666666667,120.0,"different, within margin"
+E11-01,2.0,W,S05_stolen_key,B5-60/10,PBTI,6.434641074074075,1.2,worse beyond margin
+E11-01,2.0,W,S05_stolen_key,B5-ev,PBTI,0.008613805555555664,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S05_stolen_key,B5-60/10,PBTI-R-60/10,6.434641074074075,1.2,worse beyond margin
+E11-01,2.0,W,S05_stolen_key,B5-ev,PBTI-R-ev,0.008613805555555664,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S05_stolen_key,B5-RA-ev,B5-ev,0.0,1.2,identical
+E11-01,2.0,W,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,6.434641074074075,1.2,worse beyond margin
+E11-01,2.0,W,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.008613805555555664,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S05_stolen_key,B5-FC-60/10,B5-60/10,-0.9123010462962966,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S05_stolen_key,B5-W60-60/10,B5-60/10,-0.947711101851852,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,-0.9123010462962966,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S05_stolen_key,BP,PBTI,-2.2188145,1.2,better beyond margin
+E11-01,2.0,W,S05_stolen_key,B5s,B5-60/10,24.16435185185185,1.2,worse beyond margin
+E11-01,2.0,W,S08_seq_reuse_bug,B5-60/10,PBTI,3.519010763888889,1.2,worse beyond margin
+E11-01,2.0,W,S08_seq_reuse_bug,B5-ev,PBTI,0.0005549027777777697,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,3.519010763888889,1.2,worse beyond margin
+E11-01,2.0,W,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0005549027777777697,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,1.2,identical
+E11-01,2.0,W,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,3.519010763888889,1.2,worse beyond margin
+E11-01,2.0,W,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0005549027777777697,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,-1.0696657407407408,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,-1.3699905416666667,1.2,better beyond margin
+E11-01,2.0,W,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,-1.0696657407407408,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S08_seq_reuse_bug,BP,PBTI,-0.5349267638888889,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S08_seq_reuse_bug,B5s,B5-60/10,11.659907407407411,1.2,worse beyond margin
+E11-01,2.0,W,S12_beyond_horizon,B5-60/10,PBTI,-5.384259259259259,1.2,better beyond margin
+E11-01,2.0,W,S12_beyond_horizon,B5-ev,PBTI,-7.2468326851851845,1.2,better beyond margin
+E11-01,2.0,W,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,1.2,identical
+E11-01,2.0,W,S12_beyond_horizon,BP,PBTI,2.3684757858670006e-16,1.2,equivalent within margin
+E11-01,2.0,W,S12_beyond_horizon,B5s,B5-60/10,5.384259259259259,1.2,worse beyond margin
+E11-01,2.0,W,S99_mixed,B5-60/10,PBTI,5.794423154968729,1.2,worse beyond margin
+E11-01,2.0,W,S99_mixed,B5-ev,PBTI,-2.392101904100069,1.2,better beyond margin
+E11-01,2.0,W,S99_mixed,B5-60/10,PBTI-R-60/10,7.523633254574936,1.2,worse beyond margin
+E11-01,2.0,W,S99_mixed,B5-ev,PBTI-R-ev,0.060959828584664894,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S99_mixed,B5-RA-60/10,B5-60/10,0.7475561732684732,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S99_mixed,B5-RT0-60/10,B5-60/10,0.21315728515172588,1.2,equivalent within margin
+E11-01,2.0,W,S99_mixed,B5-RA-ev,B5-ev,0.0,1.2,identical
+E11-01,2.0,W,S99_mixed,B5-RA-60/10,PBTI-R-60/10,8.27118942784341,1.2,worse beyond margin
+E11-01,2.0,W,S99_mixed,B5-RA-ev,PBTI-R-ev,0.060959828584664894,1.2,equivalent within margin (significant difference)
+E11-01,2.0,W,S99_mixed,B5-FC-60/10,B5-60/10,-1.3950458188556873,1.2,better beyond margin
+E11-01,2.0,W,S99_mixed,B5-W60-60/10,B5-60/10,-1.4797197451934214,1.2,better beyond margin
+E11-01,2.0,W,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,-1.3813789205466762,1.2,better beyond margin
+E11-01,2.0,W,S99_mixed,BP,PBTI,-2.7275465508454952,1.2,better beyond margin
+E11-01,2.0,W,S99_mixed,B5s,B5-60/10,28.402927157748437,1.2,worse beyond margin
+E11-01,2.0,AV5,S05_stolen_key,B5-60/10,PBTI,-0.1021759259259259,0.02,worse beyond margin
+E11-01,2.0,AV5,S05_stolen_key,B5-ev,PBTI,-0.0002685185185185235,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,B5-60/10,PBTI-R-60/10,-0.1021759259259259,0.02,worse beyond margin
+E11-01,2.0,AV5,S05_stolen_key,B5-ev,PBTI-R-ev,-0.0002685185185185235,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-0.1021759259259259,0.02,worse beyond margin
+E11-01,2.0,AV5,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-0.0002685185185185235,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,B5-FC-60/10,B5-60/10,0.014273148148148137,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,B5-W60-60/10,B5-60/10,0.014990740740740742,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.014273148148148137,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,BP,PBTI,0.0033981481481481354,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S05_stolen_key,B5s,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-60/10,PBTI,-0.05472222222222225,0.02,worse beyond margin
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,-0.05472222222222225,0.02,worse beyond margin
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,-0.05472222222222225,0.02,worse beyond margin
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.01697222222222221,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.021648148148148128,0.02,better beyond margin
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.01697222222222221,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S08_seq_reuse_bug,BP,PBTI,0.0005555555555555314,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-ev,PBTI,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,BP,PBTI,0.0,0.02,identical
+E11-01,2.0,AV5,S12_beyond_horizon,B5s,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S99_mixed,B5-60/10,PBTI,-0.1141672457725272,0.02,worse beyond margin
+E11-01,2.0,AV5,S99_mixed,B5-ev,PBTI,-0.0005559416261292489,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S99_mixed,B5-60/10,PBTI-R-60/10,-0.1141672457725272,0.02,worse beyond margin
+E11-01,2.0,AV5,S99_mixed,B5-ev,PBTI-R-ev,-0.0005559416261292489,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.02,identical
+E11-01,2.0,AV5,S99_mixed,B5-RA-ev,B5-ev,0.0,0.02,identical
+E11-01,2.0,AV5,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.1141672457725272,0.02,worse beyond margin
+E11-01,2.0,AV5,S99_mixed,B5-RA-ev,PBTI-R-ev,-0.0005559416261292489,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S99_mixed,B5-FC-60/10,B5-60/10,0.02353486217280519,0.02,better beyond margin
+E11-01,2.0,AV5,S99_mixed,B5-W60-60/10,B5-60/10,0.02420199212416028,0.02,better beyond margin
+E11-01,2.0,AV5,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.02353486217280519,0.02,better beyond margin
+E11-01,2.0,AV5,S99_mixed,BP,PBTI,0.004086170952050039,0.02,equivalent within margin (significant difference)
+E11-01,2.0,AV5,S99_mixed,B5s,B5-60/10,0.0,0.02,identical
+E11-01,4.0,O1,S05_stolen_key,B5-60/10,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-ev,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-RA-ev,B5-ev,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S05_stolen_key,BP,PBTI,72.93333333333334,4.0,worse beyond margin
+E11-01,4.0,O1,S05_stolen_key,B5s,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-ev,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,BP,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S08_seq_reuse_bug,B5s,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-60/10,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-ev,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,BP,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S12_beyond_horizon,B5s,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-60/10,PBTI,-0.03333333333333333,4.0,equivalent within margin
+E11-01,4.0,O1,S99_mixed,B5-ev,PBTI,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-60/10,PBTI-R-60/10,-0.03333333333333333,4.0,equivalent within margin
+E11-01,4.0,O1,S99_mixed,B5-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-RA-ev,B5-ev,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.03333333333333333,4.0,equivalent within margin
+E11-01,4.0,O1,S99_mixed,B5-RA-ev,PBTI-R-ev,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,B5-W60-60/10,B5-60/10,0.03333333333333333,4.0,equivalent within margin
+E11-01,4.0,O1,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.0,4.0,identical
+E11-01,4.0,O1,S99_mixed,BP,PBTI,66.3,4.0,worse beyond margin
+E11-01,4.0,O1,S99_mixed,B5s,B5-60/10,-0.2,4.0,equivalent within margin
+E11-01,4.0,O2,S05_stolen_key,B5-60/10,PBTI,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-ev,PBTI,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-ev,PBTI-R-ev,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-RA-ev,B5-ev,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-FC-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-W60-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S05_stolen_key,BP,PBTI,-48.06666666666667,288.0,equivalent within margin (significant difference)
+E11-01,4.0,O2,S05_stolen_key,B5s,B5-60/10,713.0666666666667,288.0,worse beyond margin
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-ev,PBTI,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S08_seq_reuse_bug,BP,PBTI,-12.0,288.0,equivalent within margin (significant difference)
+E11-01,4.0,O2,S08_seq_reuse_bug,B5s,B5-60/10,390.0,288.0,worse beyond margin
+E11-01,4.0,O2,S12_beyond_horizon,B5-60/10,PBTI,-193.83333333333334,288.0,equivalent within margin (significant difference)
+E11-01,4.0,O2,S12_beyond_horizon,B5-ev,PBTI,-193.83333333333334,288.0,equivalent within margin (significant difference)
+E11-01,4.0,O2,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,BP,PBTI,0.0,288.0,identical
+E11-01,4.0,O2,S12_beyond_horizon,B5s,B5-60/10,193.83333333333334,288.0,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-60/10,PBTI,-55.0,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-ev,PBTI,-59.8,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-60/10,PBTI-R-60/10,1.5666666666666667,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-ev,PBTI-R-ev,1.1666666666666667,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-RA-60/10,B5-60/10,22.833333333333332,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-RT0-60/10,B5-60/10,5.766666666666667,287.8,equivalent within margin
+E11-01,4.0,O2,S99_mixed,B5-RA-ev,B5-ev,0.0,287.8,identical
+E11-01,4.0,O2,S99_mixed,B5-RA-60/10,PBTI-R-60/10,24.4,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-RA-ev,PBTI-R-ev,1.1666666666666667,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5-FC-60/10,B5-60/10,-0.23333333333333334,287.8,equivalent within margin
+E11-01,4.0,O2,S99_mixed,B5-W60-60/10,B5-60/10,-0.23333333333333334,287.8,equivalent within margin
+E11-01,4.0,O2,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.3333333333333333,287.8,equivalent within margin
+E11-01,4.0,O2,S99_mixed,BP,PBTI,-59.96666666666667,287.8,equivalent within margin (significant difference)
+E11-01,4.0,O2,S99_mixed,B5s,B5-60/10,875.5,287.8,worse beyond margin
+E11-01,4.0,NLX,S05_stolen_key,B5-60/10,PBTI,-23.87590000000079,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-ev,PBTI,-2.596799999999833,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-60/10,PBTI-R-60/10,-23.87590000000079,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-ev,PBTI-R-ev,-2.596799999999833,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S05_stolen_key,B5-RA-ev,B5-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-23.87590000000079,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-2.596799999999833,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-FC-60/10,B5-60/10,2.159566666666069,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-W60-60/10,B5-60/10,2.4700666666666318,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,2.159566666666069,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S05_stolen_key,BP,PBTI,24180.962033333333,240.0,worse beyond margin
+E11-01,4.0,NLX,S05_stolen_key,B5s,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-60/10,PBTI,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-ev,PBTI,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,BP,PBTI,0.0,240.0,identical
+E11-01,4.0,NLX,S08_seq_reuse_bug,B5s,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-60/10,PBTI,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-ev,PBTI,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,BP,PBTI,0.0,240.0,identical
+E11-01,4.0,NLX,S12_beyond_horizon,B5s,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S99_mixed,B5-60/10,PBTI,-1810.0604,240.0,better beyond margin
+E11-01,4.0,NLX,S99_mixed,B5-ev,PBTI,-27.61913333333335,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S99_mixed,B5-60/10,PBTI-R-60/10,-1810.0604,240.0,better beyond margin
+E11-01,4.0,NLX,S99_mixed,B5-ev,PBTI-R-ev,-27.61913333333335,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S99_mixed,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,240.0,identical
+E11-01,4.0,NLX,S99_mixed,B5-RA-ev,B5-ev,0.0,240.0,identical
+E11-01,4.0,NLX,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-1810.0604,240.0,better beyond margin
+E11-01,4.0,NLX,S99_mixed,B5-RA-ev,PBTI-R-ev,-27.61913333333335,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S99_mixed,B5-FC-60/10,B5-60/10,12.377000000000011,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S99_mixed,B5-W60-60/10,B5-60/10,47.68736666666668,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,12.377000000000011,240.0,equivalent within margin (significant difference)
+E11-01,4.0,NLX,S99_mixed,BP,PBTI,22820.860833333332,240.0,worse beyond margin
+E11-01,4.0,NLX,S99_mixed,B5s,B5-60/10,-100.66666666666667,240.0,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5-60/10,PBTI,6.434641074074075,2.4,worse beyond margin
+E11-01,4.0,W,S05_stolen_key,B5-ev,PBTI,0.008613805555555664,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5-60/10,PBTI-R-60/10,6.434641074074075,2.4,worse beyond margin
+E11-01,4.0,W,S05_stolen_key,B5-ev,PBTI-R-ev,0.008613805555555664,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S05_stolen_key,B5-RA-ev,B5-ev,0.0,2.4,identical
+E11-01,4.0,W,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,6.434641074074075,2.4,worse beyond margin
+E11-01,4.0,W,S05_stolen_key,B5-RA-ev,PBTI-R-ev,0.008613805555555664,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5-FC-60/10,B5-60/10,-0.9123010462962966,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5-W60-60/10,B5-60/10,-0.947711101851852,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,-0.9123010462962966,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,BP,PBTI,-2.2188145,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S05_stolen_key,B5s,B5-60/10,24.16435185185185,2.4,worse beyond margin
+E11-01,4.0,W,S08_seq_reuse_bug,B5-60/10,PBTI,3.519010763888889,2.4,worse beyond margin
+E11-01,4.0,W,S08_seq_reuse_bug,B5-ev,PBTI,0.0005549027777777697,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,3.519010763888889,2.4,worse beyond margin
+E11-01,4.0,W,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0005549027777777697,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,2.4,identical
+E11-01,4.0,W,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,3.519010763888889,2.4,worse beyond margin
+E11-01,4.0,W,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0005549027777777697,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,-1.0696657407407408,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,-1.3699905416666667,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,-1.0696657407407408,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,BP,PBTI,-0.5349267638888889,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S08_seq_reuse_bug,B5s,B5-60/10,11.659907407407411,2.4,worse beyond margin
+E11-01,4.0,W,S12_beyond_horizon,B5-60/10,PBTI,-5.384259259259259,2.4,better beyond margin
+E11-01,4.0,W,S12_beyond_horizon,B5-ev,PBTI,-7.2468326851851845,2.4,better beyond margin
+E11-01,4.0,W,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,2.4,identical
+E11-01,4.0,W,S12_beyond_horizon,BP,PBTI,2.3684757858670006e-16,2.4,equivalent within margin
+E11-01,4.0,W,S12_beyond_horizon,B5s,B5-60/10,5.384259259259259,2.4,worse beyond margin
+E11-01,4.0,W,S99_mixed,B5-60/10,PBTI,5.794423154968729,2.4,worse beyond margin
+E11-01,4.0,W,S99_mixed,B5-ev,PBTI,-2.392101904100069,2.4,"different, within margin"
+E11-01,4.0,W,S99_mixed,B5-60/10,PBTI-R-60/10,7.523633254574936,2.4,worse beyond margin
+E11-01,4.0,W,S99_mixed,B5-ev,PBTI-R-ev,0.060959828584664894,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S99_mixed,B5-RA-60/10,B5-60/10,0.7475561732684732,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S99_mixed,B5-RT0-60/10,B5-60/10,0.21315728515172588,2.4,equivalent within margin
+E11-01,4.0,W,S99_mixed,B5-RA-ev,B5-ev,0.0,2.4,identical
+E11-01,4.0,W,S99_mixed,B5-RA-60/10,PBTI-R-60/10,8.27118942784341,2.4,worse beyond margin
+E11-01,4.0,W,S99_mixed,B5-RA-ev,PBTI-R-ev,0.060959828584664894,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S99_mixed,B5-FC-60/10,B5-60/10,-1.3950458188556873,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S99_mixed,B5-W60-60/10,B5-60/10,-1.4797197451934214,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,-1.3813789205466762,2.4,equivalent within margin (significant difference)
+E11-01,4.0,W,S99_mixed,BP,PBTI,-2.7275465508454952,2.4,better beyond margin
+E11-01,4.0,W,S99_mixed,B5s,B5-60/10,28.402927157748437,2.4,worse beyond margin
+E11-01,4.0,AV5,S05_stolen_key,B5-60/10,PBTI,-0.1021759259259259,0.04,worse beyond margin
+E11-01,4.0,AV5,S05_stolen_key,B5-ev,PBTI,-0.0002685185185185235,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,B5-60/10,PBTI-R-60/10,-0.1021759259259259,0.04,worse beyond margin
+E11-01,4.0,AV5,S05_stolen_key,B5-ev,PBTI-R-ev,-0.0002685185185185235,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S05_stolen_key,B5-RT0-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S05_stolen_key,B5-RA-ev,B5-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S05_stolen_key,B5-RA-60/10,PBTI-R-60/10,-0.1021759259259259,0.04,worse beyond margin
+E11-01,4.0,AV5,S05_stolen_key,B5-RA-ev,PBTI-R-ev,-0.0002685185185185235,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,B5-FC-60/10,B5-60/10,0.014273148148148137,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,B5-W60-60/10,B5-60/10,0.014990740740740742,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,B5-RA-FC-60/10,B5-RA-60/10,0.014273148148148137,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,BP,PBTI,0.0033981481481481354,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S05_stolen_key,B5s,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-60/10,PBTI,-0.05472222222222225,0.04,worse beyond margin
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-ev,PBTI,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-60/10,PBTI-R-60/10,-0.05472222222222225,0.04,worse beyond margin
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-ev,PBTI-R-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-RT0-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-RA-ev,B5-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-RA-60/10,PBTI-R-60/10,-0.05472222222222225,0.04,worse beyond margin
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-RA-ev,PBTI-R-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-FC-60/10,B5-60/10,0.01697222222222221,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-W60-60/10,B5-60/10,0.021648148148148128,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5-RA-FC-60/10,B5-RA-60/10,0.01697222222222221,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S08_seq_reuse_bug,BP,PBTI,0.0005555555555555314,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S08_seq_reuse_bug,B5s,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-60/10,PBTI,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-ev,PBTI,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-60/10,PBTI-R-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-ev,PBTI-R-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-RT0-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-RA-ev,B5-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-RA-60/10,PBTI-R-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-RA-ev,PBTI-R-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-FC-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-W60-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5-RA-FC-60/10,B5-RA-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,BP,PBTI,0.0,0.04,identical
+E11-01,4.0,AV5,S12_beyond_horizon,B5s,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S99_mixed,B5-60/10,PBTI,-0.1141672457725272,0.04,worse beyond margin
+E11-01,4.0,AV5,S99_mixed,B5-ev,PBTI,-0.0005559416261292489,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,B5-60/10,PBTI-R-60/10,-0.1141672457725272,0.04,worse beyond margin
+E11-01,4.0,AV5,S99_mixed,B5-ev,PBTI-R-ev,-0.0005559416261292489,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S99_mixed,B5-RT0-60/10,B5-60/10,0.0,0.04,identical
+E11-01,4.0,AV5,S99_mixed,B5-RA-ev,B5-ev,0.0,0.04,identical
+E11-01,4.0,AV5,S99_mixed,B5-RA-60/10,PBTI-R-60/10,-0.1141672457725272,0.04,worse beyond margin
+E11-01,4.0,AV5,S99_mixed,B5-RA-ev,PBTI-R-ev,-0.0005559416261292489,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,B5-FC-60/10,B5-60/10,0.02353486217280519,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,B5-W60-60/10,B5-60/10,0.02420199212416028,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,B5-RA-FC-60/10,B5-RA-60/10,0.02353486217280519,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,BP,PBTI,0.004086170952050039,0.04,equivalent within margin (significant difference)
+E11-01,4.0,AV5,S99_mixed,B5s,B5-60/10,0.0,0.04,identical
+E11-02,0.25,O1,V11_W_bursty,B5-60/10,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_bursty,B5-ev,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_bursty,BP,PBTI,115.5,0.25,worse beyond margin
+E11-02,0.25,O1,V11_W_hetero,B5-60/10,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_hetero,B5-ev,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_hetero,BP,PBTI,86.2,0.25,worse beyond margin
+E11-02,0.25,O1,V11_W_multifork,B5-60/10,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_multifork,B5-ev,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_multifork,BP,PBTI,189.15,0.25,worse beyond margin
+E11-02,0.25,O1,V11_W_onefork,B5-60/10,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_onefork,B5-ev,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_onefork,BP,PBTI,5.95,0.25,worse beyond margin
+E11-02,0.25,O1,V11_W_outage,B5-60/10,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_outage,B5-ev,PBTI,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_outage,B5-60/10,PBTI-R-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_outage,B5-W60-60/10,B5-60/10,0.0,0.25,identical
+E11-02,0.25,O1,V11_W_outage,BP,PBTI,95.55,0.25,worse beyond margin
+E11-02,0.25,O2,V11_W_bursty,B5-60/10,PBTI,0.0,29.94375,identical
+E11-02,0.25,O2,V11_W_bursty,B5-ev,PBTI,0.0,29.94375,identical
+E11-02,0.25,O2,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,29.94375,identical
+E11-02,0.25,O2,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,29.94375,identical
+E11-02,0.25,O2,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,29.94375,identical
+E11-02,0.25,O2,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,29.94375,identical
+E11-02,0.25,O2,V11_W_bursty,BP,PBTI,-75.5,29.94375,better beyond margin
+E11-02,0.25,O2,V11_W_hetero,B5-60/10,PBTI,0.0,44.05125,identical
+E11-02,0.25,O2,V11_W_hetero,B5-ev,PBTI,0.0,44.05125,identical
+E11-02,0.25,O2,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,44.05125,identical
+E11-02,0.25,O2,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,44.05125,identical
+E11-02,0.25,O2,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,44.05125,identical
+E11-02,0.25,O2,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,44.05125,identical
+E11-02,0.25,O2,V11_W_hetero,BP,PBTI,-60.65,44.05125,better beyond margin
+E11-02,0.25,O2,V11_W_multifork,B5-60/10,PBTI,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_multifork,B5-ev,PBTI,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_multifork,BP,PBTI,-142.65,18.0,better beyond margin
+E11-02,0.25,O2,V11_W_onefork,B5-60/10,PBTI,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_onefork,B5-ev,PBTI,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_onefork,BP,PBTI,-5.95,18.0,equivalent within margin (significant difference)
+E11-02,0.25,O2,V11_W_outage,B5-60/10,PBTI,0.5,18.0,equivalent within margin
+E11-02,0.25,O2,V11_W_outage,B5-ev,PBTI,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_outage,B5-60/10,PBTI-R-60/10,0.5,18.0,equivalent within margin
+E11-02,0.25,O2,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,18.0,identical
+E11-02,0.25,O2,V11_W_outage,B5-W60-60/10,B5-60/10,-0.1,18.0,equivalent within margin
+E11-02,0.25,O2,V11_W_outage,BP,PBTI,-48.6,18.0,better beyond margin
+E11-02,0.25,NLX,V11_W_bursty,B5-60/10,PBTI,-23.829400000000533,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_bursty,B5-ev,PBTI,-2.79120000000039,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_bursty,B5-60/10,PBTI-R-60/10,-23.829400000000533,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_bursty,B5-FC-60/10,B5-60/10,0.4676499999997759,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_bursty,B5-W60-60/10,B5-60/10,1.5419000000001688,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_bursty,BP,PBTI,38377.75515,15.0,worse beyond margin
+E11-02,0.25,NLX,V11_W_hetero,B5-60/10,PBTI,-24.55385000000024,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_hetero,B5-ev,PBTI,-3.2496500000001105,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_hetero,B5-60/10,PBTI-R-60/10,-24.55385000000024,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_hetero,B5-FC-60/10,B5-60/10,2.195999999999549,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_hetero,B5-W60-60/10,B5-60/10,2.402899999998772,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_hetero,BP,PBTI,28471.121000000003,15.0,worse beyond margin
+E11-02,0.25,NLX,V11_W_multifork,B5-60/10,PBTI,-42.467400000000005,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_multifork,B5-ev,PBTI,-2.2938499999999995,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_multifork,B5-60/10,PBTI-R-60/10,-42.467400000000005,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_multifork,B5-FC-60/10,B5-60/10,7.942049999999999,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_multifork,B5-W60-60/10,B5-60/10,8.99425,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_multifork,BP,PBTI,62068.74874999999,15.0,worse beyond margin
+E11-02,0.25,NLX,V11_W_onefork,B5-60/10,PBTI,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_onefork,B5-ev,PBTI,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_onefork,BP,PBTI,2489.5432,15.0,worse beyond margin
+E11-02,0.25,NLX,V11_W_outage,B5-60/10,PBTI,-11525.289700000003,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_outage,B5-ev,PBTI,-5.682199999999648,15.0,equivalent within margin (significant difference)
+E11-02,0.25,NLX,V11_W_outage,B5-60/10,PBTI-R-60/10,-11525.289700000003,15.0,better beyond margin
+E11-02,0.25,NLX,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,15.0,identical
+E11-02,0.25,NLX,V11_W_outage,B5-FC-60/10,B5-60/10,551.0423000000003,15.0,worse beyond margin
+E11-02,0.25,NLX,V11_W_outage,B5-W60-60/10,B5-60/10,1067.603200000001,15.0,worse beyond margin
+E11-02,0.25,NLX,V11_W_outage,BP,PBTI,26959.184499999996,15.0,worse beyond margin
+E11-02,0.25,W,V11_W_bursty,B5-60/10,PBTI,6.57274855476261,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_bursty,B5-ev,PBTI,0.004568791312514619,0.15,equivalent within margin (significant difference)
+E11-02,0.25,W,V11_W_bursty,B5-60/10,PBTI-R-60/10,6.57274855476261,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-02,0.25,W,V11_W_bursty,B5-FC-60/10,B5-60/10,-0.758159220641985,0.15,better beyond margin
+E11-02,0.25,W,V11_W_bursty,B5-W60-60/10,B5-60/10,-0.7218131772301584,0.15,better beyond margin
+E11-02,0.25,W,V11_W_bursty,BP,PBTI,-2.11051658740321,0.15,better beyond margin
+E11-02,0.25,W,V11_W_hetero,B5-60/10,PBTI,3.084111878065373,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_hetero,B5-ev,PBTI,0.0035009686572893273,0.15,equivalent within margin (significant difference)
+E11-02,0.25,W,V11_W_hetero,B5-60/10,PBTI-R-60/10,3.084111878065373,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-02,0.25,W,V11_W_hetero,B5-FC-60/10,B5-60/10,-0.303106695510842,0.15,better beyond margin
+E11-02,0.25,W,V11_W_hetero,B5-W60-60/10,B5-60/10,-0.36902821980206835,0.15,better beyond margin
+E11-02,0.25,W,V11_W_hetero,BP,PBTI,-1.1436615321962202,0.15,better beyond margin
+E11-02,0.25,W,V11_W_multifork,B5-60/10,PBTI,25.76270073611111,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_multifork,B5-ev,PBTI,0.023013826388889047,0.15,equivalent within margin (significant difference)
+E11-02,0.25,W,V11_W_multifork,B5-60/10,PBTI-R-60/10,25.76270073611111,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-02,0.25,W,V11_W_multifork,B5-FC-60/10,B5-60/10,-4.992383868055555,0.15,better beyond margin
+E11-02,0.25,W,V11_W_multifork,B5-W60-60/10,B5-60/10,-5.117039361111111,0.15,better beyond margin
+E11-02,0.25,W,V11_W_multifork,BP,PBTI,-6.498980506944444,0.15,better beyond margin
+E11-02,0.25,W,V11_W_onefork,B5-60/10,PBTI,4.274712451388888,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_onefork,B5-ev,PBTI,0.00028445138888889555,0.15,equivalent within margin (significant difference)
+E11-02,0.25,W,V11_W_onefork,B5-60/10,PBTI-R-60/10,4.274712451388888,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-02,0.25,W,V11_W_onefork,B5-FC-60/10,B5-60/10,-3.0684462777777775,0.15,better beyond margin
+E11-02,0.25,W,V11_W_onefork,B5-W60-60/10,B5-60/10,-3.229566506944444,0.15,better beyond margin
+E11-02,0.25,W,V11_W_onefork,BP,PBTI,-0.3457698888888888,0.15,better beyond margin
+E11-02,0.25,W,V11_W_outage,B5-60/10,PBTI,6.222044006944448,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_outage,B5-ev,PBTI,0.009272590277777581,0.15,equivalent within margin (significant difference)
+E11-02,0.25,W,V11_W_outage,B5-60/10,PBTI-R-60/10,6.222044006944448,0.15,worse beyond margin
+E11-02,0.25,W,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.15,identical
+E11-02,0.25,W,V11_W_outage,B5-FC-60/10,B5-60/10,-0.27430886111111336,0.15,better beyond margin
+E11-02,0.25,W,V11_W_outage,B5-W60-60/10,B5-60/10,-0.5921232777777803,0.15,better beyond margin
+E11-02,0.25,W,V11_W_outage,BP,PBTI,-2.008881006944444,0.15,better beyond margin
+E11-02,0.25,AV5,V11_W_bursty,B5-60/10,PBTI,-0.10397860710726099,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_bursty,B5-ev,PBTI,-0.0003632188862650487,0.0025,equivalent within margin (significant difference)
+E11-02,0.25,AV5,V11_W_bursty,B5-60/10,PBTI-R-60/10,-0.10397860710726099,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-02,0.25,AV5,V11_W_bursty,B5-FC-60/10,B5-60/10,0.011757173090345314,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_bursty,B5-W60-60/10,B5-60/10,0.011297463338656149,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_bursty,BP,PBTI,0.0032813871749840574,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_hetero,B5-60/10,PBTI,-0.05009948275794025,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_hetero,B5-ev,PBTI,-0.00024122463777550006,0.0025,equivalent within margin (significant difference)
+E11-02,0.25,AV5,V11_W_hetero,B5-60/10,PBTI-R-60/10,-0.05009948275794025,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-02,0.25,AV5,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0047563130598943185,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0058402164702233365,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_hetero,BP,PBTI,0.0007009471254521393,0.0025,equivalent within margin (significant difference)
+E11-02,0.25,AV5,V11_W_multifork,B5-60/10,PBTI,-0.40931944444444446,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_multifork,B5-ev,PBTI,-0.00126388888888887,0.0025,equivalent within margin (significant difference)
+E11-02,0.25,AV5,V11_W_multifork,B5-60/10,PBTI-R-60/10,-0.40931944444444446,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-02,0.25,AV5,V11_W_multifork,B5-FC-60/10,B5-60/10,0.07779861111111111,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0802986111111111,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_multifork,BP,PBTI,0.006319444444444444,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_onefork,B5-60/10,PBTI,-0.06640972222222227,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_onefork,B5-ev,PBTI,-0.0002777777777778212,0.0025,equivalent within margin (significant difference)
+E11-02,0.25,AV5,V11_W_onefork,B5-60/10,PBTI-R-60/10,-0.06640972222222227,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-02,0.25,AV5,V11_W_onefork,B5-FC-60/10,B5-60/10,0.047243055555555594,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_onefork,B5-W60-60/10,B5-60/10,0.04974305555555554,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_onefork,BP,PBTI,0.0,0.0025,identical
+E11-02,0.25,AV5,V11_W_outage,B5-60/10,PBTI,-0.05289583333333334,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_outage,B5-ev,PBTI,-0.00017361111111111605,0.0025,equivalent within margin (significant difference)
+E11-02,0.25,AV5,V11_W_outage,B5-60/10,PBTI-R-60/10,-0.05289583333333334,0.0025,worse beyond margin
+E11-02,0.25,AV5,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.0025,identical
+E11-02,0.25,AV5,V11_W_outage,B5-FC-60/10,B5-60/10,0.004215277777777781,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_outage,B5-W60-60/10,B5-60/10,0.009111111111111115,0.0025,better beyond margin
+E11-02,0.25,AV5,V11_W_outage,BP,PBTI,0.0015208333333333213,0.0025,equivalent within margin (significant difference)
+E11-02,0.5,O1,V11_W_bursty,B5-60/10,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_bursty,B5-ev,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_bursty,BP,PBTI,115.5,0.5,worse beyond margin
+E11-02,0.5,O1,V11_W_hetero,B5-60/10,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_hetero,B5-ev,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_hetero,BP,PBTI,86.2,0.5,worse beyond margin
+E11-02,0.5,O1,V11_W_multifork,B5-60/10,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_multifork,B5-ev,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_multifork,BP,PBTI,189.15,0.5,worse beyond margin
+E11-02,0.5,O1,V11_W_onefork,B5-60/10,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_onefork,B5-ev,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_onefork,BP,PBTI,5.95,0.5,worse beyond margin
+E11-02,0.5,O1,V11_W_outage,B5-60/10,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_outage,B5-ev,PBTI,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_outage,B5-60/10,PBTI-R-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_outage,B5-W60-60/10,B5-60/10,0.0,0.5,identical
+E11-02,0.5,O1,V11_W_outage,BP,PBTI,95.55,0.5,worse beyond margin
+E11-02,0.5,O2,V11_W_bursty,B5-60/10,PBTI,0.0,59.8875,identical
+E11-02,0.5,O2,V11_W_bursty,B5-ev,PBTI,0.0,59.8875,identical
+E11-02,0.5,O2,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,59.8875,identical
+E11-02,0.5,O2,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,59.8875,identical
+E11-02,0.5,O2,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,59.8875,identical
+E11-02,0.5,O2,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,59.8875,identical
+E11-02,0.5,O2,V11_W_bursty,BP,PBTI,-75.5,59.8875,better beyond margin
+E11-02,0.5,O2,V11_W_hetero,B5-60/10,PBTI,0.0,88.1025,identical
+E11-02,0.5,O2,V11_W_hetero,B5-ev,PBTI,0.0,88.1025,identical
+E11-02,0.5,O2,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,88.1025,identical
+E11-02,0.5,O2,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,88.1025,identical
+E11-02,0.5,O2,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,88.1025,identical
+E11-02,0.5,O2,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,88.1025,identical
+E11-02,0.5,O2,V11_W_hetero,BP,PBTI,-60.65,88.1025,equivalent within margin (significant difference)
+E11-02,0.5,O2,V11_W_multifork,B5-60/10,PBTI,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_multifork,B5-ev,PBTI,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_multifork,BP,PBTI,-142.65,36.0,better beyond margin
+E11-02,0.5,O2,V11_W_onefork,B5-60/10,PBTI,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_onefork,B5-ev,PBTI,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_onefork,BP,PBTI,-5.95,36.0,equivalent within margin (significant difference)
+E11-02,0.5,O2,V11_W_outage,B5-60/10,PBTI,0.5,36.0,equivalent within margin
+E11-02,0.5,O2,V11_W_outage,B5-ev,PBTI,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_outage,B5-60/10,PBTI-R-60/10,0.5,36.0,equivalent within margin
+E11-02,0.5,O2,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,36.0,identical
+E11-02,0.5,O2,V11_W_outage,B5-W60-60/10,B5-60/10,-0.1,36.0,equivalent within margin
+E11-02,0.5,O2,V11_W_outage,BP,PBTI,-48.6,36.0,better beyond margin
+E11-02,0.5,NLX,V11_W_bursty,B5-60/10,PBTI,-23.829400000000533,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_bursty,B5-ev,PBTI,-2.79120000000039,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_bursty,B5-60/10,PBTI-R-60/10,-23.829400000000533,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_bursty,B5-FC-60/10,B5-60/10,0.4676499999997759,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_bursty,B5-W60-60/10,B5-60/10,1.5419000000001688,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_bursty,BP,PBTI,38377.75515,30.0,worse beyond margin
+E11-02,0.5,NLX,V11_W_hetero,B5-60/10,PBTI,-24.55385000000024,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_hetero,B5-ev,PBTI,-3.2496500000001105,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_hetero,B5-60/10,PBTI-R-60/10,-24.55385000000024,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_hetero,B5-FC-60/10,B5-60/10,2.195999999999549,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_hetero,B5-W60-60/10,B5-60/10,2.402899999998772,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_hetero,BP,PBTI,28471.121000000003,30.0,worse beyond margin
+E11-02,0.5,NLX,V11_W_multifork,B5-60/10,PBTI,-42.467400000000005,30.0,better beyond margin
+E11-02,0.5,NLX,V11_W_multifork,B5-ev,PBTI,-2.2938499999999995,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_multifork,B5-60/10,PBTI-R-60/10,-42.467400000000005,30.0,better beyond margin
+E11-02,0.5,NLX,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_multifork,B5-FC-60/10,B5-60/10,7.942049999999999,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_multifork,B5-W60-60/10,B5-60/10,8.99425,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_multifork,BP,PBTI,62068.74874999999,30.0,worse beyond margin
+E11-02,0.5,NLX,V11_W_onefork,B5-60/10,PBTI,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_onefork,B5-ev,PBTI,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_onefork,BP,PBTI,2489.5432,30.0,worse beyond margin
+E11-02,0.5,NLX,V11_W_outage,B5-60/10,PBTI,-11525.289700000003,30.0,better beyond margin
+E11-02,0.5,NLX,V11_W_outage,B5-ev,PBTI,-5.682199999999648,30.0,equivalent within margin (significant difference)
+E11-02,0.5,NLX,V11_W_outage,B5-60/10,PBTI-R-60/10,-11525.289700000003,30.0,better beyond margin
+E11-02,0.5,NLX,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,30.0,identical
+E11-02,0.5,NLX,V11_W_outage,B5-FC-60/10,B5-60/10,551.0423000000003,30.0,worse beyond margin
+E11-02,0.5,NLX,V11_W_outage,B5-W60-60/10,B5-60/10,1067.603200000001,30.0,worse beyond margin
+E11-02,0.5,NLX,V11_W_outage,BP,PBTI,26959.184499999996,30.0,worse beyond margin
+E11-02,0.5,W,V11_W_bursty,B5-60/10,PBTI,6.57274855476261,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_bursty,B5-ev,PBTI,0.004568791312514619,0.3,equivalent within margin (significant difference)
+E11-02,0.5,W,V11_W_bursty,B5-60/10,PBTI-R-60/10,6.57274855476261,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-02,0.5,W,V11_W_bursty,B5-FC-60/10,B5-60/10,-0.758159220641985,0.3,better beyond margin
+E11-02,0.5,W,V11_W_bursty,B5-W60-60/10,B5-60/10,-0.7218131772301584,0.3,better beyond margin
+E11-02,0.5,W,V11_W_bursty,BP,PBTI,-2.11051658740321,0.3,better beyond margin
+E11-02,0.5,W,V11_W_hetero,B5-60/10,PBTI,3.084111878065373,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_hetero,B5-ev,PBTI,0.0035009686572893273,0.3,equivalent within margin (significant difference)
+E11-02,0.5,W,V11_W_hetero,B5-60/10,PBTI-R-60/10,3.084111878065373,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-02,0.5,W,V11_W_hetero,B5-FC-60/10,B5-60/10,-0.303106695510842,0.3,"different, within margin"
+E11-02,0.5,W,V11_W_hetero,B5-W60-60/10,B5-60/10,-0.36902821980206835,0.3,better beyond margin
+E11-02,0.5,W,V11_W_hetero,BP,PBTI,-1.1436615321962202,0.3,better beyond margin
+E11-02,0.5,W,V11_W_multifork,B5-60/10,PBTI,25.76270073611111,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_multifork,B5-ev,PBTI,0.023013826388889047,0.3,equivalent within margin (significant difference)
+E11-02,0.5,W,V11_W_multifork,B5-60/10,PBTI-R-60/10,25.76270073611111,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-02,0.5,W,V11_W_multifork,B5-FC-60/10,B5-60/10,-4.992383868055555,0.3,better beyond margin
+E11-02,0.5,W,V11_W_multifork,B5-W60-60/10,B5-60/10,-5.117039361111111,0.3,better beyond margin
+E11-02,0.5,W,V11_W_multifork,BP,PBTI,-6.498980506944444,0.3,better beyond margin
+E11-02,0.5,W,V11_W_onefork,B5-60/10,PBTI,4.274712451388888,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_onefork,B5-ev,PBTI,0.00028445138888889555,0.3,equivalent within margin (significant difference)
+E11-02,0.5,W,V11_W_onefork,B5-60/10,PBTI-R-60/10,4.274712451388888,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-02,0.5,W,V11_W_onefork,B5-FC-60/10,B5-60/10,-3.0684462777777775,0.3,better beyond margin
+E11-02,0.5,W,V11_W_onefork,B5-W60-60/10,B5-60/10,-3.229566506944444,0.3,better beyond margin
+E11-02,0.5,W,V11_W_onefork,BP,PBTI,-0.3457698888888888,0.3,better beyond margin
+E11-02,0.5,W,V11_W_outage,B5-60/10,PBTI,6.222044006944448,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_outage,B5-ev,PBTI,0.009272590277777581,0.3,equivalent within margin (significant difference)
+E11-02,0.5,W,V11_W_outage,B5-60/10,PBTI-R-60/10,6.222044006944448,0.3,worse beyond margin
+E11-02,0.5,W,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.3,identical
+E11-02,0.5,W,V11_W_outage,B5-FC-60/10,B5-60/10,-0.27430886111111336,0.3,equivalent within margin (significant difference)
+E11-02,0.5,W,V11_W_outage,B5-W60-60/10,B5-60/10,-0.5921232777777803,0.3,better beyond margin
+E11-02,0.5,W,V11_W_outage,BP,PBTI,-2.008881006944444,0.3,better beyond margin
+E11-02,0.5,AV5,V11_W_bursty,B5-60/10,PBTI,-0.10397860710726099,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_bursty,B5-ev,PBTI,-0.0003632188862650487,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_bursty,B5-60/10,PBTI-R-60/10,-0.10397860710726099,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-02,0.5,AV5,V11_W_bursty,B5-FC-60/10,B5-60/10,0.011757173090345314,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_bursty,B5-W60-60/10,B5-60/10,0.011297463338656149,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_bursty,BP,PBTI,0.0032813871749840574,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_hetero,B5-60/10,PBTI,-0.05009948275794025,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_hetero,B5-ev,PBTI,-0.00024122463777550006,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_hetero,B5-60/10,PBTI-R-60/10,-0.05009948275794025,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-02,0.5,AV5,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0047563130598943185,0.005,"different, within margin"
+E11-02,0.5,AV5,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0058402164702233365,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_hetero,BP,PBTI,0.0007009471254521393,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_multifork,B5-60/10,PBTI,-0.40931944444444446,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_multifork,B5-ev,PBTI,-0.00126388888888887,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_multifork,B5-60/10,PBTI-R-60/10,-0.40931944444444446,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-02,0.5,AV5,V11_W_multifork,B5-FC-60/10,B5-60/10,0.07779861111111111,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0802986111111111,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_multifork,BP,PBTI,0.006319444444444444,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_onefork,B5-60/10,PBTI,-0.06640972222222227,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_onefork,B5-ev,PBTI,-0.0002777777777778212,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_onefork,B5-60/10,PBTI-R-60/10,-0.06640972222222227,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-02,0.5,AV5,V11_W_onefork,B5-FC-60/10,B5-60/10,0.047243055555555594,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_onefork,B5-W60-60/10,B5-60/10,0.04974305555555554,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_onefork,BP,PBTI,0.0,0.005,identical
+E11-02,0.5,AV5,V11_W_outage,B5-60/10,PBTI,-0.05289583333333334,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_outage,B5-ev,PBTI,-0.00017361111111111605,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_outage,B5-60/10,PBTI-R-60/10,-0.05289583333333334,0.005,worse beyond margin
+E11-02,0.5,AV5,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.005,identical
+E11-02,0.5,AV5,V11_W_outage,B5-FC-60/10,B5-60/10,0.004215277777777781,0.005,equivalent within margin (significant difference)
+E11-02,0.5,AV5,V11_W_outage,B5-W60-60/10,B5-60/10,0.009111111111111115,0.005,better beyond margin
+E11-02,0.5,AV5,V11_W_outage,BP,PBTI,0.0015208333333333213,0.005,equivalent within margin (significant difference)
+E11-02,1.0,O1,V11_W_bursty,B5-60/10,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_bursty,B5-ev,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_bursty,BP,PBTI,115.5,1.0,worse beyond margin
+E11-02,1.0,O1,V11_W_hetero,B5-60/10,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_hetero,B5-ev,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_hetero,BP,PBTI,86.2,1.0,worse beyond margin
+E11-02,1.0,O1,V11_W_multifork,B5-60/10,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_multifork,B5-ev,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_multifork,BP,PBTI,189.15,1.0,worse beyond margin
+E11-02,1.0,O1,V11_W_onefork,B5-60/10,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_onefork,B5-ev,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_onefork,BP,PBTI,5.95,1.0,worse beyond margin
+E11-02,1.0,O1,V11_W_outage,B5-60/10,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_outage,B5-ev,PBTI,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_outage,B5-60/10,PBTI-R-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_outage,B5-W60-60/10,B5-60/10,0.0,1.0,identical
+E11-02,1.0,O1,V11_W_outage,BP,PBTI,95.55,1.0,worse beyond margin
+E11-02,1.0,O2,V11_W_bursty,B5-60/10,PBTI,0.0,119.775,identical
+E11-02,1.0,O2,V11_W_bursty,B5-ev,PBTI,0.0,119.775,identical
+E11-02,1.0,O2,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,119.775,identical
+E11-02,1.0,O2,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,119.775,identical
+E11-02,1.0,O2,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,119.775,identical
+E11-02,1.0,O2,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,119.775,identical
+E11-02,1.0,O2,V11_W_bursty,BP,PBTI,-75.5,119.775,equivalent within margin (significant difference)
+E11-02,1.0,O2,V11_W_hetero,B5-60/10,PBTI,0.0,176.205,identical
+E11-02,1.0,O2,V11_W_hetero,B5-ev,PBTI,0.0,176.205,identical
+E11-02,1.0,O2,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,176.205,identical
+E11-02,1.0,O2,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,176.205,identical
+E11-02,1.0,O2,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,176.205,identical
+E11-02,1.0,O2,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,176.205,identical
+E11-02,1.0,O2,V11_W_hetero,BP,PBTI,-60.65,176.205,equivalent within margin (significant difference)
+E11-02,1.0,O2,V11_W_multifork,B5-60/10,PBTI,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_multifork,B5-ev,PBTI,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_multifork,BP,PBTI,-142.65,72.0,better beyond margin
+E11-02,1.0,O2,V11_W_onefork,B5-60/10,PBTI,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_onefork,B5-ev,PBTI,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_onefork,BP,PBTI,-5.95,72.0,equivalent within margin (significant difference)
+E11-02,1.0,O2,V11_W_outage,B5-60/10,PBTI,0.5,72.0,equivalent within margin
+E11-02,1.0,O2,V11_W_outage,B5-ev,PBTI,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_outage,B5-60/10,PBTI-R-60/10,0.5,72.0,equivalent within margin
+E11-02,1.0,O2,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,72.0,identical
+E11-02,1.0,O2,V11_W_outage,B5-W60-60/10,B5-60/10,-0.1,72.0,equivalent within margin
+E11-02,1.0,O2,V11_W_outage,BP,PBTI,-48.6,72.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_bursty,B5-60/10,PBTI,-23.829400000000533,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_bursty,B5-ev,PBTI,-2.79120000000039,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_bursty,B5-60/10,PBTI-R-60/10,-23.829400000000533,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_bursty,B5-FC-60/10,B5-60/10,0.4676499999997759,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_bursty,B5-W60-60/10,B5-60/10,1.5419000000001688,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_bursty,BP,PBTI,38377.75515,60.0,worse beyond margin
+E11-02,1.0,NLX,V11_W_hetero,B5-60/10,PBTI,-24.55385000000024,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_hetero,B5-ev,PBTI,-3.2496500000001105,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_hetero,B5-60/10,PBTI-R-60/10,-24.55385000000024,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_hetero,B5-FC-60/10,B5-60/10,2.195999999999549,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_hetero,B5-W60-60/10,B5-60/10,2.402899999998772,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_hetero,BP,PBTI,28471.121000000003,60.0,worse beyond margin
+E11-02,1.0,NLX,V11_W_multifork,B5-60/10,PBTI,-42.467400000000005,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_multifork,B5-ev,PBTI,-2.2938499999999995,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_multifork,B5-60/10,PBTI-R-60/10,-42.467400000000005,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_multifork,B5-FC-60/10,B5-60/10,7.942049999999999,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_multifork,B5-W60-60/10,B5-60/10,8.99425,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_multifork,BP,PBTI,62068.74874999999,60.0,worse beyond margin
+E11-02,1.0,NLX,V11_W_onefork,B5-60/10,PBTI,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_onefork,B5-ev,PBTI,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_onefork,BP,PBTI,2489.5432,60.0,worse beyond margin
+E11-02,1.0,NLX,V11_W_outage,B5-60/10,PBTI,-11525.289700000003,60.0,better beyond margin
+E11-02,1.0,NLX,V11_W_outage,B5-ev,PBTI,-5.682199999999648,60.0,equivalent within margin (significant difference)
+E11-02,1.0,NLX,V11_W_outage,B5-60/10,PBTI-R-60/10,-11525.289700000003,60.0,better beyond margin
+E11-02,1.0,NLX,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,60.0,identical
+E11-02,1.0,NLX,V11_W_outage,B5-FC-60/10,B5-60/10,551.0423000000003,60.0,worse beyond margin
+E11-02,1.0,NLX,V11_W_outage,B5-W60-60/10,B5-60/10,1067.603200000001,60.0,worse beyond margin
+E11-02,1.0,NLX,V11_W_outage,BP,PBTI,26959.184499999996,60.0,worse beyond margin
+E11-02,1.0,W,V11_W_bursty,B5-60/10,PBTI,6.57274855476261,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_bursty,B5-ev,PBTI,0.004568791312514619,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_bursty,B5-60/10,PBTI-R-60/10,6.57274855476261,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-02,1.0,W,V11_W_bursty,B5-FC-60/10,B5-60/10,-0.758159220641985,0.6,better beyond margin
+E11-02,1.0,W,V11_W_bursty,B5-W60-60/10,B5-60/10,-0.7218131772301584,0.6,better beyond margin
+E11-02,1.0,W,V11_W_bursty,BP,PBTI,-2.11051658740321,0.6,better beyond margin
+E11-02,1.0,W,V11_W_hetero,B5-60/10,PBTI,3.084111878065373,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_hetero,B5-ev,PBTI,0.0035009686572893273,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_hetero,B5-60/10,PBTI-R-60/10,3.084111878065373,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-02,1.0,W,V11_W_hetero,B5-FC-60/10,B5-60/10,-0.303106695510842,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_hetero,B5-W60-60/10,B5-60/10,-0.36902821980206835,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_hetero,BP,PBTI,-1.1436615321962202,0.6,better beyond margin
+E11-02,1.0,W,V11_W_multifork,B5-60/10,PBTI,25.76270073611111,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_multifork,B5-ev,PBTI,0.023013826388889047,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_multifork,B5-60/10,PBTI-R-60/10,25.76270073611111,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-02,1.0,W,V11_W_multifork,B5-FC-60/10,B5-60/10,-4.992383868055555,0.6,better beyond margin
+E11-02,1.0,W,V11_W_multifork,B5-W60-60/10,B5-60/10,-5.117039361111111,0.6,better beyond margin
+E11-02,1.0,W,V11_W_multifork,BP,PBTI,-6.498980506944444,0.6,better beyond margin
+E11-02,1.0,W,V11_W_onefork,B5-60/10,PBTI,4.274712451388888,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_onefork,B5-ev,PBTI,0.00028445138888889555,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_onefork,B5-60/10,PBTI-R-60/10,4.274712451388888,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-02,1.0,W,V11_W_onefork,B5-FC-60/10,B5-60/10,-3.0684462777777775,0.6,better beyond margin
+E11-02,1.0,W,V11_W_onefork,B5-W60-60/10,B5-60/10,-3.229566506944444,0.6,better beyond margin
+E11-02,1.0,W,V11_W_onefork,BP,PBTI,-0.3457698888888888,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_outage,B5-60/10,PBTI,6.222044006944448,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_outage,B5-ev,PBTI,0.009272590277777581,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_outage,B5-60/10,PBTI-R-60/10,6.222044006944448,0.6,worse beyond margin
+E11-02,1.0,W,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.6,identical
+E11-02,1.0,W,V11_W_outage,B5-FC-60/10,B5-60/10,-0.27430886111111336,0.6,equivalent within margin (significant difference)
+E11-02,1.0,W,V11_W_outage,B5-W60-60/10,B5-60/10,-0.5921232777777803,0.6,"different, within margin"
+E11-02,1.0,W,V11_W_outage,BP,PBTI,-2.008881006944444,0.6,better beyond margin
+E11-02,1.0,AV5,V11_W_bursty,B5-60/10,PBTI,-0.10397860710726099,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_bursty,B5-ev,PBTI,-0.0003632188862650487,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_bursty,B5-60/10,PBTI-R-60/10,-0.10397860710726099,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-02,1.0,AV5,V11_W_bursty,B5-FC-60/10,B5-60/10,0.011757173090345314,0.01,"different, within margin"
+E11-02,1.0,AV5,V11_W_bursty,B5-W60-60/10,B5-60/10,0.011297463338656149,0.01,better beyond margin
+E11-02,1.0,AV5,V11_W_bursty,BP,PBTI,0.0032813871749840574,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_hetero,B5-60/10,PBTI,-0.05009948275794025,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_hetero,B5-ev,PBTI,-0.00024122463777550006,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_hetero,B5-60/10,PBTI-R-60/10,-0.05009948275794025,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-02,1.0,AV5,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0047563130598943185,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0058402164702233365,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_hetero,BP,PBTI,0.0007009471254521393,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_multifork,B5-60/10,PBTI,-0.40931944444444446,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_multifork,B5-ev,PBTI,-0.00126388888888887,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_multifork,B5-60/10,PBTI-R-60/10,-0.40931944444444446,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-02,1.0,AV5,V11_W_multifork,B5-FC-60/10,B5-60/10,0.07779861111111111,0.01,better beyond margin
+E11-02,1.0,AV5,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0802986111111111,0.01,better beyond margin
+E11-02,1.0,AV5,V11_W_multifork,BP,PBTI,0.006319444444444444,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_onefork,B5-60/10,PBTI,-0.06640972222222227,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_onefork,B5-ev,PBTI,-0.0002777777777778212,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_onefork,B5-60/10,PBTI-R-60/10,-0.06640972222222227,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-02,1.0,AV5,V11_W_onefork,B5-FC-60/10,B5-60/10,0.047243055555555594,0.01,better beyond margin
+E11-02,1.0,AV5,V11_W_onefork,B5-W60-60/10,B5-60/10,0.04974305555555554,0.01,better beyond margin
+E11-02,1.0,AV5,V11_W_onefork,BP,PBTI,0.0,0.01,identical
+E11-02,1.0,AV5,V11_W_outage,B5-60/10,PBTI,-0.05289583333333334,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_outage,B5-ev,PBTI,-0.00017361111111111605,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_outage,B5-60/10,PBTI-R-60/10,-0.05289583333333334,0.01,worse beyond margin
+E11-02,1.0,AV5,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.01,identical
+E11-02,1.0,AV5,V11_W_outage,B5-FC-60/10,B5-60/10,0.004215277777777781,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_outage,B5-W60-60/10,B5-60/10,0.009111111111111115,0.01,equivalent within margin (significant difference)
+E11-02,1.0,AV5,V11_W_outage,BP,PBTI,0.0015208333333333213,0.01,equivalent within margin (significant difference)
+E11-02,2.0,O1,V11_W_bursty,B5-60/10,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_bursty,B5-ev,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_bursty,BP,PBTI,115.5,2.0,worse beyond margin
+E11-02,2.0,O1,V11_W_hetero,B5-60/10,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_hetero,B5-ev,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_hetero,BP,PBTI,86.2,2.0,worse beyond margin
+E11-02,2.0,O1,V11_W_multifork,B5-60/10,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_multifork,B5-ev,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_multifork,BP,PBTI,189.15,2.0,worse beyond margin
+E11-02,2.0,O1,V11_W_onefork,B5-60/10,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_onefork,B5-ev,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_onefork,BP,PBTI,5.95,2.0,worse beyond margin
+E11-02,2.0,O1,V11_W_outage,B5-60/10,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_outage,B5-ev,PBTI,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_outage,B5-60/10,PBTI-R-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_outage,B5-W60-60/10,B5-60/10,0.0,2.0,identical
+E11-02,2.0,O1,V11_W_outage,BP,PBTI,95.55,2.0,worse beyond margin
+E11-02,2.0,O2,V11_W_bursty,B5-60/10,PBTI,0.0,239.55,identical
+E11-02,2.0,O2,V11_W_bursty,B5-ev,PBTI,0.0,239.55,identical
+E11-02,2.0,O2,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,239.55,identical
+E11-02,2.0,O2,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,239.55,identical
+E11-02,2.0,O2,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,239.55,identical
+E11-02,2.0,O2,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,239.55,identical
+E11-02,2.0,O2,V11_W_bursty,BP,PBTI,-75.5,239.55,equivalent within margin (significant difference)
+E11-02,2.0,O2,V11_W_hetero,B5-60/10,PBTI,0.0,352.41,identical
+E11-02,2.0,O2,V11_W_hetero,B5-ev,PBTI,0.0,352.41,identical
+E11-02,2.0,O2,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,352.41,identical
+E11-02,2.0,O2,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,352.41,identical
+E11-02,2.0,O2,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,352.41,identical
+E11-02,2.0,O2,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,352.41,identical
+E11-02,2.0,O2,V11_W_hetero,BP,PBTI,-60.65,352.41,equivalent within margin (significant difference)
+E11-02,2.0,O2,V11_W_multifork,B5-60/10,PBTI,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_multifork,B5-ev,PBTI,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_multifork,BP,PBTI,-142.65,144.0,"different, within margin"
+E11-02,2.0,O2,V11_W_onefork,B5-60/10,PBTI,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_onefork,B5-ev,PBTI,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_onefork,BP,PBTI,-5.95,144.0,equivalent within margin (significant difference)
+E11-02,2.0,O2,V11_W_outage,B5-60/10,PBTI,0.5,144.0,equivalent within margin
+E11-02,2.0,O2,V11_W_outage,B5-ev,PBTI,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_outage,B5-60/10,PBTI-R-60/10,0.5,144.0,equivalent within margin
+E11-02,2.0,O2,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,144.0,identical
+E11-02,2.0,O2,V11_W_outage,B5-W60-60/10,B5-60/10,-0.1,144.0,equivalent within margin
+E11-02,2.0,O2,V11_W_outage,BP,PBTI,-48.6,144.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_bursty,B5-60/10,PBTI,-23.829400000000533,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_bursty,B5-ev,PBTI,-2.79120000000039,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_bursty,B5-60/10,PBTI-R-60/10,-23.829400000000533,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_bursty,B5-FC-60/10,B5-60/10,0.4676499999997759,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_bursty,B5-W60-60/10,B5-60/10,1.5419000000001688,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_bursty,BP,PBTI,38377.75515,120.0,worse beyond margin
+E11-02,2.0,NLX,V11_W_hetero,B5-60/10,PBTI,-24.55385000000024,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_hetero,B5-ev,PBTI,-3.2496500000001105,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_hetero,B5-60/10,PBTI-R-60/10,-24.55385000000024,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_hetero,B5-FC-60/10,B5-60/10,2.195999999999549,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_hetero,B5-W60-60/10,B5-60/10,2.402899999998772,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_hetero,BP,PBTI,28471.121000000003,120.0,worse beyond margin
+E11-02,2.0,NLX,V11_W_multifork,B5-60/10,PBTI,-42.467400000000005,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_multifork,B5-ev,PBTI,-2.2938499999999995,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_multifork,B5-60/10,PBTI-R-60/10,-42.467400000000005,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_multifork,B5-FC-60/10,B5-60/10,7.942049999999999,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_multifork,B5-W60-60/10,B5-60/10,8.99425,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_multifork,BP,PBTI,62068.74874999999,120.0,worse beyond margin
+E11-02,2.0,NLX,V11_W_onefork,B5-60/10,PBTI,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_onefork,B5-ev,PBTI,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_onefork,BP,PBTI,2489.5432,120.0,worse beyond margin
+E11-02,2.0,NLX,V11_W_outage,B5-60/10,PBTI,-11525.289700000003,120.0,better beyond margin
+E11-02,2.0,NLX,V11_W_outage,B5-ev,PBTI,-5.682199999999648,120.0,equivalent within margin (significant difference)
+E11-02,2.0,NLX,V11_W_outage,B5-60/10,PBTI-R-60/10,-11525.289700000003,120.0,better beyond margin
+E11-02,2.0,NLX,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,120.0,identical
+E11-02,2.0,NLX,V11_W_outage,B5-FC-60/10,B5-60/10,551.0423000000003,120.0,worse beyond margin
+E11-02,2.0,NLX,V11_W_outage,B5-W60-60/10,B5-60/10,1067.603200000001,120.0,worse beyond margin
+E11-02,2.0,NLX,V11_W_outage,BP,PBTI,26959.184499999996,120.0,worse beyond margin
+E11-02,2.0,W,V11_W_bursty,B5-60/10,PBTI,6.57274855476261,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_bursty,B5-ev,PBTI,0.004568791312514619,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_bursty,B5-60/10,PBTI-R-60/10,6.57274855476261,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-02,2.0,W,V11_W_bursty,B5-FC-60/10,B5-60/10,-0.758159220641985,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_bursty,B5-W60-60/10,B5-60/10,-0.7218131772301584,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_bursty,BP,PBTI,-2.11051658740321,1.2,better beyond margin
+E11-02,2.0,W,V11_W_hetero,B5-60/10,PBTI,3.084111878065373,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_hetero,B5-ev,PBTI,0.0035009686572893273,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_hetero,B5-60/10,PBTI-R-60/10,3.084111878065373,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-02,2.0,W,V11_W_hetero,B5-FC-60/10,B5-60/10,-0.303106695510842,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_hetero,B5-W60-60/10,B5-60/10,-0.36902821980206835,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_hetero,BP,PBTI,-1.1436615321962202,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_multifork,B5-60/10,PBTI,25.76270073611111,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_multifork,B5-ev,PBTI,0.023013826388889047,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_multifork,B5-60/10,PBTI-R-60/10,25.76270073611111,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-02,2.0,W,V11_W_multifork,B5-FC-60/10,B5-60/10,-4.992383868055555,1.2,better beyond margin
+E11-02,2.0,W,V11_W_multifork,B5-W60-60/10,B5-60/10,-5.117039361111111,1.2,better beyond margin
+E11-02,2.0,W,V11_W_multifork,BP,PBTI,-6.498980506944444,1.2,better beyond margin
+E11-02,2.0,W,V11_W_onefork,B5-60/10,PBTI,4.274712451388888,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_onefork,B5-ev,PBTI,0.00028445138888889555,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_onefork,B5-60/10,PBTI-R-60/10,4.274712451388888,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-02,2.0,W,V11_W_onefork,B5-FC-60/10,B5-60/10,-3.0684462777777775,1.2,better beyond margin
+E11-02,2.0,W,V11_W_onefork,B5-W60-60/10,B5-60/10,-3.229566506944444,1.2,better beyond margin
+E11-02,2.0,W,V11_W_onefork,BP,PBTI,-0.3457698888888888,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_outage,B5-60/10,PBTI,6.222044006944448,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_outage,B5-ev,PBTI,0.009272590277777581,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_outage,B5-60/10,PBTI-R-60/10,6.222044006944448,1.2,worse beyond margin
+E11-02,2.0,W,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,1.2,identical
+E11-02,2.0,W,V11_W_outage,B5-FC-60/10,B5-60/10,-0.27430886111111336,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_outage,B5-W60-60/10,B5-60/10,-0.5921232777777803,1.2,equivalent within margin (significant difference)
+E11-02,2.0,W,V11_W_outage,BP,PBTI,-2.008881006944444,1.2,better beyond margin
+E11-02,2.0,AV5,V11_W_bursty,B5-60/10,PBTI,-0.10397860710726099,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_bursty,B5-ev,PBTI,-0.0003632188862650487,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_bursty,B5-60/10,PBTI-R-60/10,-0.10397860710726099,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-02,2.0,AV5,V11_W_bursty,B5-FC-60/10,B5-60/10,0.011757173090345314,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_bursty,B5-W60-60/10,B5-60/10,0.011297463338656149,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_bursty,BP,PBTI,0.0032813871749840574,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_hetero,B5-60/10,PBTI,-0.05009948275794025,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_hetero,B5-ev,PBTI,-0.00024122463777550006,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_hetero,B5-60/10,PBTI-R-60/10,-0.05009948275794025,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-02,2.0,AV5,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0047563130598943185,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0058402164702233365,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_hetero,BP,PBTI,0.0007009471254521393,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_multifork,B5-60/10,PBTI,-0.40931944444444446,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_multifork,B5-ev,PBTI,-0.00126388888888887,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_multifork,B5-60/10,PBTI-R-60/10,-0.40931944444444446,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-02,2.0,AV5,V11_W_multifork,B5-FC-60/10,B5-60/10,0.07779861111111111,0.02,better beyond margin
+E11-02,2.0,AV5,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0802986111111111,0.02,better beyond margin
+E11-02,2.0,AV5,V11_W_multifork,BP,PBTI,0.006319444444444444,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_onefork,B5-60/10,PBTI,-0.06640972222222227,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_onefork,B5-ev,PBTI,-0.0002777777777778212,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_onefork,B5-60/10,PBTI-R-60/10,-0.06640972222222227,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-02,2.0,AV5,V11_W_onefork,B5-FC-60/10,B5-60/10,0.047243055555555594,0.02,better beyond margin
+E11-02,2.0,AV5,V11_W_onefork,B5-W60-60/10,B5-60/10,0.04974305555555554,0.02,better beyond margin
+E11-02,2.0,AV5,V11_W_onefork,BP,PBTI,0.0,0.02,identical
+E11-02,2.0,AV5,V11_W_outage,B5-60/10,PBTI,-0.05289583333333334,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_outage,B5-ev,PBTI,-0.00017361111111111605,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_outage,B5-60/10,PBTI-R-60/10,-0.05289583333333334,0.02,worse beyond margin
+E11-02,2.0,AV5,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.02,identical
+E11-02,2.0,AV5,V11_W_outage,B5-FC-60/10,B5-60/10,0.004215277777777781,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_outage,B5-W60-60/10,B5-60/10,0.009111111111111115,0.02,equivalent within margin (significant difference)
+E11-02,2.0,AV5,V11_W_outage,BP,PBTI,0.0015208333333333213,0.02,equivalent within margin (significant difference)
+E11-02,4.0,O1,V11_W_bursty,B5-60/10,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_bursty,B5-ev,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_bursty,BP,PBTI,115.5,4.0,worse beyond margin
+E11-02,4.0,O1,V11_W_hetero,B5-60/10,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_hetero,B5-ev,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_hetero,BP,PBTI,86.2,4.0,worse beyond margin
+E11-02,4.0,O1,V11_W_multifork,B5-60/10,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_multifork,B5-ev,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_multifork,BP,PBTI,189.15,4.0,worse beyond margin
+E11-02,4.0,O1,V11_W_onefork,B5-60/10,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_onefork,B5-ev,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_onefork,BP,PBTI,5.95,4.0,worse beyond margin
+E11-02,4.0,O1,V11_W_outage,B5-60/10,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_outage,B5-ev,PBTI,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_outage,B5-60/10,PBTI-R-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_outage,B5-W60-60/10,B5-60/10,0.0,4.0,identical
+E11-02,4.0,O1,V11_W_outage,BP,PBTI,95.55,4.0,worse beyond margin
+E11-02,4.0,O2,V11_W_bursty,B5-60/10,PBTI,0.0,479.1,identical
+E11-02,4.0,O2,V11_W_bursty,B5-ev,PBTI,0.0,479.1,identical
+E11-02,4.0,O2,V11_W_bursty,B5-60/10,PBTI-R-60/10,0.0,479.1,identical
+E11-02,4.0,O2,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,479.1,identical
+E11-02,4.0,O2,V11_W_bursty,B5-FC-60/10,B5-60/10,0.0,479.1,identical
+E11-02,4.0,O2,V11_W_bursty,B5-W60-60/10,B5-60/10,0.0,479.1,identical
+E11-02,4.0,O2,V11_W_bursty,BP,PBTI,-75.5,479.1,equivalent within margin (significant difference)
+E11-02,4.0,O2,V11_W_hetero,B5-60/10,PBTI,0.0,704.82,identical
+E11-02,4.0,O2,V11_W_hetero,B5-ev,PBTI,0.0,704.82,identical
+E11-02,4.0,O2,V11_W_hetero,B5-60/10,PBTI-R-60/10,0.0,704.82,identical
+E11-02,4.0,O2,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,704.82,identical
+E11-02,4.0,O2,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0,704.82,identical
+E11-02,4.0,O2,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0,704.82,identical
+E11-02,4.0,O2,V11_W_hetero,BP,PBTI,-60.65,704.82,equivalent within margin (significant difference)
+E11-02,4.0,O2,V11_W_multifork,B5-60/10,PBTI,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_multifork,B5-ev,PBTI,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_multifork,B5-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_multifork,B5-FC-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_multifork,BP,PBTI,-142.65,288.0,equivalent within margin (significant difference)
+E11-02,4.0,O2,V11_W_onefork,B5-60/10,PBTI,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_onefork,B5-ev,PBTI,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_onefork,BP,PBTI,-5.95,288.0,equivalent within margin (significant difference)
+E11-02,4.0,O2,V11_W_outage,B5-60/10,PBTI,0.5,288.0,equivalent within margin
+E11-02,4.0,O2,V11_W_outage,B5-ev,PBTI,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_outage,B5-60/10,PBTI-R-60/10,0.5,288.0,equivalent within margin
+E11-02,4.0,O2,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_outage,B5-FC-60/10,B5-60/10,0.0,288.0,identical
+E11-02,4.0,O2,V11_W_outage,B5-W60-60/10,B5-60/10,-0.1,288.0,equivalent within margin
+E11-02,4.0,O2,V11_W_outage,BP,PBTI,-48.6,288.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_bursty,B5-60/10,PBTI,-23.829400000000533,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_bursty,B5-ev,PBTI,-2.79120000000039,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_bursty,B5-60/10,PBTI-R-60/10,-23.829400000000533,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_bursty,B5-FC-60/10,B5-60/10,0.4676499999997759,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_bursty,B5-W60-60/10,B5-60/10,1.5419000000001688,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_bursty,BP,PBTI,38377.75515,240.0,worse beyond margin
+E11-02,4.0,NLX,V11_W_hetero,B5-60/10,PBTI,-24.55385000000024,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_hetero,B5-ev,PBTI,-3.2496500000001105,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_hetero,B5-60/10,PBTI-R-60/10,-24.55385000000024,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_hetero,B5-FC-60/10,B5-60/10,2.195999999999549,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_hetero,B5-W60-60/10,B5-60/10,2.402899999998772,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_hetero,BP,PBTI,28471.121000000003,240.0,worse beyond margin
+E11-02,4.0,NLX,V11_W_multifork,B5-60/10,PBTI,-42.467400000000005,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_multifork,B5-ev,PBTI,-2.2938499999999995,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_multifork,B5-60/10,PBTI-R-60/10,-42.467400000000005,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_multifork,B5-FC-60/10,B5-60/10,7.942049999999999,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_multifork,B5-W60-60/10,B5-60/10,8.99425,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_multifork,BP,PBTI,62068.74874999999,240.0,worse beyond margin
+E11-02,4.0,NLX,V11_W_onefork,B5-60/10,PBTI,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_onefork,B5-ev,PBTI,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_onefork,B5-60/10,PBTI-R-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_onefork,B5-FC-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_onefork,B5-W60-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_onefork,BP,PBTI,2489.5432,240.0,worse beyond margin
+E11-02,4.0,NLX,V11_W_outage,B5-60/10,PBTI,-11525.289700000003,240.0,better beyond margin
+E11-02,4.0,NLX,V11_W_outage,B5-ev,PBTI,-5.682199999999648,240.0,equivalent within margin (significant difference)
+E11-02,4.0,NLX,V11_W_outage,B5-60/10,PBTI-R-60/10,-11525.289700000003,240.0,better beyond margin
+E11-02,4.0,NLX,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,240.0,identical
+E11-02,4.0,NLX,V11_W_outage,B5-FC-60/10,B5-60/10,551.0423000000003,240.0,worse beyond margin
+E11-02,4.0,NLX,V11_W_outage,B5-W60-60/10,B5-60/10,1067.603200000001,240.0,worse beyond margin
+E11-02,4.0,NLX,V11_W_outage,BP,PBTI,26959.184499999996,240.0,worse beyond margin
+E11-02,4.0,W,V11_W_bursty,B5-60/10,PBTI,6.57274855476261,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_bursty,B5-ev,PBTI,0.004568791312514619,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_bursty,B5-60/10,PBTI-R-60/10,6.57274855476261,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-02,4.0,W,V11_W_bursty,B5-FC-60/10,B5-60/10,-0.758159220641985,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_bursty,B5-W60-60/10,B5-60/10,-0.7218131772301584,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_bursty,BP,PBTI,-2.11051658740321,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_hetero,B5-60/10,PBTI,3.084111878065373,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_hetero,B5-ev,PBTI,0.0035009686572893273,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_hetero,B5-60/10,PBTI-R-60/10,3.084111878065373,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-02,4.0,W,V11_W_hetero,B5-FC-60/10,B5-60/10,-0.303106695510842,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_hetero,B5-W60-60/10,B5-60/10,-0.36902821980206835,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_hetero,BP,PBTI,-1.1436615321962202,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_multifork,B5-60/10,PBTI,25.76270073611111,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_multifork,B5-ev,PBTI,0.023013826388889047,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_multifork,B5-60/10,PBTI-R-60/10,25.76270073611111,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-02,4.0,W,V11_W_multifork,B5-FC-60/10,B5-60/10,-4.992383868055555,2.4,better beyond margin
+E11-02,4.0,W,V11_W_multifork,B5-W60-60/10,B5-60/10,-5.117039361111111,2.4,better beyond margin
+E11-02,4.0,W,V11_W_multifork,BP,PBTI,-6.498980506944444,2.4,better beyond margin
+E11-02,4.0,W,V11_W_onefork,B5-60/10,PBTI,4.274712451388888,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_onefork,B5-ev,PBTI,0.00028445138888889555,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_onefork,B5-60/10,PBTI-R-60/10,4.274712451388888,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-02,4.0,W,V11_W_onefork,B5-FC-60/10,B5-60/10,-3.0684462777777775,2.4,better beyond margin
+E11-02,4.0,W,V11_W_onefork,B5-W60-60/10,B5-60/10,-3.229566506944444,2.4,better beyond margin
+E11-02,4.0,W,V11_W_onefork,BP,PBTI,-0.3457698888888888,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_outage,B5-60/10,PBTI,6.222044006944448,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_outage,B5-ev,PBTI,0.009272590277777581,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_outage,B5-60/10,PBTI-R-60/10,6.222044006944448,2.4,worse beyond margin
+E11-02,4.0,W,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,2.4,identical
+E11-02,4.0,W,V11_W_outage,B5-FC-60/10,B5-60/10,-0.27430886111111336,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_outage,B5-W60-60/10,B5-60/10,-0.5921232777777803,2.4,equivalent within margin (significant difference)
+E11-02,4.0,W,V11_W_outage,BP,PBTI,-2.008881006944444,2.4,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_bursty,B5-60/10,PBTI,-0.10397860710726099,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_bursty,B5-ev,PBTI,-0.0003632188862650487,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_bursty,B5-60/10,PBTI-R-60/10,-0.10397860710726099,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_bursty,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-02,4.0,AV5,V11_W_bursty,B5-FC-60/10,B5-60/10,0.011757173090345314,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_bursty,B5-W60-60/10,B5-60/10,0.011297463338656149,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_bursty,BP,PBTI,0.0032813871749840574,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_hetero,B5-60/10,PBTI,-0.05009948275794025,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_hetero,B5-ev,PBTI,-0.00024122463777550006,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_hetero,B5-60/10,PBTI-R-60/10,-0.05009948275794025,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_hetero,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-02,4.0,AV5,V11_W_hetero,B5-FC-60/10,B5-60/10,0.0047563130598943185,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_hetero,B5-W60-60/10,B5-60/10,0.0058402164702233365,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_hetero,BP,PBTI,0.0007009471254521393,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_multifork,B5-60/10,PBTI,-0.40931944444444446,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_multifork,B5-ev,PBTI,-0.00126388888888887,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_multifork,B5-60/10,PBTI-R-60/10,-0.40931944444444446,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_multifork,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-02,4.0,AV5,V11_W_multifork,B5-FC-60/10,B5-60/10,0.07779861111111111,0.04,better beyond margin
+E11-02,4.0,AV5,V11_W_multifork,B5-W60-60/10,B5-60/10,0.0802986111111111,0.04,better beyond margin
+E11-02,4.0,AV5,V11_W_multifork,BP,PBTI,0.006319444444444444,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_onefork,B5-60/10,PBTI,-0.06640972222222227,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_onefork,B5-ev,PBTI,-0.0002777777777778212,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_onefork,B5-60/10,PBTI-R-60/10,-0.06640972222222227,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_onefork,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-02,4.0,AV5,V11_W_onefork,B5-FC-60/10,B5-60/10,0.047243055555555594,0.04,better beyond margin
+E11-02,4.0,AV5,V11_W_onefork,B5-W60-60/10,B5-60/10,0.04974305555555554,0.04,better beyond margin
+E11-02,4.0,AV5,V11_W_onefork,BP,PBTI,0.0,0.04,identical
+E11-02,4.0,AV5,V11_W_outage,B5-60/10,PBTI,-0.05289583333333334,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_outage,B5-ev,PBTI,-0.00017361111111111605,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_outage,B5-60/10,PBTI-R-60/10,-0.05289583333333334,0.04,worse beyond margin
+E11-02,4.0,AV5,V11_W_outage,B5-RA-60/10,B5-60/10,0.0,0.04,identical
+E11-02,4.0,AV5,V11_W_outage,B5-FC-60/10,B5-60/10,0.004215277777777781,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_outage,B5-W60-60/10,B5-60/10,0.009111111111111115,0.04,equivalent within margin (significant difference)
+E11-02,4.0,AV5,V11_W_outage,BP,PBTI,0.0015208333333333213,0.04,equivalent within margin (significant difference)

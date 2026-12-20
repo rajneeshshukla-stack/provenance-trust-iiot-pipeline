@@ -1,0 +1,93 @@
+{
+ "experiment_id": "E11-07",
+ "name": "complexity_r2",
+ "reviewer_ids": [
+  "R2-5-B",
+  "R2-6-B"
+ ],
+ "command": [
+  "python3",
+  "experiments/v11/complexity.py",
+  "--out",
+  "results/v11/E11-07_complexity.json"
+ ],
+ "seed": null,
+ "cwd": "/mnt/c/Users/user/work/PBTI_V11",
+ "environment": {
+  "recorded": "2026-12-17T04:18:59-0600",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "os": "Ubuntu 26.04.1 LTS",
+  "wsl_version": "3.0.5.0",
+  "windows_version": "10.0.26300",
+  "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+  "logical_cpus": 8,
+  "mem_total_mb": 7833,
+  "mem_available_mb": 7329,
+  "swap_total_mb": 2048,
+  "swap_free_mb": 2048,
+  "python": "3.14.4",
+  "sqlite": "3.46.1",
+  "tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "sqlite_tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "tempdir_used": "/home/user/pbti_v11/perf_tmp",
+  "db_mount": {
+   "path": "/home/user/pbti_v11/perf_tmp",
+   "real_path": "/home/user/pbti_v11/perf_tmp",
+   "mount_point": "/",
+   "fstype": "ext4",
+   "source": "/dev/sdd",
+   "options": "rw,relatime;rw,discard,errors=remount-ro,data=ordered"
+  },
+  "disk_free_gb": 1012.0,
+  "git": {
+   "commit": "4388c2898a1e7f242c8cfafceb36fda9db0a0fcc",
+   "dirty": false,
+   "dirty_files": [],
+   "diff_sha256": null
+  }
+ },
+ "watchdog": {
+  "need_mb": 2000,
+  "min_avail_mb": 1000,
+  "allow_ram_fs": false
+ },
+ "started": "2026-12-17T04:19:00-0600",
+ "status": "success",
+ "exit_code": 0,
+ "ended": "2026-12-17T04:25:06-0600",
+ "duration_s": 365.9,
+ "stopped_reason": null,
+ "guest_paging": {
+  "pswpin": 0,
+  "pswpout": 0,
+  "pgmajfault": 13,
+  "compact_stall": 0,
+  "allocstall": 0,
+  "psi_cpu_some_us": 152498,
+  "psi_memory_some_us": 0,
+  "psi_memory_full_us": 0,
+  "psi_io_some_us": 32545,
+  "psi_io_full_us": 32526,
+  "swapped_pages": 0,
+  "flagged": false
+ },
+ "peak_rss_tree_mb_sampled": 1172,
+ "max_rss_single_process_mb": 1172,
+ "cpu_user_s": 363.6,
+ "cpu_system_s": 2.0,
+ "min_mem_available_mb": 6150,
+ "max_swap_used_mb": 0,
+ "write_bytes_tree_mb_sampled": 0.0,
+ "disk_read_mb": 84.5,
+ "disk_written_mb": 2.3,
+ "cgroup": {
+  "memory_max": "5368709120",
+  "memory_peak": "1244487680",
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "databases_observed": {},
+ "ram_backed_databases": [],
+ "monitor_csv": "complexity_r2.monitor.csv",
+ "results": []
+}

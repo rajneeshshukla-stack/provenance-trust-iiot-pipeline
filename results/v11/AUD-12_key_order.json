@@ -1,0 +1,64 @@
+{
+ "n": 20000,
+ "differential": {
+  "standard": {
+   "traces_with_discrepancy": 0,
+   "kinds": {},
+   "first_seeds": []
+  },
+  "extended": {
+   "traces_with_discrepancy": 0,
+   "kinds": {},
+   "first_seeds": []
+  }
+ },
+ "release_trace": {
+  "frozen": {
+   "disposition": "QUARANTINE",
+   "reason": "REVOKED_BUFFERED:workload",
+   "reviews": [
+    "RELEASED"
+   ],
+   "authoritative": [
+    [
+     "d1",
+     0,
+     0,
+     1
+    ],
+    [
+     "d1",
+     0,
+     1,
+     2
+    ]
+   ]
+  },
+  "variant": {
+   "disposition": "REJECT",
+   "reason": "KEY_NOT_YET_VALID:device",
+   "reviews": [
+    "NO_CASE"
+   ],
+   "authoritative": [
+    [
+     "d1",
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  "oracle": {
+   "disposition": "REJECT",
+   "authoritative": [
+    [
+     "d1",
+     0,
+     0,
+     1
+    ]
+   ]
+  }
+ }
+}

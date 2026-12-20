@@ -1,0 +1,167 @@
+{
+ "campaign": "E11-08",
+ "seeds": {
+  "start": 3001,
+  "n": 10
+ },
+ "drain_ms": 180000,
+ "design": [
+  {
+   "scenarios": [
+    "V11_IMP"
+   ],
+   "arms": [
+    "PBTI",
+    "B5-60/10",
+    "B5-ev",
+    "PBTI-SH"
+   ],
+   "variants": [
+    {
+     "variant": "D10-q0.0-cons",
+     "cfg": {
+      "imp_dur_ms": 10000,
+      "imp_q": 0.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D10-q0.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 10000,
+      "imp_q": 0.0,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D10-q0.5-cons",
+     "cfg": {
+      "imp_dur_ms": 10000,
+      "imp_q": 0.5,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D10-q0.5-leaky",
+     "cfg": {
+      "imp_dur_ms": 10000,
+      "imp_q": 0.5,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D10-q1.0-cons",
+     "cfg": {
+      "imp_dur_ms": 10000,
+      "imp_q": 1.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D10-q1.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 10000,
+      "imp_q": 1.0,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D80-q0.0-cons",
+     "cfg": {
+      "imp_dur_ms": 80000,
+      "imp_q": 0.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D80-q0.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 80000,
+      "imp_q": 0.0,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D80-q0.5-cons",
+     "cfg": {
+      "imp_dur_ms": 80000,
+      "imp_q": 0.5,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D80-q0.5-leaky",
+     "cfg": {
+      "imp_dur_ms": 80000,
+      "imp_q": 0.5,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D80-q1.0-cons",
+     "cfg": {
+      "imp_dur_ms": 80000,
+      "imp_q": 1.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D80-q1.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 80000,
+      "imp_q": 1.0,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D150-q0.0-cons",
+     "cfg": {
+      "imp_dur_ms": 150000,
+      "imp_q": 0.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D150-q0.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 150000,
+      "imp_q": 0.0,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D150-q0.5-cons",
+     "cfg": {
+      "imp_dur_ms": 150000,
+      "imp_q": 0.5,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D150-q0.5-leaky",
+     "cfg": {
+      "imp_dur_ms": 150000,
+      "imp_q": 0.5,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D150-q1.0-cons",
+     "cfg": {
+      "imp_dur_ms": 150000,
+      "imp_q": 1.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D150-q1.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 150000,
+      "imp_q": 1.0,
+      "imp_consistent": false
+     }
+    }
+   ]
+  }
+ ]
+}

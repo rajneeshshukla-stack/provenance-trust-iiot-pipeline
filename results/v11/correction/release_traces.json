@@ -1,0 +1,366 @@
+{
+ "cases": [
+  {
+   "config": "B5-direct",
+   "change": "none",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "revoke_device_tcomp_after",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "revoke_device_tcomp_before",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:TAINTED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "revoke_device_no_tcomp",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "revoke_relay_tcomp_after",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "revoke_relay_tcomp_before",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "policy_removes_path",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "device_deactivated",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "relay_key_expires",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-direct",
+   "change": "device_key_expires",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "none",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "revoke_device_tcomp_after",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:device",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "revoke_device_tcomp_before",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:TAINTED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "revoke_device_no_tcomp",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:device",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "revoke_relay_tcomp_after",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:workload",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "revoke_relay_tcomp_before",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:workload",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "policy_removes_path",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:UNAUTHORIZED:PATH_NOT_AUTHORIZED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "device_deactivated",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:UNAUTHORIZED:DEVICE_NOT_REGISTERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "relay_key_expires",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:KEY_EXPIRED:workload",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RA",
+   "change": "device_key_expires",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:KEY_EXPIRED:device",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "none",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "revoke_device_tcomp_after",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:device",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "revoke_device_tcomp_before",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:TAINTED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "revoke_device_no_tcomp",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:device",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "revoke_relay_tcomp_after",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:workload",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "revoke_relay_tcomp_before",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REVOKED:workload",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "policy_removes_path",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:UNAUTHORIZED:PATH_NOT_AUTHORIZED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "device_deactivated",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "REFUSED:RELEASE_FAILED:UNAUTHORIZED:DEVICE_NOT_REGISTERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "relay_key_expires",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "B5-RT0",
+   "change": "device_key_expires",
+   "held_disposition": "FEED_FORK_HOLD",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "none",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "RELEASED",
+   "observed": "R",
+   "expected": "R",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "revoke_device_tcomp_after",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "revoke_device_tcomp_before",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "revoke_device_no_tcomp",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "revoke_relay_tcomp_after",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "revoke_relay_tcomp_before",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "policy_removes_path",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REJECT/UNAUTHORIZED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "device_deactivated",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:REJECT/UNAUTHORIZED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "relay_key_expires",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/KEY_EXPIRED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  },
+  {
+   "config": "PBTI-R",
+   "change": "device_key_expires",
+   "held_disposition": "STALE_TS",
+   "review_outcome": "REFUSED:RELEASE_FAILED:QUARANTINE/KEY_EXPIRED",
+   "observed": "X",
+   "expected": "X",
+   "as_expected": true
+  }
+ ],
+ "as_expected": 40,
+ "total": 40
+}

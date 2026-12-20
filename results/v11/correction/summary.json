@@ -1,0 +1,68 @@
+{
+ "stored_scan": {
+  "rows": 113614,
+  "rows_with_receipts": 27548,
+  "receipts": 161002317,
+  "early_receipts": 0
+ },
+ "sample": {
+  "groups": 37,
+  "runs": 1491,
+  "verifier_runs": 2148,
+  "admission_calls": 13228529,
+  "early_firings": 0,
+  "midrun_issuances": 1397,
+  "future_issuances": 0,
+  "source_sha256": "4fbd1ce1be6f8d0e98f02367788f3239945b8e9ccef8a0f8ee4527a31fcf64ee",
+  "fields_not_in_stored_rows": [
+   "fork_events",
+   "holds",
+   "legit_rx_conflict",
+   "legit_rx_quarantined",
+   "legit_rx_rejected",
+   "recovered_n",
+   "recovery_ms_max",
+   "recovery_ms_p50",
+   "recovery_ms_p95"
+  ]
+ },
+ "tests": {
+  "passed": 231,
+  "skipped": 1
+ },
+ "crash": {
+  "cases": 48
+ },
+ "differential": {
+  "traces": 40000,
+  "traces_with_discrepancy": 0
+ },
+ "mutation": {
+  "mutants": 33,
+  "killed_standard": 26,
+  "killed_extended": 30,
+  "survivors_standard": [
+   "retry-window-boundary",
+   "grace-boundary",
+   "not-yet-valid-off",
+   "taint-boundary",
+   "aud12-reintroduced",
+   "key-subject-unchecked",
+   "relay-subject-unchecked"
+  ],
+  "survivors_extended": [
+   "retry-window-boundary",
+   "grace-boundary",
+   "taint-boundary"
+  ]
+ },
+ "exhaustive": {
+  "traces": 2304,
+  "violations": 0,
+  "beyond_specification": 0
+ },
+ "refmodel_b5": {
+  "comparisons": 14280,
+  "rows_differing": 0
+ }
+}

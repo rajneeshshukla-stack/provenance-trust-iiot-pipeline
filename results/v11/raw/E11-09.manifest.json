@@ -1,0 +1,50 @@
+{
+ "campaign": "E11-09",
+ "started": "2026-12-16T14:27:17-0600",
+ "command": "experiments/v11/run_v11.py experiments/v11/configs/E11-09.json --out results/v11/raw/E11-09.jsonl --workers 7 --fastcanon",
+ "config_file": "experiments/v11/configs/E11-09.json",
+ "config_sha256": "3940cfc54b7a7df0e744b86ab14a32f951cde7596a02858b3b37c0b824b47c05",
+ "config": {
+  "campaign": "E11-09",
+  "seeds": {
+   "start": 3001,
+   "n": 5
+  },
+  "drain_ms": 180000,
+  "design": [
+   {
+    "scenarios": [
+     "S05_stolen_key",
+     "S08_seq_reuse_bug",
+     "S12_beyond_horizon",
+     "S99_mixed",
+     "S01_normal",
+     "S02_payload_tamper",
+     "S03_metadata_tamper",
+     "S04_unauthorized",
+     "S06_replay",
+     "S07_duplicates",
+     "S09_reorder",
+     "S10_delay_clock",
+     "S11_disconnect_recover",
+     "S13_rotation",
+     "S14_revocation",
+     "S15_edge_compromise"
+    ],
+    "arms": [
+     "PBTI",
+     "PBTI-H"
+    ]
+   }
+  ]
+ },
+ "n_specs": 160,
+ "source_sha256": "247092334c105046552c1d049509718850d997b3964be90c3638f755e79f7958",
+ "git_commit": "c3ce804e9ab546f0eddc6e58c92e85ecf6442695",
+ "git_dirty_src": true,
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "cryptography": "50.0.1",
+ "fastcanon": true,
+ "workers": 7
+}

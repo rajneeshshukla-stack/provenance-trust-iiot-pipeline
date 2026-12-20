@@ -1,0 +1,24 @@
+{
+ "campaign": "E11-10",
+ "seeds": {
+  "start": 3001,
+  "n": 10
+ },
+ "drain_ms": 180000,
+ "design": [
+  {
+   "scenarios": [
+    "S05_stolen_key",
+    "S06_replay",
+    "S11_disconnect_recover",
+    "S99_mixed"
+   ],
+   "arms": [
+    "PBTI",
+    "MV-part4",
+    "MV-rr4",
+    "MV-rand4"
+   ]
+  }
+ ]
+}

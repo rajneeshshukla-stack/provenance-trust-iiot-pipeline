@@ -1,0 +1,23 @@
+{
+ "campaign": "pilot-onefork",
+ "seeds": {
+  "start": 1,
+  "n": 1
+ },
+ "drain_ms": 180000,
+ "design": [
+  {
+   "scenarios": [
+    "V11_W_onefork"
+   ],
+   "arms": [
+    "PBTI",
+    "PBTI-R-60/10",
+    "B5-60/10",
+    "B5-FC-60/10",
+    "B5-W60-60/10",
+    "B5-RA-60/10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "from": "g2",
+  "to": "g1",
+  "handover_at_ms": 10000,
+  "namespace_fix": false,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g2",
+  "to": "g1",
+  "handover_at_ms": 3700000,
+  "namespace_fix": false,
+  "new_gateway_dispositions": [
+   "STALE_EPOCH",
+   "STALE_EPOCH",
+   "STALE_EPOCH"
+  ]
+ },
+ {
+  "from": "g1",
+  "to": "g2",
+  "handover_at_ms": 10000,
+  "namespace_fix": false,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g1",
+  "to": "g2",
+  "handover_at_ms": 3700000,
+  "namespace_fix": false,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g2",
+  "to": "g1",
+  "handover_at_ms": 10000,
+  "namespace_fix": true,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g2",
+  "to": "g1",
+  "handover_at_ms": 3700000,
+  "namespace_fix": true,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g1",
+  "to": "g2",
+  "handover_at_ms": 10000,
+  "namespace_fix": true,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g1",
+  "to": "g2",
+  "handover_at_ms": 3700000,
+  "namespace_fix": true,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ]
+ },
+ {
+  "from": "g2",
+  "to": "g1",
+  "handover_at_ms": 10000,
+  "namespace_fix": false,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ],
+  "old_epoch_after_reboot": "STALE_EPOCH"
+ },
+ {
+  "from": "g2",
+  "to": "g1",
+  "handover_at_ms": 10000,
+  "namespace_fix": true,
+  "new_gateway_dispositions": [
+   "COMMITTED",
+   "COMMITTED",
+   "COMMITTED"
+  ],
+  "old_epoch_after_reboot": "STALE_EPOCH"
+ }
+]

@@ -1,0 +1,72 @@
+{
+ "experiment_id": "E11-11s",
+ "name": "spread_PBTI_1000_seed4",
+ "reviewer_ids": [
+  "R2-18-A"
+ ],
+ "command": [
+  "python3",
+  "experiments/v11/perf_durable.py",
+  "sustained",
+  "--system",
+  "PBTI",
+  "--rate",
+  "1000",
+  "--seconds",
+  "480",
+  "--seed",
+  "4",
+  "--out",
+  "results/v11/perf_disk/spread_PBTI_1000_seed4.jsonl"
+ ],
+ "seed": null,
+ "cwd": "/mnt/c/Users/user/work/PBTI_V11",
+ "environment": {
+  "recorded": "2026-12-17T08:27:38-0600",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "os": "Ubuntu 26.04.1 LTS",
+  "wsl_version": "3.0.5.0",
+  "windows_version": "10.0.26300.10251",
+  "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+  "logical_cpus": 8,
+  "mem_total_mb": 7833,
+  "mem_available_mb": 7314,
+  "swap_total_mb": 2048,
+  "swap_free_mb": 2048,
+  "python": "3.14.4",
+  "sqlite": "3.46.1",
+  "tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "sqlite_tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "tempdir_used": "/home/user/pbti_v11/perf_tmp",
+  "db_mount": {
+   "path": "/home/user/pbti_v11/perf_tmp",
+   "real_path": "/home/user/pbti_v11/perf_tmp",
+   "mount_point": "/",
+   "fstype": "ext4",
+   "source": "/dev/sdd",
+   "options": "rw,relatime;rw,discard,errors=remount-ro,data=ordered"
+  },
+  "disk_free_gb": 1011.0,
+  "git": {
+   "commit": "8a10e192111ba83e20b042887a4b644a6f2a3931",
+   "dirty": true,
+   "dirty_files": [
+    "analysis/v11/make_main_tables.py",
+    "analysis/v11/make_perf_tables.py",
+    "experiments/v11/reproduce_principal.sh",
+    "analysis/v11/make_sustained_figure.py",
+    "experiments/v11/key_validity_reach.py",
+    "experiments/v11/principal_numbers.py"
+   ],
+   "diff_sha256": "6284a4ad17e39781afc4f3bc8b21b754193e682ed5a1df77e043d402ba4cb52d"
+  }
+ },
+ "watchdog": {
+  "need_mb": 3500,
+  "min_avail_mb": 1000,
+  "allow_ram_fs": false
+ },
+ "started": "2026-12-17T08:27:38-0600",
+ "status": "running"
+}

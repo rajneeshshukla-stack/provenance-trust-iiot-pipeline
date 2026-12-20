@@ -1,0 +1,364 @@
+{
+ "cases": [
+  {
+   "system": "PBTI",
+   "case": "seq_jump_far",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "seq_jump_far_with_prev",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "seq_jump_near",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "epoch_plus_1",
+   "observed": [
+    true,
+    true,
+    3
+   ],
+   "expected": [
+    true,
+    true,
+    3
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "STALE_EPOCH"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "epoch_plus_5",
+   "observed": [
+    true,
+    true,
+    3
+   ],
+   "expected": [
+    true,
+    true,
+    3
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "STALE_EPOCH"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "gapfill_no_prev",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "gapfill_with_prev",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI",
+   "case": "benign_reboot",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {}
+  },
+  {
+   "system": "PBTI",
+   "case": "benign_loss",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {}
+  },
+  {
+   "system": "PBTI",
+   "case": "benign_double_reboot_one_lost",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {}
+  },
+  {
+   "system": "PBTI-H",
+   "case": "seq_jump_far",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "MISSING_PREV",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "seq_jump_far_with_prev",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "SEQ_JUMP",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "seq_jump_near",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "epoch_plus_1",
+   "observed": [
+    true,
+    true,
+    3
+   ],
+   "expected": [
+    true,
+    true,
+    3
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED",
+    "g0.3": "STALE_EPOCH"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "epoch_plus_5",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "EPOCH_JUMP",
+    "g0.3": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "gapfill_no_prev",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "MISSING_PREV"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "gapfill_with_prev",
+   "observed": [
+    true,
+    true,
+    0
+   ],
+   "expected": [
+    true,
+    true,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {
+    "F": "COMMITTED"
+   }
+  },
+  {
+   "system": "PBTI-H",
+   "case": "benign_reboot",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {}
+  },
+  {
+   "system": "PBTI-H",
+   "case": "benign_loss",
+   "observed": [
+    false,
+    false,
+    0
+   ],
+   "expected": [
+    false,
+    false,
+    0
+   ],
+   "as_expected": true,
+   "dispositions": {}
+  },
+  {
+   "system": "PBTI-H",
+   "case": "benign_double_reboot_one_lost",
+   "observed": [
+    false,
+    false,
+    3
+   ],
+   "expected": [
+    false,
+    false,
+    3
+   ],
+   "as_expected": true,
+   "dispositions": {}
+  }
+ ],
+ "as_expected": 20,
+ "total": 20
+}

@@ -1,0 +1,19 @@
+{
+ "checked": 91,
+ "raw_disagreements": [
+  {
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "B5s",
+   "ref": "B5-60/10",
+   "wilcoxon_p": 0.03389485352468927,
+   "p_holm": 1.0,
+   "signflip_p": 0.06372,
+   "class": "equivalent within margin"
+  }
+ ],
+ "holm_significant_not_confirmed": [],
+ "n_raw_disagreements": 1,
+ "n_holm_not_confirmed": 0
+}

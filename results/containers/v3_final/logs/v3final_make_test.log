@@ -1,0 +1,11 @@
+# image: pbti:v3-final
+# check: make_test (timeout 900s, --cpus=1.0)
+# cmd: docker run --rm --cpus=1.0  pbti:v3-final make test
+# start: 2026-11-04T12:34:17Z
+python3 -m pytest -q --junitxml=results/summary/pytest_v3.xml
+........................................................................ [ 63%]
+...................s......................                               [100%]
+113 passed, 1 skipped in 190.20s (0:03:10)
+# exit_code: 0
+# end: 2026-11-04T12:37:29Z
+# wall_s: 192.300920966

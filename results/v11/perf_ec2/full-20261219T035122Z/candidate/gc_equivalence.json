@@ -1,0 +1,173 @@
+{
+ "env": {
+  "recorded": "2026-12-19T09:58:46+0000",
+  "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+  "kernel": "7.0.0-1021-aws",
+  "os": "Ubuntu 26.04.1 LTS",
+  "wsl_version": null,
+  "windows_version": null,
+  "cpu": "Intel(R) Xeon(R) Platinum 8488C",
+  "logical_cpus": 8,
+  "mem_total_mb": 31551,
+  "mem_available_mb": 30577,
+  "swap_total_mb": 0,
+  "swap_free_mb": 0,
+  "python": "3.14.4",
+  "sqlite": "3.46.1",
+  "tmpdir_env": "/data/tmp/full-20261219T035122Z/ws",
+  "sqlite_tmpdir_env": "/data/tmp/full-20261219T035122Z/ws",
+  "tempdir_used": "/data/tmp/full-20261219T035122Z/ws",
+  "db_mount": {
+   "path": "/data/tmp/full-20261219T035122Z/ws/pbti-gceq-jnsegn_n",
+   "real_path": "/data/tmp/full-20261219T035122Z/ws/pbti-gceq-jnsegn_n",
+   "mount_point": "/data",
+   "fstype": "ext4",
+   "source": "/dev/nvme1n1",
+   "options": "rw,relatime;rw"
+  },
+  "disk_free_gb": 48.6,
+  "git": {
+   "commit": "",
+   "dirty": false,
+   "dirty_files": [],
+   "diff_sha256": null
+  }
+ },
+ "n": 20000,
+ "seed": 2,
+ "systems": {
+  "PBTI": {
+   "arms": {
+    "on": {
+     "dispositions": {
+      "ACCEPT/COMMITTED": 20000
+     },
+     "tables": {
+      "blobs": {
+       "rows": 20000,
+       "sha256": "369daa6f057ef5e8c3f7fc7efad4bd11d5802afa19d6b6f2aca62449e82b9224"
+      },
+      "alog": {
+       "rows": 20010,
+       "sha256": "b108de8f7c600afb867a8831354822cba6a5a3d030575f31a0d1f76e64ef59cd"
+      },
+      "kv": {
+       "rows": 40000,
+       "sha256": "69dca1d3dabe83a221db2a56bfe0025f06b3893fd9c0de254198db74038b28ad"
+      }
+     },
+     "unreachable_after_run": null
+    },
+    "on again": {
+     "dispositions": {
+      "ACCEPT/COMMITTED": 20000
+     },
+     "tables": {
+      "blobs": {
+       "rows": 20000,
+       "sha256": "369daa6f057ef5e8c3f7fc7efad4bd11d5802afa19d6b6f2aca62449e82b9224"
+      },
+      "alog": {
+       "rows": 20010,
+       "sha256": "b108de8f7c600afb867a8831354822cba6a5a3d030575f31a0d1f76e64ef59cd"
+      },
+      "kv": {
+       "rows": 40000,
+       "sha256": "69dca1d3dabe83a221db2a56bfe0025f06b3893fd9c0de254198db74038b28ad"
+      }
+     },
+     "unreachable_after_run": null
+    },
+    "off": {
+     "dispositions": {
+      "ACCEPT/COMMITTED": 20000
+     },
+     "tables": {
+      "blobs": {
+       "rows": 20000,
+       "sha256": "369daa6f057ef5e8c3f7fc7efad4bd11d5802afa19d6b6f2aca62449e82b9224"
+      },
+      "alog": {
+       "rows": 20010,
+       "sha256": "b108de8f7c600afb867a8831354822cba6a5a3d030575f31a0d1f76e64ef59cd"
+      },
+      "kv": {
+       "rows": 40000,
+       "sha256": "69dca1d3dabe83a221db2a56bfe0025f06b3893fd9c0de254198db74038b28ad"
+      }
+     },
+     "unreachable_after_run": 6
+    }
+   },
+   "deterministic": true,
+   "off_equals_on": true
+  },
+  "B2": {
+   "arms": {
+    "on": {
+     "dispositions": {
+      "ACCEPT/INSERT": 20000
+     },
+     "tables": {
+      "blobs": {
+       "rows": 20000,
+       "sha256": "2443eb5434d47f13b07f7eb842d8213d1263eedb5c23f1954092fcb706b4689f"
+      },
+      "alog": {
+       "rows": 20000,
+       "sha256": "5d1606a1b71dc09b5650b19d5ce134aebd117736299c09e16ac3fe15f2d1e729"
+      },
+      "kv": {
+       "rows": 20000,
+       "sha256": "7d5446e9b60756d09af996a8ecfd9955928778531a53d97ccdeb521f3eb9b25d"
+      }
+     },
+     "unreachable_after_run": null
+    },
+    "on again": {
+     "dispositions": {
+      "ACCEPT/INSERT": 20000
+     },
+     "tables": {
+      "blobs": {
+       "rows": 20000,
+       "sha256": "2443eb5434d47f13b07f7eb842d8213d1263eedb5c23f1954092fcb706b4689f"
+      },
+      "alog": {
+       "rows": 20000,
+       "sha256": "5d1606a1b71dc09b5650b19d5ce134aebd117736299c09e16ac3fe15f2d1e729"
+      },
+      "kv": {
+       "rows": 20000,
+       "sha256": "7d5446e9b60756d09af996a8ecfd9955928778531a53d97ccdeb521f3eb9b25d"
+      }
+     },
+     "unreachable_after_run": null
+    },
+    "off": {
+     "dispositions": {
+      "ACCEPT/INSERT": 20000
+     },
+     "tables": {
+      "blobs": {
+       "rows": 20000,
+       "sha256": "2443eb5434d47f13b07f7eb842d8213d1263eedb5c23f1954092fcb706b4689f"
+      },
+      "alog": {
+       "rows": 20000,
+       "sha256": "5d1606a1b71dc09b5650b19d5ce134aebd117736299c09e16ac3fe15f2d1e729"
+      },
+      "kv": {
+       "rows": 20000,
+       "sha256": "7d5446e9b60756d09af996a8ecfd9955928778531a53d97ccdeb521f3eb9b25d"
+      }
+     },
+     "unreachable_after_run": 6
+    }
+   },
+   "deterministic": true,
+   "off_equals_on": true
+  }
+ },
+ "pass": true
+}

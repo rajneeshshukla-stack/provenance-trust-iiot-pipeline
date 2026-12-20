@@ -1,0 +1,9 @@
+{
+ "traces": 20000,
+ "generator": "extended",
+ "traces_violating_property": 0,
+ "violating_roles": [],
+ "example": {},
+ "traces_with_authority_the_oracle_does_not_grant": 0,
+ "extra_authority_seeds": []
+}

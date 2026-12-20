@@ -1,0 +1,183 @@
+{
+ "campaign": "E11-08",
+ "started": "2026-12-17T04:11:01-0600",
+ "command": "experiments/v11/run_v11.py experiments/v11/configs/E11-08.json --out results/v11/reval_disk/campaigns/E11-08.jsonl --workers 6 --seeds-n 1 --fastcanon",
+ "config_file": "experiments/v11/configs/E11-08.json",
+ "config_sha256": "5b2f26844ea94fe751fe13804e311b6d212a7405e87895339d64daa00d2bf1e1",
+ "config": {
+  "campaign": "E11-08",
+  "seeds": {
+   "start": 3001,
+   "n": 10
+  },
+  "drain_ms": 180000,
+  "design": [
+   {
+    "scenarios": [
+     "V11_IMP"
+    ],
+    "arms": [
+     "PBTI",
+     "B5-60/10",
+     "B5-ev",
+     "PBTI-SH"
+    ],
+    "variants": [
+     {
+      "variant": "D10-q0.0-cons",
+      "cfg": {
+       "imp_dur_ms": 10000,
+       "imp_q": 0.0,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D10-q0.0-leaky",
+      "cfg": {
+       "imp_dur_ms": 10000,
+       "imp_q": 0.0,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D10-q0.5-cons",
+      "cfg": {
+       "imp_dur_ms": 10000,
+       "imp_q": 0.5,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D10-q0.5-leaky",
+      "cfg": {
+       "imp_dur_ms": 10000,
+       "imp_q": 0.5,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D10-q1.0-cons",
+      "cfg": {
+       "imp_dur_ms": 10000,
+       "imp_q": 1.0,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D10-q1.0-leaky",
+      "cfg": {
+       "imp_dur_ms": 10000,
+       "imp_q": 1.0,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D80-q0.0-cons",
+      "cfg": {
+       "imp_dur_ms": 80000,
+       "imp_q": 0.0,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D80-q0.0-leaky",
+      "cfg": {
+       "imp_dur_ms": 80000,
+       "imp_q": 0.0,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D80-q0.5-cons",
+      "cfg": {
+       "imp_dur_ms": 80000,
+       "imp_q": 0.5,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D80-q0.5-leaky",
+      "cfg": {
+       "imp_dur_ms": 80000,
+       "imp_q": 0.5,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D80-q1.0-cons",
+      "cfg": {
+       "imp_dur_ms": 80000,
+       "imp_q": 1.0,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D80-q1.0-leaky",
+      "cfg": {
+       "imp_dur_ms": 80000,
+       "imp_q": 1.0,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D150-q0.0-cons",
+      "cfg": {
+       "imp_dur_ms": 150000,
+       "imp_q": 0.0,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D150-q0.0-leaky",
+      "cfg": {
+       "imp_dur_ms": 150000,
+       "imp_q": 0.0,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D150-q0.5-cons",
+      "cfg": {
+       "imp_dur_ms": 150000,
+       "imp_q": 0.5,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D150-q0.5-leaky",
+      "cfg": {
+       "imp_dur_ms": 150000,
+       "imp_q": 0.5,
+       "imp_consistent": false
+      }
+     },
+     {
+      "variant": "D150-q1.0-cons",
+      "cfg": {
+       "imp_dur_ms": 150000,
+       "imp_q": 1.0,
+       "imp_consistent": true
+      }
+     },
+     {
+      "variant": "D150-q1.0-leaky",
+      "cfg": {
+       "imp_dur_ms": 150000,
+       "imp_q": 1.0,
+       "imp_consistent": false
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_specs": 72,
+ "source_sha256": "247092334c105046552c1d049509718850d997b3964be90c3638f755e79f7958",
+ "git_commit": "23a2e88a7cdad30468513cb1e1a4f795e733d952",
+ "git_dirty_src": false,
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "cryptography": "50.0.1",
+ "fastcanon": true,
+ "workers": 6
+}

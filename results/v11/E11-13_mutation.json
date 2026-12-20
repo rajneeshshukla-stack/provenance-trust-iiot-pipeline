@@ -1,0 +1,234 @@
+{
+ "traces": 3000,
+ "seed0": 1,
+ "extended": false,
+ "mutants": 32,
+ "killed": 26,
+ "results": [
+  {
+   "id": "retry-window-boundary",
+   "defect": "retry window '<=' -> '<'",
+   "traces_detecting": 0,
+   "first_seed": null,
+   "first_evidence": null
+  },
+  {
+   "id": "grace-boundary",
+   "defect": "rotation grace '<=' -> '<'",
+   "traces_detecting": 0,
+   "first_seed": null,
+   "first_evidence": null
+  },
+  {
+   "id": "not-yet-valid-off",
+   "defect": "key validity start not checked",
+   "traces_detecting": 0,
+   "first_seed": null,
+   "first_evidence": null
+  },
+  {
+   "id": "future-boundary",
+   "defect": "future-timestamp bound '>' -> '>='",
+   "traces_detecting": 4,
+   "first_seed": 3,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "horizon-boundary",
+   "defect": "admission horizon '>' -> '>='",
+   "traces_detecting": 20,
+   "first_seed": 91,
+   "first_evidence": "dispositions,reviews"
+  },
+  {
+   "id": "seq-jump-boundary",
+   "defect": "sequence-jump bound '>' -> '>='",
+   "traces_detecting": 134,
+   "first_seed": 9,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "epoch-drain-boundary",
+   "defect": "epoch drain '>' -> '>='",
+   "traces_detecting": 1,
+   "first_seed": 138,
+   "first_evidence": "authoritative,reviews"
+  },
+  {
+   "id": "taint-boundary",
+   "defect": "taint commit time '>=' -> '>'",
+   "traces_detecting": 0,
+   "first_seed": null,
+   "first_evidence": null
+  },
+  {
+   "id": "no-taint",
+   "defect": "retroactive taint never applied",
+   "traces_detecting": 397,
+   "first_seed": 2,
+   "first_evidence": "authoritative"
+  },
+  {
+   "id": "precompromise-boundary",
+   "defect": "release condition ts '<' -> '<='",
+   "traces_detecting": 1,
+   "first_seed": 847,
+   "first_evidence": "authoritative,reviews"
+  },
+  {
+   "id": "release-waives-all",
+   "defect": "a release waives every quarantine reason",
+   "traces_detecting": 93,
+   "first_seed": 18,
+   "first_evidence": "authoritative,reviews"
+  },
+  {
+   "id": "relay-revocation-ignored",
+   "defect": "relay-key revocation not checked",
+   "traces_detecting": 693,
+   "first_seed": 2,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "relay-expiry-ignored",
+   "defect": "relay-key validity not checked",
+   "traces_detecting": 147,
+   "first_seed": 55,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "revoked-buffered-policy",
+   "defect": "policy 'reject' for buffered revoked data ignored",
+   "traces_detecting": 479,
+   "first_seed": 2,
+   "first_evidence": "dispositions,reviews"
+  },
+  {
+   "id": "gap-never-closes",
+   "defect": "gaps are never closed",
+   "traces_detecting": 184,
+   "first_seed": 6,
+   "first_evidence": "dispositions"
+  },
+  {
+   "id": "stale-slot-off",
+   "defect": "arrivals in a closed gap accepted",
+   "traces_detecting": 184,
+   "first_seed": 6,
+   "first_evidence": "dispositions"
+  },
+  {
+   "id": "taint-ignored-authority",
+   "defect": "tainted data stay authoritative",
+   "traces_detecting": 397,
+   "first_seed": 2,
+   "first_evidence": "authoritative"
+  },
+  {
+   "id": "max-epoch-not-updated",
+   "defect": "highest epoch never advances",
+   "traces_detecting": 51,
+   "first_seed": 19,
+   "first_evidence": "dispositions,reviews"
+  },
+  {
+   "id": "policy-not-enforced",
+   "defect": "policy decision ignored",
+   "traces_detecting": 1268,
+   "first_seed": 1,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "key-subject-unchecked",
+   "defect": "device key may sign for another device",
+   "traces_detecting": 0,
+   "first_seed": null,
+   "first_evidence": null
+  },
+  {
+   "id": "relay-subject-unchecked",
+   "defect": "relay key need not belong to the relaying workload",
+   "traces_detecting": 0,
+   "first_seed": null,
+   "first_evidence": null
+  },
+  {
+   "id": "observation-signature-off",
+   "defect": "origin signature not verified",
+   "traces_detecting": 608,
+   "first_seed": 13,
+   "first_evidence": "dispositions"
+  },
+  {
+   "id": "relay-binding-off",
+   "defect": "relay statement not bound to the observation",
+   "traces_detecting": 666,
+   "first_seed": 1,
+   "first_evidence": "dispositions"
+  },
+  {
+   "id": "ablation-no_relay_sig",
+   "defect": "verifier ablation switch no_relay_sig",
+   "traces_detecting": 1673,
+   "first_seed": 1,
+   "first_evidence": "dispositions"
+  },
+  {
+   "id": "ablation-no_obs_sig",
+   "defect": "verifier ablation switch no_obs_sig",
+   "traces_detecting": 608,
+   "first_seed": 13,
+   "first_evidence": "dispositions"
+  },
+  {
+   "id": "ablation-no_revocation",
+   "defect": "verifier ablation switch no_revocation",
+   "traces_detecting": 1760,
+   "first_seed": 2,
+   "first_evidence": "authoritative,dispositions,reviews"
+  },
+  {
+   "id": "ablation-no_quarantine",
+   "defect": "verifier ablation switch no_quarantine",
+   "traces_detecting": 2738,
+   "first_seed": 1,
+   "first_evidence": "dispositions,reviews"
+  },
+  {
+   "id": "ablation-no_staleness",
+   "defect": "verifier ablation switch no_staleness",
+   "traces_detecting": 2545,
+   "first_seed": 1,
+   "first_evidence": "dispositions,reviews"
+  },
+  {
+   "id": "ablation-no_prev_link",
+   "defect": "verifier ablation switch no_prev_link",
+   "traces_detecting": 532,
+   "first_seed": 1,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "ablation-no_conflict",
+   "defect": "verifier ablation switch no_conflict",
+   "traces_detecting": 1503,
+   "first_seed": 1,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "ablation-edge_event_id",
+   "defect": "verifier ablation switch edge_event_id",
+   "traces_detecting": 2984,
+   "first_seed": 1,
+   "first_evidence": "authoritative,dispositions"
+  },
+  {
+   "id": "ablation-static_policy",
+   "defect": "verifier ablation switch static_policy",
+   "traces_detecting": 606,
+   "first_seed": 1,
+   "first_evidence": "authoritative,dispositions"
+  }
+ ],
+ "score": 0.8125
+}

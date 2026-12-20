@@ -1,0 +1,52 @@
+{
+ "campaign": "mqtt_e2e",
+ "started": "2026-12-17T03:33:39-0600",
+ "args": {
+  "role": "orchestrator",
+  "rates": [
+   1000
+  ],
+  "reps": 20,
+  "warm": 2.0,
+  "measure": 10.0,
+  "drain": 3.0,
+  "batch": 200,
+  "out": "results/v11/perf_disk/mqtt_blobs.jsonl",
+  "pki": null,
+  "tmp": null,
+  "system": null,
+  "ready": null,
+  "stop": null,
+  "window": null,
+  "result": null,
+  "pubresult": null,
+  "rate": 0,
+  "rep": 0,
+  "seed": 1,
+  "systems": [
+   "PBTI"
+  ],
+  "payload": "synthetic",
+  "skab_dir": null,
+  "speeds": [
+   1,
+   5,
+   10
+  ],
+  "speed": 1.0
+ },
+ "source_sha256": "247092334c105046552c1d049509718850d997b3964be90c3638f755e79f7958",
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+ "logical_cpus": 8,
+ "ram_gb": 7.65,
+ "versions": {
+  "cryptography": "50.0.1",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5"
+ },
+ "mosquitto": "mosquitto version 2.0.22",
+ "paho": "2.1.0"
+}

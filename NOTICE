@@ -1,0 +1,26 @@
+PBTI-IIoT research package (provenance-trust-iiot-pipeline)
+Copyright 2026 Rajneesh Shukla and Punit Gupta
+
+Code is licensed under the Apache License, Version 2.0 (LICENSE); data, results and documentation under CC BY 4.0,
+with the exceptions listed in LICENSE-DATA.
+
+Third-party notices
+
+Skoltech Anomaly Benchmark (SKAB) v0.9
+  I. D. Katser and V. O. Kozitsin, Skoltech Anomaly Benchmark (SKAB), Kaggle, 2020, DOI 10.34740/KAGGLE/DSV/1693952,
+  https://github.com/waico/SKAB (commit b2c0d46c2971dcbfe71e26087b6d231998bb91c2), GNU GPL v3.0.
+  The dataset is NOT redistributed here; the replay experiments read it from a separate local clone (README). The files
+  results/raw/v3_replay_skab*, results/raw/v3_mqtt_e2e_skab*, results/v9/raw/v3_replay_skab_B5c*,
+  results/summary/v3_e2e_skab_summary.csv and 02_Supplementary_Materials/Data_S1/v3_e2e_skab_summary.csv contain
+  aggregate outcomes of those experiments (counts, latencies, sizes), not SKAB records.
+
+Python packages
+  Installed from PyPI under their own licences (versions pinned in deploy/requirements.lock.txt); none is bundled.
+
+Container images
+  The container definitions in deploy/ build on public base images under their own licences; no image is included.
+  results/containers/ holds build and check logs only.
+
+Literature notes
+  research/ and docs/ cite and briefly quote published works for verification and attribution; those works remain
+  under their owners' rights.

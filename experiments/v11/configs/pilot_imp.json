@@ -1,0 +1,53 @@
+{
+ "campaign": "pilot-imp",
+ "seeds": {
+  "start": 1,
+  "n": 1
+ },
+ "drain_ms": 180000,
+ "design": [
+  {
+   "scenarios": [
+    "V11_IMP"
+   ],
+   "arms": [
+    "PBTI",
+    "B5-60/10"
+   ],
+   "variants": [
+    {
+     "variant": "D30-q0.0-cons",
+     "cfg": {
+      "imp_dur_ms": 30000,
+      "imp_q": 0.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D30-q0.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 30000,
+      "imp_q": 0.0,
+      "imp_consistent": false
+     }
+    },
+    {
+     "variant": "D30-q1.0-cons",
+     "cfg": {
+      "imp_dur_ms": 30000,
+      "imp_q": 1.0,
+      "imp_consistent": true
+     }
+    },
+    {
+     "variant": "D30-q1.0-leaky",
+     "cfg": {
+      "imp_dur_ms": 30000,
+      "imp_q": 1.0,
+      "imp_consistent": false
+     }
+    }
+   ]
+  }
+ ]
+}

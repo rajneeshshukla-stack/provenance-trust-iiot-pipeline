@@ -1,0 +1,118 @@
+{
+ "experiment_id": "E11-11s",
+ "name": "spread_B2_1000_seed5",
+ "reviewer_ids": [
+  "R2-18-A"
+ ],
+ "command": [
+  "python3",
+  "experiments/v11/perf_durable.py",
+  "sustained",
+  "--system",
+  "B2",
+  "--rate",
+  "1000",
+  "--seconds",
+  "480",
+  "--seed",
+  "5",
+  "--out",
+  "results/v11/perf_disk/spread_B2_1000_seed5.jsonl"
+ ],
+ "seed": null,
+ "cwd": "/mnt/c/Users/user/work/PBTI_V11",
+ "environment": {
+  "recorded": "2026-12-17T09:54:43-0600",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "os": "Ubuntu 26.04.1 LTS",
+  "wsl_version": "3.0.5.0",
+  "windows_version": "10.0.26300.10251",
+  "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+  "logical_cpus": 8,
+  "mem_total_mb": 7833,
+  "mem_available_mb": 7323,
+  "swap_total_mb": 2048,
+  "swap_free_mb": 2048,
+  "python": "3.14.4",
+  "sqlite": "3.46.1",
+  "tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "sqlite_tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "tempdir_used": "/home/user/pbti_v11/perf_tmp",
+  "db_mount": {
+   "path": "/home/user/pbti_v11/perf_tmp",
+   "real_path": "/home/user/pbti_v11/perf_tmp",
+   "mount_point": "/",
+   "fstype": "ext4",
+   "source": "/dev/sdd",
+   "options": "rw,relatime;rw,discard,errors=remount-ro,data=ordered"
+  },
+  "disk_free_gb": 1008.6,
+  "git": {
+   "commit": "ce2d3f02d71234b2bdb09e97cd268047c6feb587",
+   "dirty": true,
+   "dirty_files": [
+    "analysis/v11/make_aud12_summary.py",
+    "experiments/v11/aud12_minimal.py",
+    "experiments/v11/aud12_property.py",
+    "experiments/v11/human_admission_worksheet.py"
+   ],
+   "diff_sha256": null
+  }
+ },
+ "watchdog": {
+  "need_mb": 3500,
+  "min_avail_mb": 1000,
+  "allow_ram_fs": false
+ },
+ "started": "2026-12-17T09:54:43-0600",
+ "status": "success",
+ "exit_code": 0,
+ "ended": "2026-12-17T10:02:46-0600",
+ "duration_s": 482.4,
+ "stopped_reason": null,
+ "guest_paging": {
+  "pswpin": 0,
+  "pswpout": 0,
+  "pgmajfault": 12,
+  "compact_stall": 0,
+  "allocstall": 0,
+  "psi_cpu_some_us": 2192127,
+  "psi_memory_some_us": 0,
+  "psi_memory_full_us": 0,
+  "psi_io_some_us": 15362213,
+  "psi_io_full_us": 15325609,
+  "swapped_pages": 0,
+  "flagged": false
+ },
+ "peak_rss_tree_mb_sampled": 1578,
+ "max_rss_single_process_mb": 1549,
+ "cpu_user_s": 242.3,
+ "cpu_system_s": 25.5,
+ "min_mem_available_mb": 5740,
+ "max_swap_used_mb": 0,
+ "write_bytes_tree_mb_sampled": 10609.2,
+ "disk_read_mb": 0.0,
+ "disk_written_mb": 10661.3,
+ "cgroup": {
+  "memory_max": "5368709120",
+  "memory_peak": "1973669888",
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "databases_observed": {
+  "/home/user/pbti_v11/perf_tmp/pbti-perf-1jy0nfim/s-B2-1000.0.db-wal": "ext4",
+  "/home/user/pbti_v11/perf_tmp/pbti-perf-1jy0nfim/s-B2-1000.0.db": "ext4",
+  "/home/user/pbti_v11/perf_tmp/pbti-perf-1jy0nfim/s-B2-1000.0.db-shm": "ext4"
+ },
+ "ram_backed_databases": [],
+ "monitor_csv": "spread_B2_1000_seed5.monitor.csv",
+ "results": [
+  {
+   "path": "results/v11/perf_disk/spread_B2_1000_seed5.jsonl",
+   "exists": true,
+   "bytes": 100849,
+   "lines": 2,
+   "sha256": "0c8ac4958e4ff7e76037a35c7c377d0e6fac83ee16cf329b8239881842211998"
+  }
+ ]
+}

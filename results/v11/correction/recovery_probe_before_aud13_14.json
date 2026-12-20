@@ -1,0 +1,143 @@
+{
+ "note": "limits of the reference implementation found by the audit of version 1.1; see module docstring",
+ "reviewed_release": {
+  "receipt": [
+   "QUARANTINE",
+   "REVOKED_BUFFERED:workload"
+  ],
+  "review": "RELEASED",
+  "live": {
+   "records": [
+    [
+     "RECEIPT",
+     "QUARANTINE",
+     "REVOKED_BUFFERED"
+    ],
+    [
+     "RECEIPT",
+     "ACCEPT",
+     "COMMITTED"
+    ],
+    [
+     "REVIEW",
+     "REVIEW",
+     "RELEASED"
+    ]
+   ],
+   "authoritative": 1,
+   "last_root": "H3EqOIYOm7EI"
+  },
+  "recovered": {
+   "records": [
+    [
+     "RECEIPT",
+     "QUARANTINE",
+     "REVOKED_BUFFERED"
+    ],
+    [
+     "RECEIPT",
+     "QUARANTINE",
+     "REVOKED_BUFFERED"
+    ],
+    [
+     "RECEIPT",
+     "ACCEPT",
+     "COMMITTED"
+    ],
+    [
+     "REVIEW",
+     "REVIEW",
+     "RELEASED"
+    ]
+   ],
+   "authoritative": 1,
+   "last_root": "sRpOrxR1m3Es"
+  },
+  "same_log": false,
+  "extra_records": 1
+ },
+ "policy_none_recovery": {
+  "review": "RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED",
+  "live_authoritative": 0,
+  "recovered_authoritative": 1,
+  "recovered_release_evidence": "discretionary"
+ },
+ "evaluated_log_recovered_by_1_1": {
+  "live_receipt": [
+   "QUARANTINE",
+   "REVOKED_BUFFERED:workload"
+  ],
+  "review": "RELEASED",
+  "live_authoritative": 1,
+  "recovered": {
+   "records": [
+    [
+     "RECEIPT",
+     "REJECT",
+     "KEY_NOT_YET_VALID"
+    ],
+    [
+     "RECEIPT",
+     "QUARANTINE",
+     "REVOKED_BUFFERED"
+    ],
+    [
+     "RECEIPT",
+     "ACCEPT",
+     "COMMITTED"
+    ],
+    [
+     "REVIEW",
+     "REVIEW",
+     "RELEASED"
+    ]
+   ],
+   "authoritative": 1,
+   "last_root": "W5nEGETiqtQq"
+  }
+ },
+ "reviewer_credential_validity": [
+  {
+   "reviewer_credential": "valid",
+   "x509": true,
+   "receipt": "STALE_TS",
+   "review": "RELEASED",
+   "authoritative": 1
+  },
+  {
+   "reviewer_credential": "valid",
+   "x509": false,
+   "receipt": "STALE_TS",
+   "review": "RELEASED",
+   "authoritative": 1
+  },
+  {
+   "reviewer_credential": "not yet valid",
+   "x509": true,
+   "receipt": "STALE_TS",
+   "review": "RELEASED",
+   "authoritative": 1
+  },
+  {
+   "reviewer_credential": "not yet valid",
+   "x509": false,
+   "receipt": "STALE_TS",
+   "review": "RELEASED",
+   "authoritative": 1
+  },
+  {
+   "reviewer_credential": "expired",
+   "x509": true,
+   "receipt": "STALE_TS",
+   "review": "RELEASED",
+   "authoritative": 1
+  },
+  {
+   "reviewer_credential": "expired",
+   "x509": false,
+   "receipt": "STALE_TS",
+   "review": "RELEASED",
+   "authoritative": 1
+  }
+ ]
+}

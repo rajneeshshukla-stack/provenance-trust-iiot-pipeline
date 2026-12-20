@@ -1,0 +1,12 @@
+{
+ "frozen_at": "2026-12-18T05:41:42Z",
+ "source_sha256": "f3187a353fc5b1c489814fbb40b591a9b160231f6eb7c968031757c1a8e6e096",
+ "verifier_sha256": "f1f87b5434c580e23f19aa5d32c9a21fbb483a6d53ea4cb1e407a56c26c87b97",
+ "durable_sha256": "67df377b226ce9b3d62c491505b4d07cf0fc46b2c4298241f1eee5edf880317c",
+ "trace_harness_sha256": "051dba3cb6761a45cba5c7b8aae26f105bb1bb42fbf32e20f9fee84c2ecbb159",
+ "oracle_sha256": "d8132c77755a5326acef5119fb01225d2f5cba387ab738574ec6f9e6824dc4cb",
+ "git_commit_of_the_source": "e52ab0697d26b4df19ff593fbe359ebae3fe83d8",
+ "verification": "results/v11/correction_final/summary.json",
+ "amendment": "research/V11/AMENDMENT_06.md",
+ "note": "The final performance measurements (Amendment 05) are taken on this source; the runner refuses to start otherwise."
+}

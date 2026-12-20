@@ -1,0 +1,25 @@
+{
+ "tests_passed": 231,
+ "tests_skipped": 1,
+ "equivalence_rows": 315,
+ "equivalence_different": 0,
+ "crash_cases": 16,
+ "exhaustive_traces": 2304,
+ "exhaustive_violations": 9,
+ "exhaustive_combinations": 9,
+ "exhaustive_beyond_specification": 2,
+ "exhaustive_shared_with_specification": 7,
+ "exhaustive_authoritative_evaluated": 855,
+ "exhaustive_authoritative_corrected": 846,
+ "random_property_violations_evaluated": 0,
+ "differential_mismatch_traces": {
+  "extended": 1010,
+  "standard": 717
+ },
+ "perf_evaluated_msg_s": 1837.0736093079606,
+ "perf_corrected_msg_s": 1817.3030416361362,
+ "perf_ratio_median": 0.9973649534610926,
+ "perf_ratio_min": 0.9536157070640087,
+ "perf_ratio_max": 1.0448376622948417,
+ "perf_change_pct": -0.26350465389074484
+}

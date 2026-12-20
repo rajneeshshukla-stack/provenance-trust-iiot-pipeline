@@ -1,0 +1,15 @@
+{
+ "stored_rows": 300,
+ "new_rows": 15,
+ "matched": 15,
+ "different": 0,
+ "differing_fields": {},
+ "missing_in_stored": [],
+ "stored_not_rerun": 0,
+ "new_errors": 0,
+ "rows_sharing_identifiers": 0,
+ "provenance_fields_excluded": [
+  "source_sha256"
+ ],
+ "fields_only_in_new": []
+}

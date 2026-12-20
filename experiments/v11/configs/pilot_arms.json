@@ -1,0 +1,33 @@
+{
+ "campaign": "pilot-arms",
+ "seeds": {
+  "start": 1,
+  "n": 1
+ },
+ "drain_ms": 180000,
+ "audit_seeds": 1,
+ "design": [
+  {
+   "scenarios": [
+    "S05_stolen_key",
+    "S99_mixed"
+   ],
+   "arms": [
+    "PBTI",
+    "PBTI-R-60/10",
+    "PBTI-R-ev",
+    "B5-60/10",
+    "B5-ev",
+    "B5s",
+    "B5-RA-60/10",
+    "B5-RA-ev",
+    "B5-RT0-60/10",
+    "B5-FC-60/10",
+    "B5-W60-60/10",
+    "B5-RA-FC-60/10",
+    "BP",
+    "PBTI-SH"
+   ]
+  }
+ ]
+}

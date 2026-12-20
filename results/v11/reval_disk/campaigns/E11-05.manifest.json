@@ -1,0 +1,84 @@
+{
+ "campaign": "E11-05",
+ "started": "2026-12-17T04:08:33-0600",
+ "command": "experiments/v11/run_v11.py experiments/v11/configs/E11-05.json --out results/v11/reval_disk/campaigns/E11-05.jsonl --workers 6 --seeds-n 1 --fastcanon",
+ "config_file": "experiments/v11/configs/E11-05.json",
+ "config_sha256": "0f9a6ebc5aa08553c8f103ef91e2d0b87fcf8baff4de532b260a648a7f47bd45",
+ "config": {
+  "campaign": "E11-05",
+  "seeds": {
+   "start": 3001,
+   "n": 20
+  },
+  "drain_ms": 180000,
+  "audit_seeds": 1,
+  "design": [
+   {
+    "scenarios": [
+     "V11_REV_benign",
+     "V11_REV_exploit",
+     "V11_REV_understated"
+    ],
+    "arms": [
+     "PBTI"
+    ],
+    "variants": [
+     {
+      "variant": "discretionary",
+      "cfg": {
+       "release_evidence": "discretionary"
+      }
+     }
+    ]
+   },
+   {
+    "scenarios": [
+     "V11_REV_benign",
+     "V11_REV_exploit",
+     "V11_REV_understated"
+    ],
+    "arms": [
+     "PBTI-R-60/10",
+     "B5-60/10"
+    ],
+    "variants": [
+     {
+      "variant": "none",
+      "cfg": {
+       "release_evidence": "none"
+      }
+     },
+     {
+      "variant": "discretionary",
+      "cfg": {
+       "release_evidence": "discretionary"
+      }
+     },
+     {
+      "variant": "witness-local",
+      "cfg": {
+       "release_evidence": "witness",
+       "witness_mode": "local"
+      }
+     },
+     {
+      "variant": "witness-uplink",
+      "cfg": {
+       "release_evidence": "witness",
+       "witness_mode": "uplink"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "n_specs": 27,
+ "source_sha256": "247092334c105046552c1d049509718850d997b3964be90c3638f755e79f7958",
+ "git_commit": "23a2e88a7cdad30468513cb1e1a4f795e733d952",
+ "git_dirty_src": false,
+ "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "cryptography": "50.0.1",
+ "fastcanon": true,
+ "workers": 6
+}

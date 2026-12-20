@@ -1,0 +1,34 @@
+{
+ "campaign": "E11-09",
+ "seeds": {
+  "start": 3001,
+  "n": 5
+ },
+ "drain_ms": 180000,
+ "design": [
+  {
+   "scenarios": [
+    "S05_stolen_key",
+    "S08_seq_reuse_bug",
+    "S12_beyond_horizon",
+    "S99_mixed",
+    "S01_normal",
+    "S02_payload_tamper",
+    "S03_metadata_tamper",
+    "S04_unauthorized",
+    "S06_replay",
+    "S07_duplicates",
+    "S09_reorder",
+    "S10_delay_clock",
+    "S11_disconnect_recover",
+    "S13_rotation",
+    "S14_revocation",
+    "S15_edge_compromise"
+   ],
+   "arms": [
+    "PBTI",
+    "PBTI-H"
+   ]
+  }
+ ]
+}

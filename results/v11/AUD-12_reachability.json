@@ -1,0 +1,9 @@
+{
+ "runs": 315,
+ "errors": 0,
+ "ingest_calls": 2485463,
+ "receipts_key_not_yet_valid": 0,
+ "dispositions_key_not_yet_valid": 0,
+ "campaigns": "E11-01,E11-01R,E11-02,E11-03,E11-05,E11-08,E11-09,E11-10",
+ "runs_without_ingest_calls": []
+}

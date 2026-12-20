@@ -1,0 +1,23 @@
+{
+ "stored_rows": 160,
+ "new_rows": 16,
+ "matched": 16,
+ "different": 0,
+ "differing_fields": {},
+ "missing_in_stored": [],
+ "stored_not_rerun": 0,
+ "new_errors": 0,
+ "rows_sharing_identifiers": 0,
+ "provenance_fields_excluded": [],
+ "fields_only_in_new": [
+  "fork_events",
+  "holds",
+  "legit_rx_conflict",
+  "legit_rx_quarantined",
+  "legit_rx_rejected",
+  "recovered_n",
+  "recovery_ms_max",
+  "recovery_ms_p50",
+  "recovery_ms_p95"
+ ]
+}

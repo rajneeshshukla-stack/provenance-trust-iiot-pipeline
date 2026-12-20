@@ -1,0 +1,11 @@
+# image: pbti:v3-final
+# check: e2e (timeout 600s, --cpus=1.0)
+# cmd: docker run --rm --cpus=1.0  -v /home/claude/PBTI_v3/01_repo_v3/results/containers/v3_final/container_out/v3final:/out pbti:v3-final python3 experiments/run_mqtt_e2e.py --rates 20 --reps 1 --warm 1 --measure 3 --drain 1 --out /out/mqtt_e2e_smoke.jsonl
+# start: 2026-11-04T12:37:40Z
+rep 1 rate 20 B3: p50 1.94 ms p99 8.16 ms thr 20/s
+rep 1 rate 20 B2: p50 1.50 ms p99 6.34 ms thr 20/s
+rep 1 rate 20 PBTI: p50 1.92 ms p99 3.12 ms thr 20/s
+rep 1 rate 20 B1: p50 1.44 ms p99 3.45 ms thr 20/s
+# exit_code: 0
+# end: 2026-11-04T12:38:24Z
+# wall_s: 44.175947760

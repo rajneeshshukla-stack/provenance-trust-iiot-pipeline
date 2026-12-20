@@ -1,0 +1,65 @@
+{
+ "cases": {
+  "A": {
+   "disposition": "REJECT",
+   "reason": "KEY_NOT_YET_VALID:device",
+   "review_outcomes": [
+    "NO_CASE"
+   ],
+   "authoritative": false,
+   "spec_disposition": "REJECT",
+   "spec_authoritative": false
+  },
+  "B": {
+   "disposition": "REJECT",
+   "reason": "KEY_NOT_YET_VALID:workload",
+   "review_outcomes": [
+    "NO_CASE"
+   ],
+   "authoritative": false,
+   "spec_disposition": "QUARANTINE",
+   "spec_authoritative": true
+  },
+  "C": {
+   "disposition": "REJECT",
+   "reason": "KEY_NOT_YET_VALID:device",
+   "review_outcomes": [
+    "NO_CASE"
+   ],
+   "authoritative": false,
+   "spec_disposition": "QUARANTINE",
+   "spec_authoritative": true
+  },
+  "D": {
+   "disposition": "QUARANTINE",
+   "reason": "REVOKED_BUFFERED:workload",
+   "review_outcomes": [
+    "RELEASED"
+   ],
+   "authoritative": true,
+   "spec_disposition": "QUARANTINE",
+   "spec_authoritative": true
+  },
+  "E": {
+   "disposition": "QUARANTINE",
+   "reason": "REVOKED_BUFFERED:workload",
+   "review_outcomes": [
+    "RELEASED"
+   ],
+   "authoritative": true,
+   "spec_disposition": "QUARANTINE",
+   "spec_authoritative": true
+  },
+  "F": {
+   "disposition": "QUARANTINE",
+   "reason": "REVOKED_BUFFERED:workload",
+   "review_outcomes": [
+    "REFUSED:RELEASE_FAILED:QUARANTINE/REVOKED_BUFFERED"
+   ],
+   "authoritative": false,
+   "spec_disposition": "QUARANTINE",
+   "spec_authoritative": false
+  }
+ },
+ "violations": []
+}

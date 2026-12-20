@@ -1,0 +1,117 @@
+{
+ "experiment_id": "E11-11r",
+ "name": "canon_2_PBTI_fast",
+ "reviewer_ids": [
+  "R2-18-A",
+  "R2-18-B"
+ ],
+ "command": [
+  "python3",
+  "experiments/v11/sustained_canonvariant.py",
+  "--system",
+  "PBTI",
+  "--canon",
+  "fast",
+  "--rate",
+  "1000",
+  "--seconds",
+  "300",
+  "--seed",
+  "2",
+  "--out",
+  "results/v11/perf_disk/canon_2_PBTI_fast.jsonl"
+ ],
+ "seed": null,
+ "cwd": "/mnt/c/Users/user/work/PBTI_V11",
+ "environment": {
+  "recorded": "2026-12-17T04:51:42-0600",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "os": "Ubuntu 26.04.1 LTS",
+  "wsl_version": "3.0.5.0",
+  "windows_version": "10.0.26300",
+  "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+  "logical_cpus": 8,
+  "mem_total_mb": 7833,
+  "mem_available_mb": 7332,
+  "swap_total_mb": 2048,
+  "swap_free_mb": 2048,
+  "python": "3.14.4",
+  "sqlite": "3.46.1",
+  "tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "sqlite_tmpdir_env": "/home/user/pbti_v11/perf_tmp",
+  "tempdir_used": "/home/user/pbti_v11/perf_tmp",
+  "db_mount": {
+   "path": "/home/user/pbti_v11/perf_tmp",
+   "real_path": "/home/user/pbti_v11/perf_tmp",
+   "mount_point": "/",
+   "fstype": "ext4",
+   "source": "/dev/sdd",
+   "options": "rw,relatime;rw,discard,errors=remount-ro,data=ordered"
+  },
+  "disk_free_gb": 1012.0,
+  "git": {
+   "commit": "7849ce101d7acbe7829e00bf360b5089456615b5",
+   "dirty": true,
+   "dirty_files": [
+    "analysis/v11/make_perf_tables.py"
+   ],
+   "diff_sha256": "08a22f904cc8b7f4a669c79d3fbee43adbb29631985b53c50624ce4834f1a0da"
+  }
+ },
+ "watchdog": {
+  "need_mb": 3000,
+  "min_avail_mb": 1000,
+  "allow_ram_fs": false
+ },
+ "started": "2026-12-17T04:51:43-0600",
+ "status": "success",
+ "exit_code": 0,
+ "ended": "2026-12-17T04:56:49-0600",
+ "duration_s": 305.9,
+ "stopped_reason": null,
+ "guest_paging": {
+  "pswpin": 0,
+  "pswpout": 0,
+  "pgmajfault": 17,
+  "compact_stall": 0,
+  "allocstall": 0,
+  "psi_cpu_some_us": 1185751,
+  "psi_memory_some_us": 0,
+  "psi_memory_full_us": 0,
+  "psi_io_some_us": 15389514,
+  "psi_io_full_us": 15355555,
+  "swapped_pages": 0,
+  "flagged": false
+ },
+ "peak_rss_tree_mb_sampled": 1727,
+ "max_rss_single_process_mb": 1700,
+ "cpu_user_s": 305.6,
+ "cpu_system_s": 38.9,
+ "min_mem_available_mb": 5631,
+ "max_swap_used_mb": 0,
+ "write_bytes_tree_mb_sampled": 9892.0,
+ "disk_read_mb": 0.0,
+ "disk_written_mb": 9937.9,
+ "cgroup": {
+  "memory_max": "5368709120",
+  "memory_peak": "2338664448",
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "databases_observed": {
+  "/home/user/pbti_v11/perf_tmp/pbti-canon-yro2onl9/s-PBTI-1000.0.db-wal": "ext4",
+  "/home/user/pbti_v11/perf_tmp/pbti-canon-yro2onl9/s-PBTI-1000.0.db-shm": "ext4",
+  "/home/user/pbti_v11/perf_tmp/pbti-canon-yro2onl9/s-PBTI-1000.0.db": "ext4"
+ },
+ "ram_backed_databases": [],
+ "monitor_csv": "canon_2_PBTI_fast.monitor.csv",
+ "results": [
+  {
+   "path": "results/v11/perf_disk/canon_2_PBTI_fast.jsonl",
+   "exists": true,
+   "bytes": 63667,
+   "lines": 2,
+   "sha256": "644e15eba2c80e9a79cc0aaf382d4deb3d4d59f99cebfcba6bc06f10bfb9c2ba"
+  }
+ ]
+}
