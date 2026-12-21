@@ -1,0 +1,2165 @@
+{
+ "campaigns": {
+  "E11-01": {
+   "runs": 1680,
+   "comparisons": 280,
+   "audits": 52,
+   "audits_failed": 0
+  },
+  "E11-01R": {
+   "runs": 600,
+   "comparisons": 240,
+   "audits": 60,
+   "audits_failed": 0
+  },
+  "E11-02": {
+   "runs": 800,
+   "comparisons": 175,
+   "audits": 35,
+   "audits_failed": 0
+  },
+  "E11-05": {
+   "runs": 540,
+   "comparisons": 120,
+   "audits": 27,
+   "audits_failed": 0
+  },
+  "E11-09": {
+   "runs": 160,
+   "comparisons": 80,
+   "audits": 0,
+   "audits_failed": 0
+  },
+  "E11-10": {
+   "runs": 160,
+   "comparisons": 60,
+   "audits": 0,
+   "audits_failed": 0
+  },
+  "E11-03": {
+   "runs": 240,
+   "horizons_s": [
+    10,
+    30,
+    60,
+    120,
+    180,
+    300,
+    600
+   ]
+  },
+  "E11-08": {
+   "runs": 720
+  }
+ },
+ "predictions": [
+  {
+   "id": "P1a",
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "equivalent within margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P1b",
+   "campaign": "E11-01",
+   "outcome": "W",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "S05_stolen_key": "worse beyond margin",
+    "S08_seq_reuse_bug": "worse beyond margin",
+    "S99_mixed": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P1c",
+   "campaign": "E11-01",
+   "outcome": "NLX",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "allowed": [
+    "better beyond margin"
+   ],
+   "observed": {
+    "S99_mixed": "better beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P2a",
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "equivalent within margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P2b",
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "equivalent within margin (significant difference)"
+   },
+   "held": true
+  },
+  {
+   "id": "P2c",
+   "campaign": "E11-01",
+   "outcome": "W",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "S05_stolen_key": "worse beyond margin",
+    "S08_seq_reuse_bug": "worse beyond margin",
+    "S99_mixed": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P2d",
+   "campaign": "E11-01",
+   "outcome": "W",
+   "arm": "B5-ev",
+   "ref": "PBTI-R-ev",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "equivalent within margin (significant difference)",
+    "S08_seq_reuse_bug": "equivalent within margin (significant difference)",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "equivalent within margin (significant difference)"
+   },
+   "held": true
+  },
+  {
+   "id": "P2e",
+   "campaign": "E11-01",
+   "outcome": "NLX",
+   "arm": "B5-ev",
+   "ref": "PBTI-R-ev",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "equivalent within margin (significant difference)",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "equivalent within margin (significant difference)"
+   },
+   "held": true
+  },
+  {
+   "id": "P3a",
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "arm": "B5-RA-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "P3b",
+   "campaign": "E11-01",
+   "outcome": "NLX",
+   "arm": "B5-RA-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "P3c",
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "arm": "B5-RA-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "P3d",
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "arm": "B5-RA-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "different, within margin",
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S99_mixed": "equivalent within margin (significant difference)"
+   },
+   "held": true
+  },
+  {
+   "id": "P4a",
+   "campaign": "E11-01",
+   "outcome": "W",
+   "arm": "B5-RA-60/10",
+   "ref": "PBTI-R-60/10",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "S05_stolen_key": "worse beyond margin",
+    "S08_seq_reuse_bug": "worse beyond margin",
+    "S99_mixed": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P5a",
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "arm": "B5-FC-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S08_seq_reuse_bug": "identical",
+    "S12_beyond_horizon": "identical",
+    "S99_mixed": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "P5b",
+   "campaign": "E11-01",
+   "outcome": "W",
+   "arm": "B5-FC-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "better beyond margin",
+    "different, within margin",
+    "equivalent within margin (significant difference)"
+   ],
+   "observed": {
+    "S99_mixed": "better beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P6a",
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "arm": "BP",
+   "ref": "PBTI",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "S05_stolen_key": "worse beyond margin",
+    "S99_mixed": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P6b",
+   "campaign": "E11-01",
+   "outcome": "NLX",
+   "arm": "BP",
+   "ref": "PBTI",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "S05_stolen_key": "worse beyond margin",
+    "S99_mixed": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P7a",
+   "campaign": "E11-02",
+   "outcome": "W",
+   "arm": "B5-FC-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "better beyond margin"
+   ],
+   "observed": {
+    "V11_W_onefork": "better beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P7b",
+   "campaign": "E11-02",
+   "outcome": "W",
+   "arm": "B5-W60-60/10",
+   "ref": "B5-60/10",
+   "allowed": [
+    "better beyond margin"
+   ],
+   "observed": {
+    "V11_W_onefork": "better beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "P7c",
+   "campaign": "E11-02",
+   "outcome": "W",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "V11_W_hetero": "worse beyond margin",
+    "V11_W_bursty": "worse beyond margin",
+    "V11_W_outage": "worse beyond margin",
+    "V11_W_multifork": "worse beyond margin",
+    "V11_W_onefork": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "R1a",
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "allowed": [
+    "identical"
+   ],
+   "observed": {
+    "V11_REV_exploit": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "R1b",
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "V11_REV_exploit": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "R1c",
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "V11_REV_exploit": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "R2a",
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "arm": "PBTI-R-60/10@witness-uplink",
+   "ref": "PBTI-R-60/10@none",
+   "allowed": [
+    "identical"
+   ],
+   "observed": {
+    "V11_REV_benign": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "R2b",
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "allowed": [
+    "different, within margin",
+    "equivalent within margin",
+    "equivalent within margin (significant difference)",
+    "identical"
+   ],
+   "observed": {
+    "V11_REV_benign": "equivalent within margin (significant difference)"
+   },
+   "held": true
+  },
+  {
+   "id": "R3a",
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "V11_REV_understated": "worse beyond margin"
+   },
+   "held": true
+  },
+  {
+   "id": "M1",
+   "campaign": "E11-10",
+   "outcome": "O1",
+   "arm": "MV-part4",
+   "ref": "PBTI",
+   "allowed": [
+    "identical"
+   ],
+   "observed": {
+    "S05_stolen_key": "identical",
+    "S06_replay": "identical",
+    "S11_disconnect_recover": "identical",
+    "S99_mixed": "identical"
+   },
+   "held": true
+  },
+  {
+   "id": "M2",
+   "campaign": "E11-10",
+   "outcome": "O1",
+   "arm": "MV-rr4",
+   "ref": "PBTI",
+   "allowed": [
+    "worse beyond margin"
+   ],
+   "observed": {
+    "S05_stolen_key": "worse beyond margin"
+   },
+   "held": true
+  }
+ ],
+ "margin_sensitivity": [
+  {
+   "campaign": "E11-01",
+   "multiplier": 0.25,
+   "id": 166,
+   "WORSE": 32,
+   "eq": 9,
+   "incon": 2,
+   "BETTER": 42,
+   "eq*": 25,
+   "diff<m": 4
+  },
+  {
+   "campaign": "E11-01",
+   "multiplier": 0.5,
+   "id": 166,
+   "WORSE": 31,
+   "eq": 10,
+   "BETTER": 34,
+   "eq*": 34,
+   "diff<m": 4,
+   "incon": 1
+  },
+  {
+   "campaign": "E11-01",
+   "multiplier": 1.0,
+   "id": 166,
+   "WORSE": 30,
+   "eq": 11,
+   "eq*": 42,
+   "BETTER": 28,
+   "diff<m": 3
+  },
+  {
+   "campaign": "E11-01",
+   "multiplier": 2.0,
+   "id": 166,
+   "WORSE": 30,
+   "eq": 11,
+   "eq*": 54,
+   "BETTER": 18,
+   "diff<m": 1
+  },
+  {
+   "campaign": "E11-01",
+   "multiplier": 4.0,
+   "id": 166,
+   "WORSE": 29,
+   "eq": 11,
+   "eq*": 67,
+   "BETTER": 6,
+   "diff<m": 1
+  },
+  {
+   "campaign": "E11-02",
+   "multiplier": 0.25,
+   "id": 78,
+   "WORSE": 32,
+   "BETTER": 39,
+   "eq*": 23,
+   "eq": 3
+  },
+  {
+   "campaign": "E11-02",
+   "multiplier": 0.5,
+   "id": 78,
+   "WORSE": 32,
+   "BETTER": 29,
+   "eq*": 31,
+   "eq": 3,
+   "diff<m": 2
+  },
+  {
+   "campaign": "E11-02",
+   "multiplier": 1.0,
+   "id": 78,
+   "WORSE": 32,
+   "eq*": 42,
+   "BETTER": 18,
+   "eq": 3,
+   "diff<m": 2
+  },
+  {
+   "campaign": "E11-02",
+   "multiplier": 2.0,
+   "id": 78,
+   "WORSE": 32,
+   "eq*": 48,
+   "diff<m": 1,
+   "eq": 3,
+   "BETTER": 13
+  },
+  {
+   "campaign": "E11-02",
+   "multiplier": 4.0,
+   "id": 78,
+   "WORSE": 32,
+   "eq*": 51,
+   "eq": 3,
+   "BETTER": 11
+  }
+ ],
+ "degenerate_checks": [
+  {
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "mean_d": -0.03333333333333333,
+   "ci95": [
+    -0.1,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -1.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "mean_d": -0.03333333333333333,
+   "ci95": [
+    -0.1,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -1.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "B5-RA-60/10",
+   "ref": "PBTI-R-60/10",
+   "mean_d": -0.03333333333333333,
+   "ci95": [
+    -0.1,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -1.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "B5-W60-60/10",
+   "ref": "B5-60/10",
+   "mean_d": 0.03333333333333333,
+   "ci95": [
+    0.0,
+    0.1
+   ],
+   "distinct_d": 2,
+   "min_d": 0.0,
+   "max_d": 1.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "B5s",
+   "ref": "B5-60/10",
+   "mean_d": -0.2,
+   "ci95": [
+    -0.4,
+    -0.03333333333333333
+   ],
+   "distinct_d": 3,
+   "min_d": -2.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 0.06372
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "BP",
+   "ref": "PBTI",
+   "mean_d": -12.0,
+   "ci95": [
+    -12.0,
+    -12.0
+   ],
+   "distinct_d": 1,
+   "min_d": -12.0,
+   "max_d": -12.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "B5s",
+   "ref": "B5-60/10",
+   "mean_d": 390.0,
+   "ci95": [
+    390.0,
+    390.0
+   ],
+   "distinct_d": 1,
+   "min_d": 390.0,
+   "max_d": 390.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "cell": "S99_mixed",
+   "arm": "B5-FC-60/10",
+   "ref": "B5-60/10",
+   "mean_d": -0.23333333333333334,
+   "ci95": [
+    -0.43333333333333335,
+    -0.06666666666666667
+   ],
+   "distinct_d": 3,
+   "min_d": -2.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 0.03035
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "O2",
+   "cell": "S99_mixed",
+   "arm": "B5-W60-60/10",
+   "ref": "B5-60/10",
+   "mean_d": -0.23333333333333334,
+   "ci95": [
+    -0.4,
+    -0.1
+   ],
+   "distinct_d": 2,
+   "min_d": -1.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 0.01534
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "W",
+   "cell": "S12_beyond_horizon",
+   "arm": "BP",
+   "ref": "PBTI",
+   "mean_d": 2.3684757858670006e-16,
+   "ci95": [
+    -3.552713678800501e-16,
+    8.289665250534502e-16
+   ],
+   "distinct_d": 3,
+   "min_d": -3.552713678800501e-15,
+   "max_d": 3.552713678800501e-15,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "AV5",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "mean_d": -0.05472222222222225,
+   "ci95": [
+    -0.05472222222222223,
+    -0.05472222222222223
+   ],
+   "distinct_d": 1,
+   "min_d": -0.05472222222222223,
+   "max_d": -0.05472222222222223,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "AV5",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "mean_d": -0.05472222222222225,
+   "ci95": [
+    -0.05472222222222223,
+    -0.05472222222222223
+   ],
+   "distinct_d": 1,
+   "min_d": -0.05472222222222223,
+   "max_d": -0.05472222222222223,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "AV5",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "B5-RA-60/10",
+   "ref": "PBTI-R-60/10",
+   "mean_d": -0.05472222222222225,
+   "ci95": [
+    -0.05472222222222223,
+    -0.05472222222222223
+   ],
+   "distinct_d": 1,
+   "min_d": -0.05472222222222223,
+   "max_d": -0.05472222222222223,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "AV5",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "B5-FC-60/10",
+   "ref": "B5-60/10",
+   "mean_d": 0.01697222222222221,
+   "ci95": [
+    0.016949074074074057,
+    0.016999999999999994
+   ],
+   "distinct_d": 3,
+   "min_d": 0.01694444444444443,
+   "max_d": 0.01722222222222225,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "AV5",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "B5-RA-FC-60/10",
+   "ref": "B5-RA-60/10",
+   "mean_d": 0.01697222222222221,
+   "ci95": [
+    0.016949074074074057,
+    0.016999999999999994
+   ],
+   "distinct_d": 3,
+   "min_d": 0.01694444444444443,
+   "max_d": 0.01722222222222225,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-01",
+   "outcome": "AV5",
+   "cell": "S08_seq_reuse_bug",
+   "arm": "BP",
+   "ref": "PBTI",
+   "mean_d": 0.0005555555555555314,
+   "ci95": [
+    0.0005555555555555314,
+    0.0005555555555555314
+   ],
+   "distinct_d": 1,
+   "min_d": 0.0005555555555555314,
+   "max_d": 0.0005555555555555314,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "O1",
+   "cell": "V11_W_onefork",
+   "arm": "BP",
+   "ref": "PBTI",
+   "mean_d": 5.95,
+   "ci95": [
+    5.85,
+    6.0
+   ],
+   "distinct_d": 2,
+   "min_d": 5.0,
+   "max_d": 6.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "O2",
+   "cell": "V11_W_onefork",
+   "arm": "BP",
+   "ref": "PBTI",
+   "mean_d": -5.95,
+   "ci95": [
+    -6.0,
+    -5.85
+   ],
+   "distinct_d": 2,
+   "min_d": -6.0,
+   "max_d": -5.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "O2",
+   "cell": "V11_W_outage",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "mean_d": 0.5,
+   "ci95": [
+    0.2,
+    0.8
+   ],
+   "distinct_d": 3,
+   "min_d": 0.0,
+   "max_d": 2.0,
+   "class": "equivalent within margin",
+   "signflip_p": 0.00799
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "O2",
+   "cell": "V11_W_outage",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "mean_d": 0.5,
+   "ci95": [
+    0.25,
+    0.8
+   ],
+   "distinct_d": 3,
+   "min_d": 0.0,
+   "max_d": 2.0,
+   "class": "equivalent within margin",
+   "signflip_p": 0.00799
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "O2",
+   "cell": "V11_W_outage",
+   "arm": "B5-W60-60/10",
+   "ref": "B5-60/10",
+   "mean_d": -0.1,
+   "ci95": [
+    -0.25,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -1.0,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 0.50161
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "AV5",
+   "cell": "V11_W_onefork",
+   "arm": "B5-60/10",
+   "ref": "PBTI",
+   "mean_d": -0.06640972222222227,
+   "ci95": [
+    -0.06643750000000001,
+    -0.06638888888888897
+   ],
+   "distinct_d": 2,
+   "min_d": -0.06652777777777774,
+   "max_d": -0.06638888888888894,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "AV5",
+   "cell": "V11_W_onefork",
+   "arm": "B5-ev",
+   "ref": "PBTI",
+   "mean_d": -0.0002777777777778212,
+   "ci95": [
+    -0.0002777777777778212,
+    -0.0002777777777778212
+   ],
+   "distinct_d": 1,
+   "min_d": -0.0002777777777778212,
+   "max_d": -0.0002777777777778212,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "AV5",
+   "cell": "V11_W_onefork",
+   "arm": "B5-60/10",
+   "ref": "PBTI-R-60/10",
+   "mean_d": -0.06640972222222227,
+   "ci95": [
+    -0.0664305555555556,
+    -0.06638888888888897
+   ],
+   "distinct_d": 2,
+   "min_d": -0.06652777777777774,
+   "max_d": -0.06638888888888894,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "AV5",
+   "cell": "V11_W_onefork",
+   "arm": "B5-FC-60/10",
+   "ref": "B5-60/10",
+   "mean_d": 0.047243055555555594,
+   "ci95": [
+    0.047222222222222276,
+    0.04726388888888892
+   ],
+   "distinct_d": 2,
+   "min_d": 0.047222222222222276,
+   "max_d": 0.047361111111111076,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-02",
+   "outcome": "AV5",
+   "cell": "V11_W_onefork",
+   "arm": "B5-W60-60/10",
+   "ref": "B5-60/10",
+   "mean_d": 0.04974305555555554,
+   "ci95": [
+    0.04972222222222222,
+    0.049763888888888864
+   ],
+   "distinct_d": 2,
+   "min_d": 0.04972222222222222,
+   "max_d": 0.04986111111111102,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": 160.0,
+   "ci95": [
+    160.0,
+    160.0
+   ],
+   "distinct_d": 1,
+   "min_d": 160.0,
+   "max_d": 160.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": -160.0,
+   "ci95": [
+    -160.0,
+    -160.0
+   ],
+   "distinct_d": 1,
+   "min_d": -160.0,
+   "max_d": -160.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": 160.0,
+   "ci95": [
+    160.0,
+    160.0
+   ],
+   "distinct_d": 1,
+   "min_d": 160.0,
+   "max_d": 160.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": -160.0,
+   "ci95": [
+    -160.0,
+    -160.0
+   ],
+   "distinct_d": 1,
+   "min_d": -160.0,
+   "max_d": -160.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": 220.0,
+   "ci95": [
+    220.0,
+    220.0
+   ],
+   "distinct_d": 1,
+   "min_d": 220.0,
+   "max_d": 220.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": 58.0,
+   "ci95": [
+    58.0,
+    58.0
+   ],
+   "distinct_d": 1,
+   "min_d": 58.0,
+   "max_d": 58.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": -162.0,
+   "ci95": [
+    -162.0,
+    -162.0
+   ],
+   "distinct_d": 1,
+   "min_d": -162.0,
+   "max_d": -162.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": 220.0,
+   "ci95": [
+    220.0,
+    220.0
+   ],
+   "distinct_d": 1,
+   "min_d": 220.0,
+   "max_d": 220.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": 58.0,
+   "ci95": [
+    58.0,
+    58.0
+   ],
+   "distinct_d": 1,
+   "min_d": 58.0,
+   "max_d": 58.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O1",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": -162.0,
+   "ci95": [
+    -162.0,
+    -162.0
+   ],
+   "distinct_d": 1,
+   "min_d": -162.0,
+   "max_d": -162.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_benign",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -360.0,
+   "ci95": [
+    -360.0,
+    -360.0
+   ],
+   "distinct_d": 1,
+   "min_d": -360.0,
+   "max_d": -360.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_benign",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -354.0,
+   "ci95": [
+    -354.0,
+    -354.0
+   ],
+   "distinct_d": 1,
+   "min_d": -354.0,
+   "max_d": -354.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_benign",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": 6.0,
+   "ci95": [
+    6.0,
+    6.0
+   ],
+   "distinct_d": 1,
+   "min_d": 6.0,
+   "max_d": 6.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_benign",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": -360.0,
+   "ci95": [
+    -360.0,
+    -360.0
+   ],
+   "distinct_d": 1,
+   "min_d": -360.0,
+   "max_d": -360.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_benign",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": -354.0,
+   "ci95": [
+    -354.0,
+    -354.0
+   ],
+   "distinct_d": 1,
+   "min_d": -354.0,
+   "max_d": -354.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_benign",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": 6.0,
+   "ci95": [
+    6.0,
+    6.0
+   ],
+   "distinct_d": 1,
+   "min_d": 6.0,
+   "max_d": 6.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -360.0,
+   "ci95": [
+    -360.0,
+    -360.0
+   ],
+   "distinct_d": 1,
+   "min_d": -360.0,
+   "max_d": -360.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -354.0,
+   "ci95": [
+    -354.0,
+    -354.0
+   ],
+   "distinct_d": 1,
+   "min_d": -354.0,
+   "max_d": -354.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": 6.0,
+   "ci95": [
+    6.0,
+    6.0
+   ],
+   "distinct_d": 1,
+   "min_d": 6.0,
+   "max_d": 6.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": -360.0,
+   "ci95": [
+    -360.0,
+    -360.0
+   ],
+   "distinct_d": 1,
+   "min_d": -360.0,
+   "max_d": -360.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": -354.0,
+   "ci95": [
+    -354.0,
+    -354.0
+   ],
+   "distinct_d": 1,
+   "min_d": -354.0,
+   "max_d": -354.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": 6.0,
+   "ci95": [
+    6.0,
+    6.0
+   ],
+   "distinct_d": 1,
+   "min_d": 6.0,
+   "max_d": 6.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -300.0,
+   "ci95": [
+    -300.0,
+    -300.0
+   ],
+   "distinct_d": 1,
+   "min_d": -300.0,
+   "max_d": -300.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -296.0,
+   "ci95": [
+    -296.0,
+    -296.0
+   ],
+   "distinct_d": 1,
+   "min_d": -296.0,
+   "max_d": -296.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": 4.0,
+   "ci95": [
+    4.0,
+    4.0
+   ],
+   "distinct_d": 1,
+   "min_d": 4.0,
+   "max_d": 4.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": -300.0,
+   "ci95": [
+    -300.0,
+    -300.0
+   ],
+   "distinct_d": 1,
+   "min_d": -300.0,
+   "max_d": -300.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": -296.0,
+   "ci95": [
+    -296.0,
+    -296.0
+   ],
+   "distinct_d": 1,
+   "min_d": -296.0,
+   "max_d": -296.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "O2",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": 4.0,
+   "ci95": [
+    4.0,
+    4.0
+   ],
+   "distinct_d": 1,
+   "min_d": 4.0,
+   "max_d": 4.0,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": 28187.0,
+   "ci95": [
+    28184.5,
+    28190.0
+   ],
+   "distinct_d": 3,
+   "min_d": 28180.0,
+   "max_d": 28200.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": -28187.0,
+   "ci95": [
+    -28190.0,
+    -28184.0
+   ],
+   "distinct_d": 3,
+   "min_d": -28200.0,
+   "max_d": -28180.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": 28187.0,
+   "ci95": [
+    28184.5,
+    28190.0
+   ],
+   "distinct_d": 3,
+   "min_d": 28180.0,
+   "max_d": 28200.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": -28187.0,
+   "ci95": [
+    -28190.0,
+    -28184.5
+   ],
+   "distinct_d": 3,
+   "min_d": -28200.0,
+   "max_d": -28180.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": 38987.0,
+   "ci95": [
+    38984.0,
+    38990.0
+   ],
+   "distinct_d": 3,
+   "min_d": 38980.0,
+   "max_d": 39000.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": 10440.0,
+   "ci95": [
+    10440.0,
+    10440.0
+   ],
+   "distinct_d": 1,
+   "min_d": 10440.0,
+   "max_d": 10440.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": -28547.0,
+   "ci95": [
+    -28550.0,
+    -28544.5
+   ],
+   "distinct_d": 3,
+   "min_d": -28560.0,
+   "max_d": -28540.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": 38987.0,
+   "ci95": [
+    38984.5,
+    38990.0
+   ],
+   "distinct_d": 3,
+   "min_d": 38980.0,
+   "max_d": 39000.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": 10440.0,
+   "ci95": [
+    10440.0,
+    10440.0
+   ],
+   "distinct_d": 1,
+   "min_d": 10440.0,
+   "max_d": 10440.0,
+   "class": "worse beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "NLX",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": -28547.0,
+   "ci95": [
+    -28550.0,
+    -28544.5
+   ],
+   "distinct_d": 3,
+   "min_d": -28560.0,
+   "max_d": -28540.0,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_benign",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -9.0,
+   "ci95": [
+    -9.000000000000004,
+    -8.999999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -9.000000000000007,
+   "max_d": -8.999999999999993,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_benign",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -8.85,
+   "ci95": [
+    -8.850000000000003,
+    -8.849999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -8.850000000000009,
+   "max_d": -8.849999999999994,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_benign",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": 0.14999999999999963,
+   "ci95": [
+    0.14999999999999858,
+    0.15000000000000072
+   ],
+   "distinct_d": 2,
+   "min_d": 0.14999999999999858,
+   "max_d": 0.15000000000000568,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_benign",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": -9.0,
+   "ci95": [
+    -9.000000000000004,
+    -8.999999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -9.000000000000007,
+   "max_d": -8.999999999999993,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_benign",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": -8.85,
+   "ci95": [
+    -8.850000000000003,
+    -8.849999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -8.850000000000009,
+   "max_d": -8.849999999999994,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_benign",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": 0.14999999999999963,
+   "ci95": [
+    0.14999999999999858,
+    0.15000000000000072
+   ],
+   "distinct_d": 2,
+   "min_d": 0.14999999999999858,
+   "max_d": 0.15000000000000568,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -9.0,
+   "ci95": [
+    -9.000000000000004,
+    -8.999999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -9.000000000000007,
+   "max_d": -8.999999999999993,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -8.85,
+   "ci95": [
+    -8.850000000000003,
+    -8.849999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -8.850000000000009,
+   "max_d": -8.849999999999994,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_exploit",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": 0.14999999999999963,
+   "ci95": [
+    0.14999999999999858,
+    0.15000000000000072
+   ],
+   "distinct_d": 2,
+   "min_d": 0.14999999999999858,
+   "max_d": 0.15000000000000568,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": -9.0,
+   "ci95": [
+    -9.000000000000004,
+    -8.999999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -9.000000000000007,
+   "max_d": -8.999999999999993,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": -8.85,
+   "ci95": [
+    -8.850000000000003,
+    -8.849999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -8.850000000000009,
+   "max_d": -8.849999999999994,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_exploit",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": 0.14999999999999963,
+   "ci95": [
+    0.14999999999999858,
+    0.15000000000000072
+   ],
+   "distinct_d": 2,
+   "min_d": 0.14999999999999858,
+   "max_d": 0.15000000000000568,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@discretionary",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -7.5,
+   "ci95": [
+    -7.500000000000002,
+    -7.499999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -7.500000000000007,
+   "max_d": -7.499999999999993,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@none",
+   "mean_d": -7.400000000000001,
+   "ci95": [
+    -7.400000000000003,
+    -7.4
+   ],
+   "distinct_d": 3,
+   "min_d": -7.400000000000006,
+   "max_d": -7.3999999999999915,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_understated",
+   "arm": "PBTI-R-60/10@witness-local",
+   "ref": "PBTI-R-60/10@discretionary",
+   "mean_d": 0.09999999999999928,
+   "ci95": [
+    0.09999999999999787,
+    0.10000000000000071
+   ],
+   "distinct_d": 2,
+   "min_d": 0.09999999999999432,
+   "max_d": 0.10000000000000142,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@discretionary",
+   "ref": "B5-60/10@none",
+   "mean_d": -7.5,
+   "ci95": [
+    -7.500000000000002,
+    -7.499999999999998
+   ],
+   "distinct_d": 3,
+   "min_d": -7.500000000000007,
+   "max_d": -7.499999999999993,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@none",
+   "mean_d": -7.400000000000001,
+   "ci95": [
+    -7.400000000000003,
+    -7.399999999999999
+   ],
+   "distinct_d": 3,
+   "min_d": -7.400000000000006,
+   "max_d": -7.3999999999999915,
+   "class": "better beyond margin",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-05",
+   "outcome": "W",
+   "cell": "V11_REV_understated",
+   "arm": "B5-60/10@witness-local",
+   "ref": "B5-60/10@discretionary",
+   "mean_d": 0.09999999999999928,
+   "ci95": [
+    0.09999999999999787,
+    0.10000000000000071
+   ],
+   "distinct_d": 2,
+   "min_d": 0.09999999999999432,
+   "max_d": 0.10000000000000142,
+   "class": "equivalent within margin (significant difference)",
+   "signflip_p": 0.0
+  },
+  {
+   "campaign": "E11-09",
+   "outcome": "O1",
+   "cell": "S99_mixed",
+   "arm": "PBTI-H",
+   "ref": "PBTI",
+   "mean_d": -3.4,
+   "ci95": [
+    -4.6,
+    -2.2
+   ],
+   "distinct_d": 3,
+   "min_d": -5.0,
+   "max_d": -2.0,
+   "class": "inconclusive",
+   "signflip_p": 0.06229
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S05_stolen_key",
+   "arm": "MV-part4",
+   "ref": "PBTI",
+   "mean_d": 0.0,
+   "ci95": [
+    -5.329070518200751e-16,
+    5.329070518200751e-16
+   ],
+   "distinct_d": 3,
+   "min_d": -1.7763568394002505e-15,
+   "max_d": 1.7763568394002505e-15,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S06_replay",
+   "arm": "MV-part4",
+   "ref": "PBTI",
+   "mean_d": -3.4694469519536144e-19,
+   "ci95": [
+    -1.3877787807814458e-18,
+    6.938893903907229e-19
+   ],
+   "distinct_d": 3,
+   "min_d": -3.469446951953614e-18,
+   "max_d": 3.469446951953614e-18,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S06_replay",
+   "arm": "MV-rr4",
+   "ref": "PBTI",
+   "mean_d": -3.4694469519536144e-19,
+   "ci95": [
+    -1.3877787807814458e-18,
+    6.938893903907229e-19
+   ],
+   "distinct_d": 3,
+   "min_d": -3.469446951953614e-18,
+   "max_d": 3.469446951953614e-18,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S06_replay",
+   "arm": "MV-rand4",
+   "ref": "PBTI",
+   "mean_d": -3.4694469519536144e-19,
+   "ci95": [
+    -1.3877787807814458e-18,
+    6.938893903907229e-19
+   ],
+   "distinct_d": 3,
+   "min_d": -3.469446951953614e-18,
+   "max_d": 3.469446951953614e-18,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S11_disconnect_recover",
+   "arm": "MV-part4",
+   "ref": "PBTI",
+   "mean_d": -8.881784197001253e-17,
+   "ci95": [
+    -2.6645352591003756e-16,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -8.881784197001252e-16,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S11_disconnect_recover",
+   "arm": "MV-rr4",
+   "ref": "PBTI",
+   "mean_d": -8.881784197001253e-17,
+   "ci95": [
+    -2.6645352591003756e-16,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -8.881784197001252e-16,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S11_disconnect_recover",
+   "arm": "MV-rand4",
+   "ref": "PBTI",
+   "mean_d": -8.881784197001253e-17,
+   "ci95": [
+    -2.6645352591003756e-16,
+    0.0
+   ],
+   "distinct_d": 2,
+   "min_d": -8.881784197001252e-16,
+   "max_d": 0.0,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  },
+  {
+   "campaign": "E11-10",
+   "outcome": "W",
+   "cell": "S99_mixed",
+   "arm": "MV-part4",
+   "ref": "PBTI",
+   "mean_d": 0.0,
+   "ci95": [
+    -1.0658141036401502e-15,
+    1.0658141036401502e-15
+   ],
+   "distinct_d": 3,
+   "min_d": -3.552713678800501e-15,
+   "max_d": 3.552713678800501e-15,
+   "class": "equivalent within margin",
+   "signflip_p": 1.0
+  }
+ ]
+}

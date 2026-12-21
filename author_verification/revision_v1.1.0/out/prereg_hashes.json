@@ -1,0 +1,14 @@
+{
+ "research/V4/PREREGISTRATION_V4.sha256": {
+  "files": 30,
+  "changed": [],
+  "documented_corrections": [
+   "src/pbti/verifier.py"
+  ]
+ },
+ "research/V4/PREREGISTRATION_V4_AMENDMENT_1.sha256": {
+  "files": 2,
+  "changed": [],
+  "documented_corrections": []
+ }
+}

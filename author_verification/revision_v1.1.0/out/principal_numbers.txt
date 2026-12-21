@@ -1,0 +1,6 @@
+OK   main scenarios: recomputed 15, printed 15
+OK   final forged counts identical: recomputed 15, printed 15
+OK   final genuine losses identical: recomputed 14, printed 14
+OK   extra withholding, stolen keys (s): recomputed 6.4, printed 6.4
+OK   mixed-workload exposure cut (%): recomputed 51, printed 51
+OK   PBTI / B2 closed-loop throughput: recomputed 0.19, printed 0.19

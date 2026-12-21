@@ -1,0 +1,83 @@
+{
+ "release": "v1.1.0",
+ "commit": "00e04ff61d7f6e4ad32495be0d4da81f25774140",
+ "executed_by": "Rajneesh Shukla",
+ "kind": "author-executed re-execution of the published release on the same code (not independent validation)",
+ "overall": "PASS",
+ "checks": [
+  {
+   "check": "frozen pre-registration files unchanged",
+   "expected": "no changed file",
+   "observed": {
+    "research/V4/PREREGISTRATION_V4.sha256": [],
+    "research/V4/PREREGISTRATION_V4_AMENDMENT_1.sha256": []
+   },
+   "pass": true
+  },
+  {
+   "check": "test suite",
+   "expected": "251 passed, 1 skipped",
+   "observed": "251 passed, 1 skipped in 304.40s (0:05:04)",
+   "pass": true
+  },
+  {
+   "check": "fresh-seed slice vs stored rows",
+   "expected": "compared 48 rows, different 0, missing in stored 0",
+   "observed": "compared 48 rows, different 0, missing in stored 0",
+   "pass": true
+  },
+  {
+   "check": "release-authorization traces",
+   "expected": "40/40 as expected",
+   "observed": "40/40",
+   "pass": true
+  },
+  {
+   "check": "identity controls",
+   "expected": "20/20 as expected",
+   "observed": "20/20",
+   "pass": true
+  },
+  {
+   "check": "crash recovery",
+   "expected": "16 in every summary field",
+   "observed": {
+    "evidence_is_reference_prefix": 16,
+    "state_matches_reference_prefix": 16,
+    "committed_multiple_of_group": 16,
+    "audit_pass": 16,
+    "after_redelivery_matches_reference": 16,
+    "redelivered_committed_change_nothing": 16,
+    "crashed": 16,
+    "durable_cases": 16
+   },
+   "pass": true
+  },
+  {
+   "check": "statistics and main tables regenerated",
+   "expected": "identical to the stored ones",
+   "observed": "summary files and main tables identical to the stored ones",
+   "pass": true
+  },
+  {
+   "check": "six abstract numbers",
+   "expected": {
+    "main_scenarios": 15,
+    "forged_identical": 15,
+    "genuine_loss_identical": 14,
+    "extra_withheld_s": 6.4,
+    "mixed_exposure_cut_pct": 51,
+    "throughput_ratio": 0.19
+   },
+   "observed": {
+    "main_scenarios": 15,
+    "forged_identical": 15,
+    "genuine_loss_identical": 14,
+    "extra_withheld_s": 6.4,
+    "mixed_exposure_cut_pct": 51,
+    "throughput_ratio": 0.19
+   },
+   "pass": true
+  }
+ ]
+}

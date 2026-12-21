@@ -1,0 +1,1 @@
+compared 48 rows, different 0, missing in stored 0

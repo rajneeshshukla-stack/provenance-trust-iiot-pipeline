@@ -1,0 +1,19 @@
+{
+ "main_scenarios": {
+  "scenarios": 15,
+  "seeds": 20,
+  "final_forged_identical": 15,
+  "final_genuine_loss_identical": 14
+ },
+ "review_schedule": {
+  "e5_extra_withheld_s": 6.391078041666667,
+  "mixed_exposure_cut_pct": 51.48015631018619,
+  "mixed_exposure_cut_rec_s": 1759.0772499999998
+ },
+ "closed_loop": {
+  "pbti_msg_s": 2501.531871827617,
+  "b2_msg_s": 13243.219265146574,
+  "ratio": 0.18889152416370042
+ },
+ "all_reproduced": true
+}

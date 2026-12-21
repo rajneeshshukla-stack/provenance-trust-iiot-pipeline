@@ -1,0 +1,74 @@
+PBTI v1.1.0 author-executed reproduction; evidence folder /home/user/pbti_author_repro/v1.1.0_20261221T055705Z; started 2026-12-21T05:57:05Z
+Your name (recorded as the person who executed this run): executed by: Rajneesh Shukla
+
+===== 2026-12-21T05:57:13Z  stage 0-preflight
+Python 3.14.4 (the documented revision version)
+evidence file system: ext2/ext3
+free disk: 930 GB
+cpus 8; memory 7833 MB
+PASS  0-preflight
+
+===== 2026-12-21T05:57:13Z  stage 1-download
+c232304a1c28c2e7c64cb2cf52b07a6cfbbd401b	refs/tags/v1.1.0
+00e04ff61d7f6e4ad32495be0d4da81f25774140	refs/tags/v1.1.0^{}
+warning: refs/tags/v1.1.0 c232304a1c28c2e7c64cb2cf52b07a6cfbbd401b is not a commit!
+PASS  1-download
+
+===== 2026-12-21T05:57:17Z  stage 2-identity
+object 00e04ff61d7f6e4ad32495be0d4da81f25774140
+type commit
+tag v1.1.0
+tagger PBTI authors <noreply@example.invalid> 1797830313 -0600
+commit 00e04ff61d7f6e4ad32495be0d4da81f25774140, tree 95c89ba045a95c43ffc98d95376c06888a188b01, 1377 files, single commit
+PASS  2-identity
+
+===== 2026-12-21T05:57:17Z  stage 3-checksums
+SHA256SUMS.release: 1376 lines, all OK
+PASS  3-checksums
+
+===== 2026-12-21T05:57:18Z  stage 4-environment
+pip 25.1.1 from /home/user/pbti_author_repro/v1.1.0_20261221T055705Z/venv/lib/python3.14/site-packages/pip (python 3.14)
+No broken requirements found.
+locked 23; installed at the locked version 23
+PASS  4-environment
+
+===== 2026-12-21T05:57:40Z  stage 5-workflow
+== 1/7 frozen files
+== 2/7 tests
+251 passed, 1 skipped in 304.40s (0:05:04)
+== 3/7 fresh-seed slice (3 seeds, 4 arms, 4 workloads)
+== 4/7 compare with stored rows
+compared 48 rows, different 0, missing in stored 0
+== 5/7 deterministic experiments
+40/40 as expected
+20/20 as expected
+{"evidence_is_reference_prefix": 16, "state_matches_reference_prefix": 16, "committed_multiple_of_group": 16, "audit_pass": 16, "after_redelivery_matches_reference": 16, "redelivered_committed_change_nothing": 16, "crashed": 16, "durable_cases": 16}
+== 6/7 statistics and main tables from the stored rows
+summary files and main tables identical to the stored ones
+== 7/7 abstract numbers from the stored rows
+OK   main scenarios: recomputed 15, printed 15
+OK   final forged counts identical: recomputed 15, printed 15
+OK   final genuine losses identical: recomputed 14, printed 14
+OK   extra withholding, stolen keys (s): recomputed 6.4, printed 6.4
+OK   mixed-workload exposure cut (%): recomputed 51, printed 51
+OK   PBTI / B2 closed-loop throughput: recomputed 0.19, printed 0.19
+== done; outputs in /home/user/pbti_author_repro/v1.1.0_20261221T055705Z/out
+reproduce_principal.sh: exit 0 in 776 s
+PASS  5-workflow
+
+===== 2026-12-21T06:10:36Z  stage 6-assessment
+PASS frozen pre-registration files unchanged: observed {'research/V4/PREREGISTRATION_V4.sha256': [], 'research/V4/PREREGISTRATION_V4_AMENDMENT_1.sha256': []} (expected no changed file)
+PASS test suite: observed 251 passed, 1 skipped in 304.40s (0:05:04) (expected 251 passed, 1 skipped)
+PASS fresh-seed slice vs stored rows: observed compared 48 rows, different 0, missing in stored 0 (expected compared 48 rows, different 0, missing in stored 0)
+PASS release-authorization traces: observed 40/40 (expected 40/40 as expected)
+PASS identity controls: observed 20/20 (expected 20/20 as expected)
+PASS crash recovery: observed {'evidence_is_reference_prefix': 16, 'state_matches_reference_prefix': 16, 'committed_multiple_of_group': 16, 'audit_pass': 16, 'after_redelivery_matches_reference': 16, 'redelivered_committed_change_nothing': 16, 'crashed': 16, 'durable_cases': 16} (expected 16 in every summary field)
+PASS statistics and main tables regenerated: observed summary files and main tables identical to the stored ones (expected identical to the stored ones)
+PASS six abstract numbers: observed {'main_scenarios': 15, 'forged_identical': 15, 'genuine_loss_identical': 14, 'extra_withheld_s': 6.4, 'mixed_exposure_cut_pct': 51, 'throughput_ratio': 0.19} (expected {'main_scenarios': 15, 'forged_identical': 15, 'genuine_loss_identical': 14, 'extra_withheld_s': 6.4, 'mixed_exposure_cut_pct': 51, 'throughput_ratio': 0.19})
+PASS  6-assessment
+
+===== 2026-12-21T06:10:37Z  stage 7-clean-tree
+clone unchanged
+PASS  7-clean-tree
+
+===== 2026-12-21T06:10:37Z  finalize (overall PASS, last stage 7-clean-tree, exit 0)

@@ -1,0 +1,13 @@
+executed_by: Rajneesh Shukla
+run_started_utc: 20261221T055705Z
+finished_utc: 2026-12-21T06:10:37Z
+overall: PASS
+last_stage: 7-clean-tree
+wsl_kernel: 6.18.58.1-microsoft-standard-WSL2
+os: Ubuntu 26.04.1 LTS
+glibc: ldd (Ubuntu GLIBC 2.43-2ubuntu2.8) 2.43
+cpus: 8
+memory: Mem:            7833         660        6202           4        1140        7173
+python_system: Python 3.14.4
+git: git version 2.53.0
+python_venv: Python 3.14.4; pip 25.1.1
