@@ -109,7 +109,7 @@ writes `results/v9/summary/verification_record.json` with every command, its exi
 
 ## 8. What has and has not been reproduced
 
-All runs, re-executions and checks in this package were made by the same automated research process that produced
-the results; none is an external, independent reproduction, and none was run by the authors. See
-`AUTHOR_COMPLETION_REQUIRED.md` in the response folder of the V9 deliverable for the verification the authors still
-have to perform.
+The runs, re-executions and checks in this package were made with AI assistance by the process that produced the results. Two
+re-executions were run by an author, R. Shukla: the subset kit of this package on 7 November 2026 (`author_verification/`) and
+the one-command reproduction of release v1.1.0 on 21 December 2026 (`author_verification/revision_v1.1.0/`). Both repeat the
+same code; there is no independent or external reproduction.

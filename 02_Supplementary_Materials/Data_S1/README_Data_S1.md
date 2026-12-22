@@ -203,7 +203,8 @@ cases and policies are described with the lifecycle matrix in Document S1.
   `lat_ms_p50`, `lat_ms_p95`, `lat_ms_p99` (ms; `*_median` = median over repetitions), `cpu_util_cores` (CPU time per
   wall-clock time), `cpu_us_per_msg` / `verifier_cpu_us_per_msg` (µs per message), `queue_depth_max`,
   `db_bytes_per_msg`, `evidence_bytes_per_msg`, `wire_bytes` (bytes per message on the wire), `rss_main_mb`,
-  `rss_workers_mb`, `verifier_rss_peak_mb` (resident memory, MB), `sent`, `lost` (messages sent and not durably
+  `rss_workers_mb`, `verifier_rss_peak_mb` (resident memory in MiB: bytes / 2^20, or `ru_maxrss` / 1024 on Linux; the
+  `_mb` suffix is a legacy label), `sent`, `lost` (messages sent and not durably
   committed), `drops`, `timeouts` (always 0: the in-process benchmark has no drop or timeout path).
 * `A3S_vs_A0_PBTI.csv`: `scenario`; `PBTI_<x>` is outcome x of PBTI (re-execution rows) and `SH_<x>` the same outcome
   of PBTI-SH on the same scenario, for x = O1, O2, W, AV5 and NLX (means over seeds).

@@ -1,15 +1,26 @@
-# PBTI-IIoT — research package (V9)
+# PBTI-IIoT — research repository
 
-Reference implementation, baselines, deterministic evaluation testbed, raw results, analysis scripts and manuscript
-build tools for the article *"Provenance-Bound Trust-Aware Ingestion for Industrial IoT Edge-to-Cloud Data Pipelines:
-Per-Identity Conflict Containment and Its Security–Availability Trade-offs"* (Rajneesh Shukla and Punit Gupta;
-prepared for submission to *Future Internet*, MDPI).
+This repository accompanies the article *"Conflict Containment and Release Policies for Industrial IoT Edge-to-Cloud Data Pipelines: Measured Security–Availability Trade-offs"*
+(Rajneesh Shukla and Punit Gupta; revised manuscript for IEEE Access).
 
-**Status: V9 — prepared for author completion.** The package has not been published. Its public repository URL,
-release tag and commit and archive DOI do not exist yet, and the authors' own verification has not been recorded
-(see the response folder of the V9 deliverable, `AUTHOR_COMPLETION_REQUIRED.md`).
+| Content | Where |
+|---|---|
+| Research artifacts of the article: corrected implementation, baselines, testbed, configurations, seeds, per-run results, analysis scripts, analysis plans, reproduction instructions | release **v1.1.0** (commit `00e04ff61d7f`) |
+| Supplementary material of the article: Document S1 and Data S1 | `02_Supplementary_Materials/` on this branch |
+| Records of two re-executions run by R. Shukla | `author_verification/` (7 November 2026) and `author_verification/revision_v1.1.0/` (21 December 2026) |
+| Package of the original submission (V9) | the other folders of this branch, kept as a historical record; the release supersedes them where they differ |
 
-## What V9 changes
+## Use of AI and author verification
+
+The implementation, baselines, tests, scripts, analyses and experiment runs were produced with Claude Code (Anthropic) under
+the authors' direction and supervision. Section V-G of the article and Section S14 of Document S1 state, by component, what
+the authors reviewed personally, where they reviewed the findings of AI-assisted inspections, and what they re-executed. The
+re-executions repeat the same code; no independent external validation or reproduction is claimed.
+
+In the code, comments that call expected values "hand-derived" mean that the values were written from the specification and are
+not computed by the implementation; they were derived with AI assistance.
+
+## Package of the original submission (V9): what V9 changed
 
 * **Corrected comparator.** The feed-level comparator B5 had two defects that can disadvantage it (released observations
   held again without new fork evidence; an observation that could stay held without an open review case) and counter
@@ -71,4 +82,5 @@ Full instructions, run times and the third-party dataset (SKAB, not redistribute
 > Scope: PBTI provides verifiable evidence about identity, integrity, authorization, provenance and processing history
 > within its threat model. It does **not** establish that a measurement is physically correct.
 
-License: Apache-2.0 (`LICENSE`). The SKAB dataset used by the replay is GPL-3.0 and is not included.
+License: code under Apache-2.0 (`LICENSE`); data, results and documentation under CC BY 4.0, with the exceptions named in
+`LICENSE-DATA`. The SKAB dataset used by the replay is GPL-3.0 and is not included (`NOTICE`).

@@ -1,0 +1,22 @@
+Licensing of the non-code material in this repository
+
+Copyright 2026 Rajneesh Shukla and Punit Gupta
+
+1. Code: Apache License 2.0 (file LICENSE)
+   src/, tests/, experiments/, analysis/, tools/, scripts/, deploy/, config/, policies/, formal/ (models and scripts),
+   evaluated_implementation/verifier.py, Makefile, pyproject.toml, requirements.txt.
+
+2. Data, results and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/legalcode
+   results/, data/, author_verification/, research/, docs/, 02_Supplementary_Materials/Data_S1/,
+   manuscript/generated/, manuscript/references.bib, evaluated_implementation/ (specification), README.md and the other
+   documentation files. Attribution: cite the article and this repository (CITATION.cff).
+
+3. Not covered by either licence (rights retained by the authors until the journal licence applies)
+   02_Supplementary_Materials/PBTI_Supplementary_Material_Document_S1.pdf (supplementary material of a manuscript
+   submitted to IEEE Access), 02_Supplementary_Materials/figures_600dpi/ (supplementary figures) and manuscript/figures/
+   (figures of the article). They are posted by the authors as a preprint of submitted work. After publication they are
+   available under the licence of the published article; this repository will then name that licence and the DOI.
+
+4. Third-party material: see NOTICE. Quotations and bibliographic data of third-party works in research/ and docs/
+   remain under their owners' rights.
